@@ -1181,6 +1181,17 @@ init -501 screen preferences():
 
             use configuration(ConfigAPI.configurations)
 
+            #begin language_picker
+            ## Additional vboxes of type "radio_pref" or "check_pref" can be
+            ## added here, to add additional creator-defined preferences.
+            vbox:
+                style_prefix "radio"
+                label _("Language")
+
+                # Real languages should go alphabetical order by English name.
+                textbutton "English" text_font "DejaVuSans.ttf" action [Language(None), SetField(persistent, "language", "english"), Show("dialog", message="It is recommended to restart to apply the changes.\n\nOtherwise, some things may remain in other languages.", ok_action=Hide("dialog"))]
+                textbutton "Español" text_font "DejaVuSans.ttf" action [Language("spanish"), SetField(persistent, "language", "spanish"), Show("dialog", message="Se recomienda reiniciar el juego\npara aplicar los cambios.\n\nDe lo contrario, es posible\nque algunas cosas se\nconserven en otros idiomas.", ok_action=Hide("dialog"))]
+                textbutton "Português" text_font "DejaVuSans.ttf" action [Language("ptbr"), SetField(persistent, "language", "ptbr"), Show("dialog", message="É recomendado reiniciar o jogo para aplicar as alterações.\n\nCaso contrário, alguns itens podem permanecer em outros idiomas.", ok_action=Hide("dialog"))]
 
     text "v[config.version]":
         xalign 1.0 yalign 1.0
