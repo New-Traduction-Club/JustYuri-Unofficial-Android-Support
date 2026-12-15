@@ -5903,11 +5903,11 @@ label fantsci_2:
         "Valyrian!":
             python:
                 if persistent.male:
-                    gender = "man"
+                    gender = __("man{#culture}")
                 elif persistent.gender_other:
-                    gender = "connoisseur"
+                    gender = __("connoisseur{#culture}")
                 else:
-                    gender = "woman"
+                    gender = __("woman{#culture}")
             $show_chr("A-ACDAA-ABAB")
             y "Oh! The one from {b}A Book of Ice and Fire{/b}? You are a [gender] of culture I see..."
             $show_chr("A-GBGAA-ABAB")
@@ -7086,11 +7086,11 @@ label idle_87: #Summer, Body Image, and the Past
             y "Seafoooooooood!"
             python:
                 if persistent.male:
-                    gender = "man"
+                    gender = __("man{#culture}")
                 elif persistent.gender_other:
-                    gender = "connoisseur"
+                    gender = __("connoisseur{#culture}")
                 else:
-                    gender = "woman"
+                    gender = __("woman{#culture}")
             $show_chr("A-ABAAA-ALAL")
             y "You are a [gender] of culture aren't you?{w} You have a very good taste I have to admit!"
             $show_chr("A-BCAAA-ALAL")

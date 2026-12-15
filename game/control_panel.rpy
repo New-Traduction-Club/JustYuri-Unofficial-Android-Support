@@ -30,10 +30,10 @@ label control_panel:
                 forget_label = renpy.input(__("Which seen label do you want to forget?"))
                 if forget_label.strip() != "":
                     if renpy.seen_label(forget_label):
-                        y("forgetting... [forget_label]")
+                        y(__("forgetting... [forget_label]"))
                         del renpy.game.persistent._seen_ever[forget_label]
                     else:
-                        y("I've never seen [forget_label] before.")
+                        y(__("I've never seen [forget_label] before."))
         "Close Game":
             jump save_and_quit
     jump control_panel
@@ -58,7 +58,7 @@ label caller_loop:
                 if renpy.has_label(jumper):
                     renpy.call_in_new_context(jumper)
                 else:
-                    y(str(jumper) + " does not exist.")
+                    y(__("[jumper] does not exist."))
         "Return To Control Panel":
             jump control_panel
     jump caller_loop
@@ -125,11 +125,11 @@ label custom_karma_increase:
             amount = int(amount)
             if -100 <= amount <= 100:
                 persistent.karma_points += amount
-                y("Karma increased by [amount]. New Karma Points: [persistent.karma_points]")
+                y(__("Karma increased by [amount]. New Karma Points: [persistent.karma_points]"))
             else:
-                y("Invalid amount. Must be between -100 and 100.")
+                y(__("Invalid amount. Must be between -100 and 100."))
         except ValueError:
-            y("Invalid input. Please enter a number.")
+            y(__("Invalid input. Please enter a number."))
     jump alter_1
 
 label custom_sanity_increase:
@@ -139,11 +139,11 @@ label custom_sanity_increase:
             amount = int(amount)
             if -100 <= amount <= 100:
                 persistent.sanity_points += amount
-                y("Sanity increased by [amount]. New Sanity Points: [persistent.sanity_points]")
+                y(__("Sanity increased by [amount]. New Sanity Points: [persistent.sanity_points]"))
             else:
-                y("Invalid amount. Must be between -100 and 100.")
+                y(__("Invalid amount. Must be between -100 and 100."))
         except ValueError:
-            y("Invalid input. Please enter a number.")
+            y(__("Invalid input. Please enter a number."))
     jump alter_1
 
 label custom_karma_decrease:
@@ -153,11 +153,11 @@ label custom_karma_decrease:
             amount = int(amount)
             if -100 <= amount <= 100:
                 persistent.karma_points += amount  # Use += for decrease as well (amount will be negative)
-                y("Karma decreased by [amount]. New Karma: [persistent.karma_points]")
+                y(__("Karma decreased by [amount]. New Karma: [persistent.karma_points]"))
             else:
-                y("Invalid amount. Must be between -100 and 100.")
+                y(__("Invalid amount. Must be between -100 and 100."))
         except ValueError:
-            y("Invalid input. Please enter a number.")
+            y(__("Invalid input. Please enter a number."))
     jump alter_1
 
 label custom_sanity_decrease:
@@ -167,11 +167,11 @@ label custom_sanity_decrease:
             amount = int(amount)
             if -100 <= amount <= 100:
                 persistent.sanity_points += amount # Use += for decrease as well (amount will be negative)
-                y("Sanity decreased by [amount]. New Sanity: [persistent.sanity_points]")
+                y(__("Sanity decreased by [amount]. New Sanity: [persistent.sanity_points]"))
             else:
-                y("Invalid amount. Must be between -100 and 100.")
+                y(__("Invalid amount. Must be between -100 and 100."))
         except ValueError:
-            y("Invalid input. Please enter a number.")
+            y(__("Invalid input. Please enter a number."))
     jump alter_1
 
 label alter_2:

@@ -510,7 +510,7 @@ init python:
                 # after a move, if it's white's turn, that means black has
                 # just moved and put white into checkmate, thus winner is black
                 # hence need to negate self.whose_turn to get winner
-                renpy.notify(__('Checkmate! The winner is %s') % (__('black') if self.whose_turn else __('white')))
+                renpy.notify(__('Checkmate! The winner is %s') % (__('black{#chess}') if self.whose_turn else __('white{#chess}')))
                 self.winner = not self.whose_turn
                 return
 

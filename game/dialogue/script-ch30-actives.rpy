@@ -5447,18 +5447,21 @@ label a35:
     python:
         if persistent.male:
             placeholdergender = __("male{#gender}")
-            previousgender = "male"
-            oppositegender = "female"
+            previousgender = __("male{#gender}")
+            oppositegender = __("female{#gender}")
         elif persistent.gender_other:
             placeholdergender = __("male{#gender}")
-            previousgender = "male"
-            oppositegender = "female"
+            previousgender = __("male{#gender}")
+            oppositegender = __("female{#gender}")
         else:
             placeholdergender = __("female{#gender}")
-            previousgender = "female"
-            oppositegender = "male"
+            previousgender = __("female{#gender}")
+            oppositegender = __("male{#gender}")
         time_to_month = [__("January"), __("February"), __("March"), __("April"), __("May"), __("June"), __("July"), __("August"), __("September"), __("October"), __("November"), __("December")]
-        birthday = str(time_to_month[int(persistent.bday_month) - 1]) + " " + str(persistent.bday_day)
+        if persistent.bday_month and persistent.bday_day:
+            birthday = __("{month} {day}").format(month=time_to_month[int(persistent.bday_month) - 1], day=persistent.bday_day)
+        else:
+            birthday = __("unknown{#bday}")
     $show_chr("A-ACAAA-ALAA")
     y "Oh, I see! Well, I'm glad you're telling me. I wouldn't want to have anything other than the ideal vision of you in mind."
     $show_chr("A-ACAAA-ALAD")
@@ -5476,12 +5479,14 @@ label a35:
                             "Male":
                                 $ persistent.gender_other = False
                                 $ persistent.male = True
+                                $ sync_end_letter_gender()
                                 $show_chr("A-GCAAA-ABAB")
                                 y "Alright! It's all set. I'll refer to you as a male from now on, [player]."
                                 return
                             "Female.":
                                 $ persistent.gender_other = False
                                 $ persistent.male = False
+                                $ sync_end_letter_gender()
                                 $show_chr("A-GCAAA-ABAB")
                                 y "Alright! It's all set. I'll refer to you as a female from now on, [player]."
                                 return
@@ -5497,11 +5502,13 @@ label a35:
                     "Yes.":
                         if persistent.male:
                             $ persistent.male = False
+                            $ sync_end_letter_gender()
                             $show_chr("A-GCAAA-ABAB")
                             y "Alright! It's all set. I'll refer to you as a female from now on, [player]."
                             return
                         else:
                             $ persistent.male = True
+                            $ sync_end_letter_gender()
                             $show_chr("A-GCAAA-ABAB")
                             y "Alright! It's all set. I'll refer to you as a male from now on, [player]."
                             return
@@ -5514,6 +5521,7 @@ label a35:
                         y "I see... In that case, I will refrain from using gender-specific pronouns."
                         $ persistent.male = False
                         $ persistent.gender_other = True
+                        $ sync_end_letter_gender()
                         return
         "My eye color.":
             $show_chr("A-BFAAA-ABAB")
@@ -5560,8 +5568,8 @@ label a35:
                 y "Did you even tell me your birthday at all? Would you like to tell me your birthday then please?"
                 call birthday_select_screen from _call_birthday_select_screen
                 python:
-                    time_to_month = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
-                    birthday = str(time_to_month[int(persistent.bday_month) - 1]) + " " + str(persistent.bday_day)
+                    time_to_month = [__("January"), __("February"), __("March"), __("April"), __("May"), __("June"), __("July"), __("August"), __("September"), __("October"), __("November"), __("December")]
+                    birthday = __("{month} {day}").format(month=time_to_month[int(persistent.bday_month) - 1], day=persistent.bday_day)
                 y "Very well, I marked [birthday] then."
                 y "I'm looking forward to it."
             else:
@@ -5584,8 +5592,8 @@ label a35:
                                 y "So, what will your actual birthday be then?"
                                 call birthday_select_screen from _call_birthday_select_screen_1
                                 python:
-                                    time_to_month = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
-                                    birthday = str(time_to_month[int(persistent.bday_month) - 1]) + " " + str(persistent.bday_day)
+                                    time_to_month = [__("January"), __("February"), __("March"), __("April"), __("May"), __("June"), __("July"), __("August"), __("September"), __("October"), __("November"), __("December")]
+                                    birthday = __("{month} {day}").format(month=time_to_month[int(persistent.bday_month) - 1], day=persistent.bday_day)
                                 y "Very well, I marked [birthday] then."
                                 y "I'm looking forward to it."
                             "There is no such thing as a wrong day for cake...":
@@ -5595,8 +5603,8 @@ label a35:
                                 y "But anyway, what would be the correct date then?"
                                 call birthday_select_screen from _call_birthday_select_screen_2
                                 python:
-                                    time_to_month = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
-                                    birthday = str(time_to_month[int(persistent.bday_month) - 1]) + " " + str(persistent.bday_day)
+                                    time_to_month = [__("January"), __("February"), __("March"), __("April"), __("May"), __("June"), __("July"), __("August"), __("September"), __("October"), __("November"), __("December")]
+                                    birthday = __("{month} {day}").format(month=time_to_month[int(persistent.bday_month) - 1], day=persistent.bday_day)
                                 y "Very well, I marked [birthday] then."
                                 y "I'm looking forward to it."
         "Nevermind.":

@@ -20,6 +20,7 @@ label ch30_autoload:
     window auto
     python:
         persistent.gender = "male"
+        sync_end_letter_gender()
         persistent.game_session += 1 #increment the current game session
     #jump control_panel
     $renpy.music.play(current_music, "music", True)

@@ -511,6 +511,8 @@ label gender_ask:
     menu:
         "Male":
             $ persistent.male = True
+            $ persistent.gender_other = False
+            $ sync_end_letter_gender()
             $ show_chr("A-CBAAA-ALAA")
             y "Ah, it seems my deductions were correct."
             $ show_chr("A-GBBAA-ALAA")
@@ -520,6 +522,8 @@ label gender_ask:
 
         "Female":
             $ persistent.male = False
+            $ persistent.gender_other = False
+            $ sync_end_letter_gender()
             $ show_chr("A-AJAAA-ALAA")
             y "Oooo, well, I suppose it was wrong of me to assume."
             $ show_chr("A-BBABA-AMAM")
@@ -540,7 +544,9 @@ label gender_ask:
             y "S-Sorry, I'm being too forward, aren't I?"
 
         "Other":
+            $ persistent.male = False
             $ persistent.gender_other = True
+            $ sync_end_letter_gender()
             $ show_chr("A-AJGAA-ALAA")
             y "How mysterious."
             $ show_chr("A-BJAAA-ALAA")
@@ -1014,27 +1020,32 @@ screen messagebox(message):
 
 label birthday_select_screen:
     python:
-        if persistent.bday_month:
-            persistent.bday_month = str(persistent.bday_month)
+        persistent.bday_month = "" if persistent.bday_month is None else str(persistent.bday_month)
+        while True:
             renpy.call_screen("birthday_input", "month")
-            while int(persistent.bday_month) > 12 or int(persistent.bday_month) < 1:
-                y("I don't know if that month even exists.")
-                renpy.call_screen("birthday_input", "month")
-            renpy.hide_screen("birthday_input")
-            persistent.bday_month = int(persistent.bday_month)
-        else:
-            repeat
+            try:
+                bday_m = int(str(persistent.bday_month).strip())
+            except ValueError:
+                bday_m = 0
+            if 1 <= bday_m <= 12:
+                persistent.bday_month = bday_m
+                break
+            y(__("I don't know if that month even exists."))
+        renpy.hide_screen("birthday_input")
     python:
-        if persistent.bday_day:
-            persistent.bday_day = str(persistent.bday_day)
+        max_bday_day = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][persistent.bday_month - 1]
+        persistent.bday_day = "" if persistent.bday_day is None else str(persistent.bday_day)
+        while True:
             renpy.call_screen("birthday_input", "day")
-            while int(persistent.bday_day) > 31 or int(persistent.bday_day) < 1:
-                y("I don't know if that day even exists.")
-                renpy.call_screen("birthday_input", "day")
-            renpy.hide_screen("birthday_input")
-            persistent.bday_day = int(persistent.bday_day)
-        else:
-            repeat
+            try:
+                bday_d = int(str(persistent.bday_day).strip())
+            except ValueError:
+                bday_d = 0
+            if 1 <= bday_d <= max_bday_day:
+                persistent.bday_day = bday_d
+                break
+            y(__("I don't know if that day even exists."))
+        renpy.hide_screen("birthday_input")
     return
 
 screen birthday_input(type):
@@ -1046,7 +1057,7 @@ screen birthday_input(type):
             xalign .5
             yalign .5
             spacing 30
-        label _("What is the [type] of your birthday?:"):
+        label (_("What is the month of your birthday?:") if type == "month" else _("What is the day of your birthday?:")):
             style "confirm_prompt"
             xalign 0.5
         input default "" value FieldInputValue(persistent, "bday_" + type) length 2 allow "1234567890"

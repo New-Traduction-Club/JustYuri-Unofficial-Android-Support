@@ -406,9 +406,9 @@ label custom_tetris_checkpoint:
 
                 if custom_tetris == [("", "")]:
                     show_chr("A-BFAAA-AAAN")
-                    y("Seems like you don't have anything in the folder right now...")
+                    y(__("Seems like you don't have anything in the folder right now..."))
                     show_chr("A-BBBAA-AAAN")
-                    y("That's fine. I'll be waiting for them regardless.")
+                    y(__("That's fine. I'll be waiting for them regardless."))
                     renpy.jump("ch30_loop")
                 custom_tetris_png_req = ["background", "background_no_grind"]
                 custom_tetris_music_req = ["t-fl", "t-2fl", "t-3fl", "t-4fl", "t-drop", "t-move", "t-rotate", "tetris"]
@@ -416,22 +416,22 @@ label custom_tetris_checkpoint:
                 for i in custom_tetris_png_req:
                     element = (i + ".png", i + ".png")
                     if not element in custom_tetris:
-                        y("It seems there is issue with background image:" + i)
+                        y(__("It seems there is issue with background image: %s") % i)
                         renpy.call("custom_tetris_failure")
                 for i in custom_tetris_music_req:
                     element = (i + ".ogg", i + ".ogg")
                     if not element in custom_tetris:
-                        y("It seems there is issue with audio files: " + i)
+                        y(__("It seems there is issue with audio files: %s") % i)
                         renpy.call("custom_tetris_failure")
                 for i in range(1, 9):
                     element = ("cube_" + str(i) + ".png", "cube_" + str(i) + ".png")
                     if not element in custom_tetris:
-                        y("It seems there is issue with piece cube image:" + i)
+                        y(__("It seems there is issue with piece cube image: %s") % i)
                         renpy.call("custom_tetris_failure")
                 for i in range(1, 8):
                     element = ("shadow_" + str(i) + ".png", "shadow_" + str(i) + ".png")
                     if not element in custom_tetris:
-                        y("It seems there is issue with piece shadows image:" + i)
+                        y(__("It seems there is issue with piece shadows image: %s") % i)
                         renpy.call("custom_tetris_failure")
                 persistent.skin = 6
         "No.":

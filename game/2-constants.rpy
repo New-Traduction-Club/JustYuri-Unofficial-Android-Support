@@ -60,6 +60,18 @@ default y_exclusivewatched = False
 
 define current_platform = "phone" if renpy.android else "computer"
 
+translate None python:
+    current_platform = "phone" if renpy.android else "computer"
+
+default end_letter_gender = "o"
+
+init python:
+    def sync_end_letter_gender():
+        store.end_letter_gender = "a" if (persistent.male is False and not persistent.gender_other) else "o"
+
+    config.start_callbacks.append(sync_end_letter_gender)
+    config.after_load_callbacks.append(sync_end_letter_gender)
+
 define audio.t1 = "<loop 22.073>bgm/1.ogg"
 define audio.t2 = "<loop 4.499>bgm/2.ogg"
 define audio.t2g = "bgm/2g.ogg"
