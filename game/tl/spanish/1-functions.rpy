@@ -1,32 +1,32 @@
-﻿
+
 
 translate spanish strings:
 
     # game/1-functions.rpy:1436
     old "Timecycle"
-    new ""
+    new "Ciclo temporal"
 
     # game/1-functions.rpy:1436
     old "Classroom"
-    new ""
+    new "Aula"
 
     # game/1-functions.rpy:1436
     old "Purple Room"
-    new ""
+    new "Sala morada"
 
     # game/1-functions.rpy:1436
     old "Yuri's Bedroom"
-    new ""
+    new "Habitación de Yuri"
 
     # game/1-functions.rpy:1444
     old "Kotatsu 1"
-    new ""
+    new "Kotatsu 1"
 
     # game/1-functions.rpy:1444
     old "Kotatsu 2"
-    new ""
+    new "Kotatsu 2"
 
     # game/1-functions.rpy:1444
     old "Desk"
-    new ""
+    new "Escritorio"
 

@@ -4,14 +4,14 @@ label compliment_menu:
     python:
         #persistent.memory[]
         compliment_dict = [
-            ["I just wanted to tell you how much I enjoy our time together, [persistent.yuri_nickname].", "c1"],
-            ["[persistent.yuri_nickname], you are as beautiful as the rising moon...", "c2"],
-            ["You really cheer me up, [persistent.yuri_nickname].", "c3"],
-            ["I think you are very intelligent!", "c4"],
-            ["You really know how to touch my heart...", "c5"],
-            ["I have to say, you're pretty hot!", "c6"],
-            ["I'm truly proud of you!", "c7"],
-            ["Nevermind.", "ch30_loop"]]
+            [__("I just wanted to tell you how much I enjoy our time together, [persistent.yuri_nickname]."), "c1"],
+            [__("[persistent.yuri_nickname], you are as beautiful as the rising moon..."), "c2"],
+            [__("You really cheer me up, [persistent.yuri_nickname]."), "c3"],
+            [__("I think you are very intelligent!"), "c4"],
+            [__("You really know how to touch my heart..."), "c5"],
+            [__("I have to say, you're pretty hot!"), "c6"],
+            [__("I'm truly proud of you!"), "c7"],
+            [__("Nevermind."), "ch30_loop"]]
         renpy.call_screen("compliments", compliment_dict)
     jump ch30_loop
 
@@ -31,7 +31,7 @@ screen compliments(items):
                 for i in items:
                     textbutton i[0] action Call("compliment_time_log", i[1]) xpos 430 ypos 25
                     null
-                textbutton "Nevermind." action Jump("ch30_loop") xpos 430 ypos 25
+                textbutton __("Nevermind.") action Jump("ch30_loop") xpos 430 ypos 25
                 null
 
 #logs the time of the compliment

@@ -1,92 +1,92 @@
-﻿
+
 
 # game/talk_menu.rpy:170
 translate spanish games_menu_e561696a:
 
     # y "Up for a game [player]?"
-    y ""
+    y "¿Te apetece una partida, [player]?"
 
 # game/talk_menu.rpy:172
 translate spanish games_menu_71d06e5f:
 
     # y "Please take a look at the games I have available for us currently. Do any look appealing to you?"
-    y ""
+    y "Echa un vistazo a los juegos que tengo disponibles para los dos ahora mismo. ¿Hay alguno que te llame la atención?"
 
 translate spanish strings:
 
     # game/talk_menu.rpy:85
     old "Control Panel."
-    new ""
+    new "Panel de control."
 
     # game/talk_menu.rpy:86
     old "Ask a question."
-    new ""
+    new "Hacer una pregunta."
 
     # game/talk_menu.rpy:89
     old "Compliment."
-    new ""
+    new "Hacer un cumplido."
 
     # game/talk_menu.rpy:90
     old "Antagonize."
-    new ""
+    new "Provocar."
 
     # game/talk_menu.rpy:96
     old "Sleep."
-    new ""
+    new "Dormir."
 
     # game/talk_menu.rpy:98
     old "Goodbye."
-    new ""
+    new "Adiós."
 
     # game/talk_menu.rpy:102
     old "Hmm, what is it?"
-    new ""
+    new "Mmm, ¿qué ocurre?"
 
     # game/talk_menu.rpy:102
     old "Yes, "
-    new ""
+    new "¿Sí, "
 
     # game/talk_menu.rpy:102
     old "Yes, my love?"
-    new ""
+    new "¿Sí, mi amor?"
 
     # game/talk_menu.rpy:102
     old "Hiya."
-    new ""
+    new "Hola."
 
     # game/talk_menu.rpy:102
     old "What would you like to talk about?"
-    new ""
+    new "¿De qué te gustaría hablar?"
 
     # game/talk_menu.rpy:102
     old "Yes, darling?"
-    new ""
+    new "¿Sí, cariño?"
 
     # game/talk_menu.rpy:102
     old "Hmm?"
-    new ""
+    new "¿Mmm?"
 
     # game/talk_menu.rpy:173
     old "Tetris"
-    new ""
+    new "Tetris"
 
     # game/talk_menu.rpy:173
     old "Chess"
-    new ""
+    new "Ajedrez"
 
     # game/talk_menu.rpy:190
     old "Dreams"
-    new ""
+    new "Sueños"
 
     # game/talk_menu.rpy:199
     old "Music"
-    new ""
+    new "Música"
 
     # game/talk_menu.rpy:205
     old "games"
-    new ""
+    new "Juegos"
 
     # game/talk_menu.rpy:211
     old "Talk"
-    new ""
+    new "Hablar"
 

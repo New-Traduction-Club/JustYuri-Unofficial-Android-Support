@@ -619,7 +619,7 @@ init -501 screen navigation():
             style_prefix "navigation"
             hbox:
                 if main_menu:
-                    textbutton _("New Game") action Show(screen="name_input", message="Please enter your name", ok_action=Function(FinishEnterName))
+                    textbutton _("New Game") action Show(screen="name_input", message=_("Please enter your name"), ok_action=Function(FinishEnterName))
 
         vbox:
             xpos 30
@@ -2328,15 +2328,15 @@ screen mod_list():
         vbox:
             xoffset 50
             style_prefix "about"
-            label "{size=*1.25}" + "Mod List" + "{/size}":
+            label _("{size=*1.25}" + "Mod List" + "{/size}"):
                 style_prefix "slider"
             if submods.mod_count == 0:
-                text "You have no submods installed. Submods can be installed under game/submods."
+                text _("You have no submods installed. Submods can be installed under game/submods.")
             else:
                 if submods.mod_count == 1:
-                    text "You have a submod installed. You can view it below."
+                    text _("You have a submod installed. You can view it below.")
                 else :
-                    text "You have " + str(submods.mod_count) + " submods installed. You can view them below."
+                    text _("You have ") + str(submods.mod_count) + _(" submods installed. You can view them below.")
             vbox:
                 ypos 20
                 spacing 60
@@ -2349,8 +2349,8 @@ screen mod_list():
                                 xpos 10
                                 label submod.name:
                                     style_prefix "slider"
-                                text "{size=*0.7}Version: " + submod.version + "{/size}"
-                                text "{size=*0.7}ID: " + submod.id + "{/size}"
+                                text _("{size=*0.7}Version: ") + submod.version + "{/size}"
+                                text _("{size=*0.7}ID: ") + submod.id + "{/size}"
                             if submod.id in ConfigAPI.mod_configurations:
                                 textbutton "{size=*0.7}" + _("Open Settings") + "{/size}" action ShowMenu("mod_settings", submod.id):
                                     style_prefix "slider"
@@ -2358,7 +2358,7 @@ screen mod_list():
                         if submod.description:
                             text submod.description
                         if len(submod.dependencies) > 0:
-                            label "Dependencies"
+                            label _("Dependencies")
                             for dependency in submod.dependencies:
                                 text "  > " + dependency
                 null

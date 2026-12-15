@@ -205,9 +205,9 @@ label tetris:
                 $ show_chr("A-ABAAA-AMAM")
                 python:
                     if sanity_lvl() >= 3:
-                        placeholder = "contest"
+                        placeholder = __("contest")
                     elif sanity_lvl() <= 3:
-                        placeholder = "thrill"
+                        placeholder = __("thrill")
                 y "There's nothing wrong with a nice [placeholder] every once in a while..."
                 #If sanity 1-2 "thrill"
                 #If sanity 3-5 "contest"

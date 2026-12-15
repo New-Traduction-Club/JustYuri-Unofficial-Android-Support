@@ -120,7 +120,7 @@ screen talkbutton():
     if not persistent.HDY and hide_yuri_sit==False:
         vbox xalign 0.03 yalign 0.1:
             style_prefix "talkbutton"
-            textbutton "Dreams":
+            textbutton _("Dreams"):
                 action Call("talk_slow_no_dismiss", "dream_menu")
     #       null height 10
     #           textbutton "Nightmares":
@@ -134,30 +134,30 @@ screen talkbutton():
             #         action Call("talk_slow_no_dismiss", "change_music")
             # else:
             if persistent.lovecheck and persistent.bg != "laboratory":
-                textbutton "Dates":
+                textbutton _("Dates"):
                     action Call("talk_slow_no_dismiss", "dates_menu")
-            textbutton "Music":
+            textbutton _("Music"):
                 action Call("talk_slow_no_dismiss", "change_music")
             if renpy.seen_label("a_tetris"): #or renpy.seen_label ("chessintro"):
-                textbutton "Games":
+                textbutton _("Games"):
                     action Call("talk_slow_no_dismiss", "games_menu")
 
 
         vbox xalign 0.50 yalign 0.99:
             style_prefix "talkbutton"
-            textbutton "Talk":
+            textbutton _("Talk"):
                 action Call("talk_slow_no_dismiss", "prompt_menu")
     elif hide_yuri_sleep==True:
         $ allow_dialogue = False
         vbox xalign 0.97 yalign 0.99:
             style_prefix "talkbutton"
-            textbutton "Wake up":
+            textbutton _("Wake up"):
                 action Call("yuriwakeup")
 
     else:
         vbox xalign 0.50 yalign 0.99:
             #style_prefix "talkbutton"
-            textbutton "Change back to Yuri":
+            textbutton _("Change back to Yuri"):
                 action Call("changeoutfit")
 
 
@@ -194,9 +194,9 @@ screen untalkbutton():
 #               action NullAction()
 #           null height 10
         if persistent.lovecheck:
-            textbutton "Dates":
+            textbutton _("Dates"):
                 action NullAction()
-        textbutton __("Music"):
+        textbutton _("Music"):
             action NullAction()
 
     vbox xalign 0.50 yalign 0.99:

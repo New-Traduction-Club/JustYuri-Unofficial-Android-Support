@@ -1,212 +1,244 @@
-﻿
+
 
 translate spanish strings:
 
     # game/screens.rpy:585
     old "History"
-    new ""
+    new "Historial"
 
     # game/screens.rpy:586
     old "Skip"
-    new ""
+    new "Omitir"
 
     # game/screens.rpy:587
     old "Auto"
-    new ""
+    new "Auto"
 
     # game/screens.rpy:588
     old "Settings"
-    new ""
+    new "Opciones"
 
     # game/screens.rpy:594
     old "Hide"
-    new ""
+    new "Ocultar"
 
     # game/screens.rpy:622
     old "New Game"
-    new ""
+    new "Nueva Partida"
 
     # game/screens.rpy:637
     old "Discord Server"
-    new ""
+    new "Servidor de Discord"
 
     # game/screens.rpy:644
     old "Official X"
-    new ""
+    new "X oficial"
 
     # game/screens.rpy:651
     old "Official YouTube"
-    new ""
+    new "YouTube oficial"
 
     # game/screens.rpy:658
     old "Credits"
-    new ""
+    new "Créditos"
 
     # game/screens.rpy:665
     old "Mod List"
-    new ""
+    new "Lista de mods"
 
     # game/screens.rpy:672
     old "Quit"
-    new ""
+    new "Salir"
 
     # game/screens.rpy:773
     old "Alpha Revival: [alpha.version]"
-    new ""
+    new "Alpha Revival: [alpha.version]"
 
     # game/screens.rpy:776
     old "Beta: [config.version]"
-    new ""
+    new "Beta: [config.version]"
 
     # game/screens.rpy:942
     old "About"
-    new ""
+    new "Acerca de"
 
     # game/screens.rpy:949
     old "Version [config.version!t]\n"
-    new ""
+    new "Versión [config.version!t]\n"
 
     # game/screens.rpy:955
     old "Made with {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]"
-    new ""
+    new "Hecho con {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]"
 
     # game/screens.rpy:968
     old "Save"
-    new ""
+    new "Guardar"
 
     # game/screens.rpy:975
     old "Load"
-    new ""
+    new "Cargar"
 
     # game/screens.rpy:982
     old "There's no point in saving anymore.\nDon't worry, I'm not going anywhere."
-    new ""
+    new "Ya no tiene sentido guardar.\nNo te preocupes, no me voy a ninguna parte."
 
     # game/screens.rpy:1012
     old "{#file_time}%A, %B %d %Y, %H:%M"
-    new ""
+    new "{#file_time}%A, %B %d %Y, %H:%M"
 
     # game/screens.rpy:1012
     old "empty slot"
-    new ""
+    new "Espacio vacío"
 
     # game/screens.rpy:1079
     old "Display"
-    new ""
+    new "Pantalla"
 
     # game/screens.rpy:1080
     old "Window"
-    new ""
+    new "Ventana"
 
     # game/screens.rpy:1081
     old "Fullscreen"
-    new ""
+    new "Pantalla completa"
 
     # game/screens.rpy:1098
     old "Rollback Side"
-    new ""
+    new "Lado de retroceso"
 
     # game/screens.rpy:1100
     old "Left"
-    new ""
+    new "Izquierda"
 
     # game/screens.rpy:1101
     old "Right"
-    new ""
+    new "Derecha"
 
     # game/screens.rpy:1106
     old "Unseen Text"
-    new ""
+    new "Texto no leído"
 
     # game/screens.rpy:1107
     old "After Choices"
-    new ""
+    new "Después de decisiones"
 
     # game/screens.rpy:1111
     old "Custom Assets"
-    new ""
+    new "Recursos personalizados"
 
     # game/screens.rpy:1113
     old "Assets Missing..."
-    new ""
+    new "Faltan recursos..."
 
     # game/screens.rpy:1116
     old "Assets Ready"
-    new ""
+    new "Recursos listos"
 
     # game/screens.rpy:1117
     old "JYCrypt"
-    new ""
+    new "JYCrypt"
 
     # game/screens.rpy:1125
     old "Idle Frequency: Frequent"
-    new ""
+    new "Ritmo de charla: Frecuente"
 
     # game/screens.rpy:1127
     old "Idle Frequency: Hesitant"
-    new ""
+    new "Ritmo de charla: Pausado"
 
     # game/screens.rpy:1129
     old "Idle Frequency: Normal"
-    new ""
+    new "Ritmo de charla: Normal"
 
     # game/screens.rpy:1136
     old "Game Time Cycle: Realtime"
-    new ""
+    new "Horario: Tiempo real"
 
     # game/screens.rpy:1140
     old "Text Speed"
-    new ""
+    new "Velocidad del texto"
 
     # game/screens.rpy:1143
     old "Auto-Forward Time"
-    new ""
+    new "Tiempo de avance automático"
 
     # game/screens.rpy:1148
     old "Music Volume"
-    new ""
+    new "Volumen de música"
 
     # game/screens.rpy:1153
     old "Sound Volume"
-    new ""
+    new "Volumen de sonido"
 
     # game/screens.rpy:1157
     old "Test"
-    new ""
+    new "Probar"
 
     # game/screens.rpy:1168
     old "Mute All"
-    new ""
+    new "Silenciar todo"
 
     # game/screens.rpy:1173
     old "Space BG Bloom: On"
-    new ""
+    new "Bloom del fondo: Sí"
 
     # game/screens.rpy:1176
     old "Space BG Bloom: Off"
-    new ""
+    new "Bloom del fondo: No"
 
     # game/screens.rpy:1179
     old "Space BG Bloom: Vid"
-    new ""
+    new "Bloom del fondo: Vídeo"
 
     # game/screens.rpy:1189
     old "Language"
-    new ""
+    new "Idioma"
 
     # game/screens.rpy:1323
     old "The dialogue history is empty."
-    new ""
+    new "El historial de diálogo está vacío."
 
     # game/screens.rpy:1428
     old "OK"
-    new ""
+    new "Vale"
 
     # game/screens.rpy:1567
     old "Skipping"
-    new ""
+    new "Omitiendo"
 
     # game/screens.rpy:2355
     old "Open Settings"
-    new ""
+    new "Abrir opciones"
+
+    # game/screens.rpy:622
+    old "Please enter your name"
+    new "¿Cómo te llamas?"
+
+    # game/screens.rpy:2334
+    old "You have no submods installed. Submods can be installed under game/submods."
+    new "No tienes ningún submod instalado. Los submods se instalan en game/submods."
+
+    # game/screens.rpy:2337
+    old "You have a submod installed. You can view it below."
+    new "Tienes un submod instalado. Puedes verlo más abajo."
+
+    # game/screens.rpy:2339
+    old "You have "
+    new "Tienes "
+
+    # game/screens.rpy:2339
+    old " submods installed. You can view them below."
+    new " submods instalados. Puedes verlos más abajo."
+
+    # game/screens.rpy:2352
+    old "{size=*0.7}Version: "
+    new "{size=*0.7}Versión: "
+
+    # game/screens.rpy:2353
+    old "{size=*0.7}ID: "
+    new "{size=*0.7}ID: "
+
+    # game/screens.rpy:2361
+    old "Dependencies"
+    new "Dependencias"
 

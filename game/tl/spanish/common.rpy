@@ -1,8 +1,8 @@
-﻿translate spanish strings:
+translate spanish strings:
 
     # renpy/common/00accessibility.rpy:28
     old "Self-voicing disabled."
-    new "Autovoz desactivado."
+    new "Autovoz desactivada."
 
     # renpy/common/00accessibility.rpy:29
     old "Clipboard voicing enabled. "
@@ -10,7 +10,7 @@
 
     # renpy/common/00accessibility.rpy:30
     old "Self-voicing enabled. "
-    new "Autovoz activado. "
+    new "Autovoz activada. "
 
     # renpy/common/00accessibility.rpy:32
     old "bar"
@@ -98,7 +98,7 @@
 
     # renpy/common/00accessibility.rpy:199
     old "Self-voicing support is limited when using a touch screen."
-    new "La compatibilidad del Autovoz es limitada en pantallas táctiles."
+    new "La compatibilidad de la autovoz es limitada en pantallas táctiles."
 
     # renpy/common/00accessibility.rpy:203
     old "Off"
@@ -122,7 +122,7 @@
 
     # renpy/common/00accessibility.rpy:229
     old "Self-Voicing Volume Drop"
-    new "Atenuación de volumen del Autovoz"
+    new "Atenuación de volumen de la autovoz"
 
     # renpy/common/00accessibility.rpy:238
     old "The options on this menu are intended to improve accessibility. They may not work with all games, and some combinations of options may render the game unplayable. This is not an issue with the game or engine. For the best results when changing fonts, try to keep the text size the same as it originally was."
@@ -474,47 +474,47 @@
 
     # renpy/common/00gui.rpy:448
     old "Are you sure?"
-    new "¿Estás seguro?"
+    new "¿Estás segur[end_letter_gender]?"
 
     # renpy/common/00gui.rpy:449
     old "Are you sure you want to delete this save?"
-    new "¿Estás seguro de que quieres borrar este guardado?"
+    new "¿Estás segur[end_letter_gender] de que quieres borrar este guardado?"
 
     # renpy/common/00gui.rpy:450
     old "Are you sure you want to overwrite your save?"
-    new "¿Estás seguro de que quieres sobrescribir tu guardado?"
+    new "¿Estás segur[end_letter_gender] de que quieres sobrescribir tu guardado?"
 
     # renpy/common/00gui.rpy:451
     old "Loading will lose unsaved progress.\nAre you sure you want to do this?"
-    new "Cargar partida perderá el progreso no guardado.\n¿Estás seguro de que quieres hacerlo?"
+    new "Cargar partida perderá el progreso no guardado.\n¿Estás segur[end_letter_gender] de que quieres hacerlo?"
 
     # renpy/common/00gui.rpy:452
     old "Are you sure you want to quit?"
-    new "¿Estás seguro de que quieres salir?"
+    new "¿Estás segur[end_letter_gender] de que quieres salir?"
 
     # renpy/common/00gui.rpy:453
     old "Are you sure you want to return to the main menu?\nThis will lose unsaved progress."
-    new "¿Estás seguro de que quieres volver al menú principal?\nPerderás el progreso no guardado."
+    new "¿Estás segur[end_letter_gender] de que quieres volver al menú principal?\nPerderás el progreso no guardado."
 
     # renpy/common/00gui.rpy:454
     old "Are you sure you want to continue where you left off?"
-    new "¿Estás seguro de que quieres continuar donde lo dejaste?"
+    new "¿Estás segur[end_letter_gender] de que quieres continuar donde lo dejaste?"
 
     # renpy/common/00gui.rpy:455
     old "Are you sure you want to end the replay?"
-    new "¿Estás seguro de que quieres terminar la repetición?"
+    new "¿Estás segur[end_letter_gender] de que quieres terminar la repetición?"
 
     # renpy/common/00gui.rpy:456
     old "Are you sure you want to begin skipping?"
-    new "¿Estás seguro de que quieres empezar a saltar diálogos?"
+    new "¿Estás segur[end_letter_gender] de que quieres empezar a omitir diálogos?"
 
     # renpy/common/00gui.rpy:457
     old "Are you sure you want to skip to the next choice?"
-    new "¿Estás seguro de que quieres saltar hasta la siguiente elección?"
+    new "¿Estás segur[end_letter_gender] de que quieres omitir hasta la siguiente decisión?"
 
     # renpy/common/00gui.rpy:458
     old "Are you sure you want to skip unseen dialogue to the next choice?"
-    new "¿Estás seguro de que quieres saltar el diálogo no visto hasta la siguiente elección?"
+    new "¿Estás segur[end_letter_gender] de que quieres omitir el diálogo no leído hasta la siguiente decisión?"
 
     # renpy/common/00gui.rpy:459
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
@@ -534,7 +534,7 @@
 
     # renpy/common/00library.rpy:257
     old "Skip Mode"
-    new "Modo Saltar"
+    new "Modo Omitir"
 
     # renpy/common/00library.rpy:344
     old "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
@@ -550,7 +550,7 @@
 
     # renpy/common/00preferences.rpy:319
     old "skip transitions"
-    new "saltar transiciones"
+    new "omitir transiciones"
 
     # renpy/common/00preferences.rpy:321
     old "video sprites"
@@ -574,27 +574,27 @@
 
     # renpy/common/00preferences.rpy:354
     old "skip"
-    new "saltar"
+    new "omitir"
 
     # renpy/common/00preferences.rpy:357
     old "skip unseen [text]"
-    new "saltar [text] no visto"
+    new "omitir [text] no leído"
 
     # renpy/common/00preferences.rpy:362
     old "skip unseen text"
-    new "saltar texto no visto"
+    new "omitir texto no leído"
 
     # renpy/common/00preferences.rpy:364
     old "begin skipping"
-    new "empezar a saltar"
+    new "empezar a omitir"
 
     # renpy/common/00preferences.rpy:368
     old "after choices"
-    new "tras elecciones"
+    new "tras decisiones"
 
     # renpy/common/00preferences.rpy:375
     old "skip after choices"
-    new "saltar tras elecciones"
+    new "omitir tras decisiones"
 
     # renpy/common/00preferences.rpy:377
     old "auto-forward time"
@@ -638,7 +638,7 @@
 
     # renpy/common/00preferences.rpy:446
     old "self voicing volume drop"
-    new "atenuación de volumen del autovoz"
+    new "atenuación de volumen de la autovoz"
 
     # renpy/common/00preferences.rpy:454
     old "clipboard voicing"
@@ -774,15 +774,15 @@
 
     # renpy/common/00preferences.rpy:701
     old "Clipboard voicing enabled. Press 'shift+C' to disable."
-    new "Voz del portapapeles activada. Presiona 'Mayús+C' para desactivar."
+    new "Voz del portapapeles activada. Pulsa 'Mayús+C' para desactivarla."
 
     # renpy/common/00preferences.rpy:703
     old "Self-voicing would say \"[renpy.display.tts.last]\". Press 'alt+shift+V' to disable."
-    new "El Autovoz diría \"[renpy.display.tts.last]\". Presiona 'Alt+Mayús+V' para desactivar."
+    new "La autovoz diría \"[renpy.display.tts.last]\". Pulsa 'Alt+Mayús+V' para desactivarla."
 
     # renpy/common/00preferences.rpy:705
     old "Self-voicing enabled. Press 'v' to disable."
-    new "Autovoz activado. Presiona 'v' para desactivar."
+    new "Autovoz activada. Pulsa 'v' para desactivarla."
 
     # renpy/common/00speechbubble.rpy:420
     old "Speech Bubble Editor"
@@ -818,7 +818,7 @@
 
     # renpy/common/00sync.rpy:316
     old "Please enter the sync ID you generated.\nNever enter a sync ID you didn't create yourself."
-    new "Por favor, introduce el ID de sincronización que generaste.\nNunca introduzcas un ID de sincronización que no hayas creado tú mismo."
+    new "Por favor, introduce el ID de sincronización que generaste.\nNunca introduzcas un ID de sincronización que no hayas creado tú mism[end_letter_gender]."
 
     # renpy/common/00sync.rpy:335
     old "The sync ID is not in the correct format."
@@ -850,7 +850,7 @@
 
     # renpy/common/00sync.rpy:472
     old "Enter Sync ID"
-    new "Introducir ID de Sincronización"
+    new "Introducir ID de sincronización"
 
     # renpy/common/00sync.rpy:483
     old "This will contact the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}."
@@ -858,11 +858,11 @@
 
     # renpy/common/00sync.rpy:513
     old "Sync Success"
-    new "Sincronización Exitosa"
+    new "Sincronización completada"
 
     # renpy/common/00sync.rpy:516
     old "The Sync ID is:"
-    new "El ID de Sincronización es:"
+    new "El ID de sincronización es:"
 
     # renpy/common/00sync.rpy:522
     old "You can use this ID to download your save on another device.\nThis sync will expire in an hour.\nRen'Py Sync is supported by {a=https://www.renpy.org/sponsors.html}Ren'Py's Sponsors{/a}."
@@ -874,7 +874,7 @@
 
     # renpy/common/00sync.rpy:551
     old "Sync Error"
-    new "Error de Sincronización"
+    new "Error de sincronización"
 
     # renpy/common/00translation.rpy:63
     old "Translation identifier: [identifier]"
@@ -934,7 +934,7 @@
 
     # renpy/common/00updater.rpy:1541
     old "While unpacking {}, unknown type {}."
-    new "Al desempacar {}, tipo desconocido {}."
+    new "Al desempaquetar {}, tipo desconocido {}."
 
     # renpy/common/00updater.rpy:2022
     old "Updater"
@@ -966,7 +966,7 @@
 
     # renpy/common/00updater.rpy:2041
     old "Unpacking the updates."
-    new "Desempacando las actualizaciones."
+    new "Desempaquetando las actualizaciones."
 
     # renpy/common/00updater.rpy:2043
     old "Finishing up."
@@ -986,7 +986,7 @@
 
     # renpy/common/00updater.rpy:2064
     old "Proceed"
-    new "Proceder"
+    new "Continuar"
 
     # renpy/common/00updater.rpy:2080
     old "Preparing to download the game data."
@@ -1042,27 +1042,27 @@
 
     # renpy/common/00gltest.rpy:101
     old "Force GL Renderer"
-    new "Forzar Renderizador GL"
+    new "Forzar renderizador GL"
 
     # renpy/common/00gltest.rpy:106
     old "Force ANGLE Renderer"
-    new "Forzar Renderizador ANGLE"
+    new "Forzar renderizador ANGLE"
 
     # renpy/common/00gltest.rpy:111
     old "Force GLES Renderer"
-    new "Forzar Renderizador GLES"
+    new "Forzar renderizador GLES"
 
     # renpy/common/00gltest.rpy:117
     old "Force GL2 Renderer"
-    new "Forzar Renderizador GL2"
+    new "Forzar renderizador GL2"
 
     # renpy/common/00gltest.rpy:122
     old "Force ANGLE2 Renderer"
-    new "Forzar Renderizador ANGLE2"
+    new "Forzar renderizador ANGLE2"
 
     # renpy/common/00gltest.rpy:127
     old "Force GLES2 Renderer"
-    new "Forzar Renderizador GLES2"
+    new "Forzar renderizador GLES2"
 
     # renpy/common/00gltest.rpy:133
     old "Gamepad"
@@ -1138,11 +1138,11 @@
 
     # renpy/common/00gamepad.rpy:33
     old "Select Gamepad to Calibrate"
-    new "Selecciona Mando para Calibrar"
+    new "Selecciona mando para calibrar"
 
     # renpy/common/00gamepad.rpy:36
     old "No Gamepads Available"
-    new "No hay Mandos Disponibles"
+    new "No hay mandos disponibles"
 
     # renpy/common/00gamepad.rpy:56
     old "Calibrating [name] ([i]/[total])"
@@ -1150,11 +1150,11 @@
 
     # renpy/common/00gamepad.rpy:60
     old "Press or move the '[control!s]' [kind]."
-    new "Presiona o mueve el '[control!s]' [kind]."
+    new "Pulsa o mueve el '[control!s]' [kind]."
 
     # renpy/common/00gamepad.rpy:70
     old "Skip (A)"
-    new "Saltar (A)"
+    new "Omitir (A)"
 
     # renpy/common/00gamepad.rpy:73
     old "Back (B)"

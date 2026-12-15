@@ -13,7 +13,7 @@ init -100 python:
 ## check for the original DDLC assets in the install folder. If those are
 ## not found, the player is directed to the developer's site to download.
 ##
-init python:
+init 10 python:
     menu_trans_time = 1
     #The default splash message, originally shown in Act 1 and Act 4
     splash_message_default = __("Wait... what is this?")
@@ -138,6 +138,11 @@ image tos2 = "images/splash/warning2.png"
 
 
 label splashscreen:
+    if persistent.language == None:
+        call screen choose_language
+    
+    if persistent.language:
+        $ renpy.change_language(persistent.language, force=True)
 
     python:
         process_list = []
