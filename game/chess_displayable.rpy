@@ -456,7 +456,7 @@ init python:
 
                     # needs promotion but the player hasn't select a piece to promote to
                     if self.show_promotion_ui and not move.promotion:
-                        renpy.notify('Please select a piece type to promote to')
+                        renpy.notify(__('Please select a piece type to promote to'))
 
                     if move in self.board.legal_moves:
                         self.make_move(move)
@@ -510,14 +510,14 @@ init python:
                 # after a move, if it's white's turn, that means black has
                 # just moved and put white into checkmate, thus winner is black
                 # hence need to negate self.whose_turn to get winner
-                renpy.notify('Checkmate! The winner is %s' % ('black' if self.whose_turn else 'white'))
+                renpy.notify(__('Checkmate! The winner is %s') % (__('black') if self.whose_turn else __('white')))
                 self.winner = not self.whose_turn
                 return
 
             if self.board.is_stalemate():
                 self.game_status = STALEMATE
                 renpy.sound.play(AUDIO_DRAW)
-                renpy.notify('Stalemate')
+                renpy.notify(__('Stalemate'))
                 return
 
             # prompt player to claim draw if threefold or fifty-move occurs

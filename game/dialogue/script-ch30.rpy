@@ -452,7 +452,7 @@ label ch30_noskip:
     $ show_chr("A-ACAAA-AAAA")
     python:
         if persistent.lovecheck:
-            placeholder = ", my love"
+            placeholder = __(", my love")
         else:
             placeholder = ""
     y "...well, there's nothing to skip[placeholder]."

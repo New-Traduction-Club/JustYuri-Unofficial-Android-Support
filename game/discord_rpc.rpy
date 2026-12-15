@@ -33,7 +33,7 @@ python early:
                 presence_small_text = small_text
 
                 if details == None:
-                    details = "Spending time with " + ("his" if persistent.male else "her" if persistent.male == False else "their") + " " + (persistent.yuri_nickname if persistent.yuri_nickname else "Yuri")
+                    details = renpy.translate_string(_("Spending time with %s %s")) % (renpy.translate_string(_("his") if persistent.male else _("her") if persistent.male == False else _("their")), persistent.yuri_nickname if persistent.yuri_nickname else "Yuri")
                 try:
                     RPC.update(details=details, large_image=large_image, large_text=large_text, small_image=small_image, small_text=small_text, start=presence_start_time)
                     print("Updating discord presence")
@@ -42,5 +42,5 @@ python early:
                     connected = False # We probably lost connection, set to false
 
     connect_to_discord()
-    update_presence(details="Launching Just Yuri...")
+    update_presence(details=renpy.translate_string(_("Launching Just Yuri...")) if hasattr(renpy, "translate_string") else _("Launching Just Yuri..."))
         

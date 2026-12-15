@@ -27,7 +27,7 @@ label control_panel:
             call alter_time_tracker from _call_alter_time_tracker
         "Seen Label Memory Deletion":
             python:
-                forget_label = renpy.input("Which seen label do you want to forget?")
+                forget_label = renpy.input(__("Which seen label do you want to forget?"))
                 if forget_label.strip() != "":
                     if renpy.seen_label(forget_label):
                         y("forgetting... [forget_label]")
@@ -54,7 +54,7 @@ label caller_loop:
             $reset_memory()
         "Call To Dialogue":
             python:
-                jumper = str(renpy.input("Which dialogue do you want to call to?"))
+                jumper = str(renpy.input(__("Which dialogue do you want to call to?")))
                 if renpy.has_label(jumper):
                     renpy.call_in_new_context(jumper)
                 else:
@@ -120,7 +120,7 @@ label custom_decrease:
             jump alter_1
 label custom_karma_increase:
     python:
-        amount = renpy.input("Enter amount to increase Karma (between -100 and 100):")
+        amount = renpy.input(__("Enter amount to increase Karma (between -100 and 100):"))
         try:
             amount = int(amount)
             if -100 <= amount <= 100:
@@ -134,7 +134,7 @@ label custom_karma_increase:
 
 label custom_sanity_increase:
     python:
-        amount = renpy.input("Enter amount to increase Sanity (between -100 and 100):")
+        amount = renpy.input(__("Enter amount to increase Sanity (between -100 and 100):"))
         try:
             amount = int(amount)
             if -100 <= amount <= 100:
@@ -148,7 +148,7 @@ label custom_sanity_increase:
 
 label custom_karma_decrease:
     python:
-        amount = renpy.input("Enter amount to decrease Karma (between -100 and 100):")
+        amount = renpy.input(__("Enter amount to decrease Karma (between -100 and 100):"))
         try:
             amount = int(amount)
             if -100 <= amount <= 100:
@@ -162,7 +162,7 @@ label custom_karma_decrease:
 
 label custom_sanity_decrease:
     python:
-        amount = renpy.input("Enter amount to decrease Sanity (between -100 and 100):")
+        amount = renpy.input(__("Enter amount to decrease Sanity (between -100 and 100):"))
         try:
             amount = int(amount)
             if -100 <= amount <= 100:
@@ -215,8 +215,8 @@ label alter_time_tracker:
         "Show Current In_Game Time":
             y "[persistent.ingame_time]"
         "Set In_Game Time":
-            $ingame_time_seconds_temp = 3600*int(renpy.input("Number of Hours?\n"))
-            $ingame_time_days_temp = int(renpy.input("Number of Days?"))
+            $ingame_time_seconds_temp = 3600*int(renpy.input(__("Number of Hours?\n")))
+            $ingame_time_days_temp = int(renpy.input(__("Number of Days?")))
             $persistent.ingame_time = datetime.timedelta(seconds = ingame_time_seconds_temp, days = ingame_time_days_temp)
             y "[persistent.ingame_time]"
     jump control_panel

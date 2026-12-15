@@ -1421,9 +1421,9 @@ label HDY_tank:
             pass
     python:
         if persistent.male:
-            placeholder = "dad"
+            placeholder = __("dad")
         else:
-            placeholder = "mom"
+            placeholder = __("mom")
     hdy "You're not my [placeholder]"
     #gender specific == ‘parent'
     menu:

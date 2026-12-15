@@ -169,7 +169,7 @@ label playername:
                 y "Not at all."
                 $ done = False
                 while not done:
-                    $ inputname = renpy.input("Please enter your name",allow=" abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",length=20).strip(' \t\n\r')
+                    $ inputname = renpy.input(__("Please enter your name"),allow=" abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",length=20).strip(' \t\n\r')
                     $ lowername = inputname.lower()
                     if not lowername:
                         "Please try again."

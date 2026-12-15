@@ -318,7 +318,7 @@ label ch30_reload_4:
             $show_chr("A-ACAAA-AAAL")
             python:
                 if persistent.lovecheck:
-                    placeholder = "darling"
+                    placeholder = __("darling")
                 else:
                     placeholder = player
             y "Hello again [placeholder]."
@@ -356,7 +356,7 @@ label ch30_reload_4:
             $show_chr("A-ACAAA-AAAA")
             python:
                 if persistent.lovecheck:
-                    placeholder = "darling"
+                    placeholder = __("darling")
                 else:
                     placeholder = player
             y "Oh, [placeholder]! I was hoping you'd return!"
@@ -386,7 +386,7 @@ label ch30_reload_4:
             y "Uhuhuhu..."
             python:
                 if persistent.lovecheck:
-                    placeholder = "my love"
+                    placeholder = __("my love")
                 else:
                     placeholder = player
             y "Don't worry, [placeholder], I'm not going anywhere anytime soon."
@@ -394,7 +394,7 @@ label ch30_reload_4:
             $show_chr("A-ACAAA-AAAL")
             python:
                 if persistent.lovecheck:
-                    placeholder = "my love"
+                    placeholder = __("my love")
                 else:
                     placeholder = player
             y "There you are, [placeholder]; good to see you again."
@@ -539,13 +539,13 @@ label birthday_yes:
     $show_chr("A-ACAAA-AAAA")
     python:
         if persistent.lovecheck and karma >= 3:
-            placeholder = "the love of my life"
+            placeholder = __("the love of my life")
         elif not persistent.lovecheck and karma >= 3:
-            placeholder = "my dearest friend."
+            placeholder = __("my dearest friend.")
         elif persistent.lovecheck and karma <= 2:
-            placeholder = "the worst, but I love you anyway darling."
+            placeholder = __("the worst, but I love you anyway darling.")
         elif not persistent.lovecheck and karma <= 2:
-            placeholder = "...special..."
+            placeholder = __("...special...")
     y "To share this day with you means a lot to me [player], you truly are [placeholder]"
     y "You know, I have thought a lot about the tradition of celebrating birthdays and other holidays."
     y "And even if there are many exceptions, I think I noticed a common theme."
@@ -759,9 +759,9 @@ label tcrgreetings:
     $show_chr("A-ACAAA-ABAB")
     python:
         if karma_lvl() >= 4:
-            placeholder = "and knowing what a sweetheart you are you would probably have done it"
+            placeholder = __("and knowing what a sweetheart you are you would probably have done it")
         else:
-            placeholder = "dumping my problems on your shoulders once again"
+            placeholder = __("dumping my problems on your shoulders once again")
     y "I know I could have just asked you, [placeholder], but I can't always ask you to run errands for me so I wanted to fix this myself!"
     y "And with that said, I tried to code in a new little room to give us some variation."
     $show_chr("A-BCAAA-ABAB")

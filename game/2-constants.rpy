@@ -217,10 +217,10 @@ define n = DynamicCharacter('n_name', what_prefix='"', what_suffix='"', ctc="ctc
 define gn = DynamicCharacter('gn_name', what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed", window_style="windowgh", who_style='say_label_bluegreenish')
 define y = DynamicCharacter('y_name', what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed", window_style="yuri_txtbox", who_style='say_label_purple')#image='yuri', what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed", who_style='say_label_jypurple')
 define Y = DynamicCharacter('y_name', what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed", window_style="yuri_txtbox", who_style='say_label_purple')#Copying the definition above to allow writers to use an uppercase Y when writing dialogues
-define hdy = Character('Hot Dog Yuri', what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed", window_style="yuri_txtbox", who_style='say_label_purple')
-define ny = Character('Nat & Yuri', what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed")
-define sy = Character('System', what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed")
-define jy = Character('JY Dev.', what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed")
+define hdy = Character(_('Hot Dog Yuri'), what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed", window_style="yuri_txtbox", who_style='say_label_purple')
+define ny = Character(_('Nat & Yuri'), what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed")
+define sy = Character(_('System'), what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed")
+define jy = Character(_('JY Dev.'), what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed")
 
 image monika_bg = "images/bg/space_classroom/yuri_room.png"
 image monika_bg_highlight:

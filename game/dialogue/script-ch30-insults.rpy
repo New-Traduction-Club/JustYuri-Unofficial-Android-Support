@@ -3,13 +3,13 @@
 label insult_menu:
     python:
         insult_dict = [
-            ["You're so full of yourself... do you ever shut up?", "i1", "persistent.insult_counter += 1"],
-            ["I honestly don't understand why the fandom loves you that much...", "i2", "persistent.insult_counter += 1"],
-            ["Look at you [persistent.yuri_nickname]... how pathetic...", "i3", "persistent.insult_counter += 1"],
-            ["How does it feel to NOT be best girl?", "i4", "persistent.insult_counter += 1"],
-            ["You are completely insane, and I don't mean it the good way.", "i5", "persistent.insult_counter += 1"],
-            ["Your brain and your breasts have one thing in common, both are completely empty", "i6", "persistent.insult_counter += 1"],
-            ["Nevermind.", "ch30_loop"]]
+            [__("You're so full of yourself... do you ever shut up?"), "i1", "persistent.insult_counter += 1"],
+            [__("I honestly don't understand why the fandom loves you that much..."), "i2", "persistent.insult_counter += 1"],
+            [__("Look at you [persistent.yuri_nickname]... how pathetic..."), "i3", "persistent.insult_counter += 1"],
+            [__("How does it feel to NOT be best girl?"), "i4", "persistent.insult_counter += 1"],
+            [__("You are completely insane, and I don't mean it the good way."), "i5", "persistent.insult_counter += 1"],
+            [__("Your brain and your breasts have one thing in common, both are completely empty"), "i6", "persistent.insult_counter += 1"],
+            [__("Nevermind."), "ch30_loop"]]
         if persistent.insult_counter >= 6:
             persistent.autoload = "enough_of_your_bullshit"
             renpy.jump("enough_of_your_bullshit")
@@ -225,11 +225,11 @@ label i3:
         $show_chr("A-HCAAA-ABAB")
         python:
             if persistent.male:
-                placeholder = "Master"
+                placeholder = __("Master")
             elif persistent.gender_other:
-                placeholder = "Master"
+                placeholder = __("Master")
             else:
-                placeholder = "Mistress"
+                placeholder = __("Mistress")
         y "Yes, [placeholder], I am so truly and utterly pathetic."
         y "I'm nowhere near as grand as you are, I am nowhere near as intelligent, beautiful and awe-inspiring as you are!"
         $show_chr("A-DCBAA-ABAB")
@@ -279,11 +279,11 @@ label i4:
         y "And I am nowhere near deserving of your kindness..."
         python:
             if persistent.male:
-                placeholder = "Master"
+                placeholder = __("Master")
             elif persistent.gender_other:
-                placeholder = "Master"
+                placeholder = __("Master")
             else:
-                placeholder = "Mistress"
+                placeholder = __("Mistress")
         y "What should I do to make you feel better, [placeholder]? Please! Just say it!"
         $show_chr("A-HCAAA-ABAB")
         y "I will do anything and everything to have your love, [placeholder]!"
@@ -440,9 +440,9 @@ label i6:
                         y "My heart is not empty... and I want this chance to prove it."
                         python:
                             if persistent.lovecheck:
-                                placeholder = "still love"
+                                placeholder = __("still love{#insults}")
                             else:
-                                placeholder = "care for"
+                                placeholder = __("care for{#insults}")
                         y "Because I [placeholder] you [player]."
                         #placeholder =
                         #"still love" if lovecheck is true

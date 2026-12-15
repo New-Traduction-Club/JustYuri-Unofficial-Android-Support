@@ -54,7 +54,7 @@ screen choose_language():
                     Language(None),
                     SetField(persistent, "language", "english"),
                     SetScreenVariable("chosen_lang", "english"),
-                    Show("dialog", message="Enjoy!", ok_action=[Hide("dialog"), Return()])
+                    Show("dialog", message=_("Enjoy!"), ok_action=[Hide("dialog"), Return()])
                     ] style "ok_button_custom"
 
 style ok_button_custom is button:

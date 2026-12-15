@@ -721,13 +721,13 @@ label ch30_intro2:
         python:
             if karma_lvl() >= 4:
                 show_chr("A-AABBA-ADAA")
-                placeholder = "the one who kept me safe all this time..."
+                placeholder = __("the one who kept me safe all this time...")
             if karma_lvl() == 3:
                 show_chr("A-BDBAA-AAAA")
-                placeholder = "my bloodred star..."
+                placeholder = __("my bloodred star...")
             if karma_lvl() <= 2:
                 show_chr("A-CFCAA-AAAA")
-                placeholder = "a monster..."
+                placeholder = __("a monster...")
         y "You are... [placeholder]"
 
         y "Tell me... [player]... tell me about our past..."

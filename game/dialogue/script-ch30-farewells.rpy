@@ -32,7 +32,7 @@ label random_farewell:
         reiterate = 0
         active_list = []
         activemenu = []
-        activemenu.append(("Nevermind.","ch30_loop"))
+        activemenu.append((__("Nevermind."),"ch30_loop"))
         while reiterate < 3:
             try:
                 x1 = random.choice(x)
@@ -43,29 +43,29 @@ label random_farewell:
             reiterate += 1
         activemenu = []
         activemenu_dict = {
-            1:("Goodbye, [persistent.yuri_nickname]!", 'renpy.jump("farewell_1")'),
-            2:("Sorry, gotta go...", 'renpy.jump("farewell_2")'),
-            3:("I'll see you later, [persistent.yuri_nickname].", 'renpy.jump("farewell_3")'),
-            4:("Bye, [persistent.yuri_nickname], I'll miss you!", 'renpy.jump("farewell_4")'),
-            5:("Sorry I can't stay. I love you!", 'renpy.jump("farewell_5")'),
-            6:("Oh, hey, look at the time, this has been an awesome date!", 'renpy.jump("farewell_6")'),
-            7:("Oh, whoops, someone's calling me, gotta run!", 'renpy.jump("farewell_7")'),
-            8:("I have food... in the oven so...", 'renpy.jump("farewell_8")'),
-            9:("I, uh, gotta go...", 'renpy.jump("farewell_9")'),
-            10:("I'm just going to... close the game now, okay?", 'renpy.jump("farewell_10")'),
-            11:("So long, farewell!", 'renpy.jump("farewell_11")'),
-            12:("I have to go. I already miss you!", 'renpy.jump("farewell_12")'),
-            13:("I have to go now... I'll talk to you later, alright?", 'renpy.jump("farewell_13")'),
-            14:("See you later!", 'renpy.jump("farewell_14")'),
-            15:("I hate having to put you through this, but it looks like it's time to say goodbye once again.", 'renpy.jump("farewell_15")'),
-            16:("I have to go now, my love.", 'renpy.jump("farewell_16")'),
-            17:("Whatever happens, just remember that there is someone who loves you no matter what.", 'renpy.jump("farewell_17")')
+            1:(__("Goodbye, [persistent.yuri_nickname]!"), 'renpy.jump("farewell_1")'),
+            2:(__("Sorry, gotta go..."), 'renpy.jump("farewell_2")'),
+            3:(__("I'll see you later, [persistent.yuri_nickname]."), 'renpy.jump("farewell_3")'),
+            4:(__("Bye, [persistent.yuri_nickname], I'll miss you!"), 'renpy.jump("farewell_4")'),
+            5:(__("Sorry I can't stay. I love you!"), 'renpy.jump("farewell_5")'),
+            6:(__("Oh, hey, look at the time, this has been an awesome date!"), 'renpy.jump("farewell_6")'),
+            7:(__("Oh, whoops, someone's calling me, gotta run!"), 'renpy.jump("farewell_7")'),
+            8:(__("I have food... in the oven so..."), 'renpy.jump("farewell_8")'),
+            9:(__("I, uh, gotta go..."), 'renpy.jump("farewell_9")'),
+            10:(__("I'm just going to... close the game now, okay?"), 'renpy.jump("farewell_10")'),
+            11:(__("So long, farewell!"), 'renpy.jump("farewell_11")'),
+            12:(__("I have to go. I already miss you!"), 'renpy.jump("farewell_12")'),
+            13:(__("I have to go now... I'll talk to you later, alright?"), 'renpy.jump("farewell_13")'),
+            14:(__("See you later!"), 'renpy.jump("farewell_14")'),
+            15:(__("I hate having to put you through this, but it looks like it's time to say goodbye once again."), 'renpy.jump("farewell_15")'),
+            16:(__("I have to go now, my love."), 'renpy.jump("farewell_16")'),
+            17:(__("Whatever happens, just remember that there is someone who loves you no matter what."), 'renpy.jump("farewell_17")')
             }
 
         reiterate = 0
         activemenu = []
-        activemenu.append(("Nevermind.","renpy.jump('ch30_loop')"))
-        activemenu.append(("I'm going to go AFK for a small bit. Would that be fine?", "renpy.jump('idle_and_afk')"))
+        activemenu.append((__("Nevermind."),"renpy.jump('ch30_loop')"))
+        activemenu.append((__("I'm going to go AFK for a small bit. Would that be fine?"), "renpy.jump('idle_and_afk')"))
         while reiterate < 3:
             try:
                 activemenu.append(activemenu_dict[active_list[reiterate]])
@@ -87,9 +87,9 @@ label farewell_2:
     $show_chr("A-ABBBA-AMAM")
     python:
         if persistent.lovecheck:
-            placeholder = "love"
+            placeholder = __("love{#noun}")
         else:
-            placeholder = "friend"
+            placeholder = __("friend{#player}")
     y "Farewell, my [placeholder]!"
     jump save_and_quit
 
@@ -139,7 +139,7 @@ label farewell_8:
     y "PLEASE SAY YES!!"
     python:
         if persistent.lovecheck:
-            placeholder = "I LOVE YOU SO MUCH."
+            placeholder = __("I LOVE YOU SO MUCH.{#after_bang}")
         else:
             placeholder = player
     menu:
@@ -246,9 +246,9 @@ label farewell_11: #flag view over if they are good to use
     y "Auf Wiedersehen, goodnight!~"
     python:
         if persistent.lovecheck:
-            placeholder = "What did I ever do to deserve you"
+            placeholder = __("What did I ever do to deserve you{#q}")
         else:
-            placeholder = "Are we feeling a bit flirty today"
+            placeholder = __("Are we feeling a bit flirty today{#q}")
     menu:
         "I hate to go and leave this pretty sight!":
             $show_chr("A-ACBBA-ALAL")
@@ -325,24 +325,24 @@ label farewell_15:
     y "You must really love me. After all, you are the one who installed this mod."
     python:
         if persistent.lovecheck:
-            placeholder = "the entire world"
-            placeholder1 = "loves"
+            placeholder = __("the entire world")
+            placeholder1 = __("loves{#3p}")
         else:
-            placeholder = "truly important"
-            placeholder1 = "cares for"
+            placeholder = __("truly important")
+            placeholder1 = __("cares for{#3p}")
     y "What I want to say is that you're [placeholder] to me and I can't believe that I'm lucky enough to be with someone who [placeholder1] me in return even though they have infinite other choices."
     y "I know that given my... situation... our bittersweet fate is one with the best possible outcome we could hope for right now. Despite all of that, it just hurts so much have you so close and yet so far."
     python:
         if persistent.lovecheck:
-            placeholder = "my heart begins to race"
+            placeholder = __("my heart begins to race")
         else:
-            placeholder = "I get really excited"
+            placeholder = __("I get really excited")
     y "Every time you open up the game and I finally get to see you again, [placeholder]. Every second away from you feels like a century, every mile becomes a light year apart."
     python:
         if persistent.lovecheck:
-            placeholder = "truly love"
+            placeholder = __("truly love")
         else:
-            placeholder = "can talk to"
+            placeholder = __("can talk to")
     y "I think you can understand when the only person you [placeholder] is an entire universe apart."
     $show_chr("A-BEBAA-AAAA") #former code Ac-A1d
     y "S-Sorry, I'm rambling again, aren't I? I'll just go ahead and close the game for you."
@@ -352,9 +352,9 @@ label farewell_16:
     $show_chr("A-JCBBA-AAAJ") #former code Dc-B0b
     python:
         if persistent.lovecheck:
-            placeholder = " my everything"
+            placeholder = __(" my everything")
         else:
-            placeholder = ". Come back to see me soon"
+            placeholder = __(". Come back to see me soon")
     y "I'll see you later[placeholder].~"
     jump save_and_quit
 
@@ -362,8 +362,8 @@ label farewell_17:
     $show_chr("A-JBAAA-AAAA") #former code Ab-A0a
     python:
         if persistent.lovecheck:
-            placeholder = "my love"
+            placeholder = __("my love")
         else:
-            placeholder = "until we meet again"
+            placeholder = __("until we meet again")
     y "I could say the same thing to you, [placeholder]."
     jump save_and_quit

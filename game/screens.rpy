@@ -634,21 +634,21 @@ init -501 screen navigation():
             style_prefix "navigation"
             hbox:
                 if main_menu:
-                    textbutton _("Discord Server") action [Help("open_discord"), Show(screen="dialog", message="Join the Official Just Yuri Community!", ok_action=Hide("dialog"))]
+                    textbutton _("Discord Server") action [Help("open_discord"), Show(screen="dialog", message=_("Join the Official Just Yuri Community!"), ok_action=Hide("dialog"))]
         vbox:
             xpos 30
             ypos 220
             style_prefix "navigation"
             hbox:
                 if main_menu:
-                    textbutton _("Official X") action [Help("open_twitter"), Show(screen="dialog", message="Follow Just Yuri on X!", ok_action=Hide("dialog"))]
+                    textbutton _("Official X") action [Help("open_twitter"), Show(screen="dialog", message=_("Follow Just Yuri on X!"), ok_action=Hide("dialog"))]
         vbox:
             xpos 30
             ypos 260
             style_prefix "navigation"
             hbox:
                 if main_menu:
-                    textbutton _("Official YouTube") action [Help("open_youtube"), Show(screen="dialog", message="Subscribe to Just Yuri's Channel!", ok_action=Hide("dialog"))]
+                    textbutton _("Official YouTube") action [Help("open_youtube"), Show(screen="dialog", message=_("Subscribe to Just Yuri's Channel!"), ok_action=Hide("dialog"))]
         vbox:
             xpos 30
             ypos 300
@@ -693,21 +693,21 @@ init -501 screen navigation():
             style_prefix "navigation"
             hbox:
                 # if renpy.variant("pc"):
-                textbutton _("Discord Server") action [Help("open_discord"), Show(screen="dialog", message="Join the Official Just Yuri Community!", ok_action=Hide("dialog"))]
+                textbutton _("Discord Server") action [Help("open_discord"), Show(screen="dialog", message=_("Join the Official Just Yuri Community!"), ok_action=Hide("dialog"))]
         vbox:
             xpos 30
             ypos 220
             style_prefix "navigation"
             hbox:
                 # if renpy.variant("pc"):
-                textbutton _("Official X") action [Help("open_twitter"), Show(screen="dialog", message="Follow Just Yuri on X!", ok_action=Hide("dialog"))]
+                textbutton _("Official X") action [Help("open_twitter"), Show(screen="dialog", message=_("Follow Just Yuri on X!"), ok_action=Hide("dialog"))]
         vbox:
             xpos 30
             ypos 260
             style_prefix "navigation"
             hbox:
                 # if renpy.variant("pc"):
-                textbutton _("Official YouTube") action [Help("open_youtube"), Show(screen="dialog", message="Subscribe to Just Yuri's Channel!", ok_action=Hide("dialog"))]
+                textbutton _("Official YouTube") action [Help("open_youtube"), Show(screen="dialog", message=_("Subscribe to Just Yuri's Channel!"), ok_action=Hide("dialog"))]
         vbox:
             xpos 30
             ypos 300
@@ -2233,40 +2233,40 @@ screen make_expression():
                 position_marker = positionList[positionIterator]
 
         # Text label
-        text "CURRENT CODE: [temp_code] , [spriteIterator], [position_marker]" xpos 450 yalign 0.90 size 30
+        text _("CURRENT CODE: [temp_code] , [spriteIterator], [position_marker]") xpos 450 yalign 0.90 size 30
 
         # Buttons
-        textbutton "Head" xpos 50 yalign 0.10 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "head") alternate Function(update, "head", -1)
+        textbutton _("Head") xpos 50 yalign 0.10 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "head") alternate Function(update, "head", -1)
 
-        textbutton "Timecycle" xpos 200 yalign 0.10 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "timecycle") alternate Function(update, "timecycle", -1)
-        text "TIMECYCLE: [current_timecycle_marker]" xpos 200 yalign 0.15 size 15
-        textbutton "Glasses" xpos 200 yalign 0.25 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "glasses") alternate Function(update, "glasses", -1)
-        textbutton "Neko" xpos 200 yalign 0.33 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "neko") alternate Function(update, "neko", -1)
+        textbutton _("Timecycle") xpos 200 yalign 0.10 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "timecycle") alternate Function(update, "timecycle", -1)
+        text _("TIMECYCLE: [current_timecycle_marker]") xpos 200 yalign 0.15 size 15
+        textbutton _("Glasses") xpos 200 yalign 0.25 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "glasses") alternate Function(update, "glasses", -1)
+        textbutton _("Neko") xpos 200 yalign 0.33 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "neko") alternate Function(update, "neko", -1)
 
 
-        textbutton "Eyes" xpos 50 yalign 0.25 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "eyes") alternate Function(update, "eyes", -1)
-        textbutton "Mouth" xpos 50 yalign 0.33 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "mouth") alternate Function(update, "mouth", -1)
-        textbutton "Eyebrows" xpos 50 yalign 0.41 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "eyebrows") alternate Function(update, "eyebrows", -1)
-        textbutton "Blush" xpos 50 yalign 0.49 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "blush") alternate Function(update, "blush", -1)
-        textbutton "Cry" xpos 50 yalign 0.57 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "cry") alternate Function(update, "cry", -1)
+        textbutton _("Eyes") xpos 50 yalign 0.25 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "eyes") alternate Function(update, "eyes", -1)
+        textbutton _("Mouth") xpos 50 yalign 0.33 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "mouth") alternate Function(update, "mouth", -1)
+        textbutton _("Eyebrows") xpos 50 yalign 0.41 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "eyebrows") alternate Function(update, "eyebrows", -1)
+        textbutton _("Blush") xpos 50 yalign 0.49 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "blush") alternate Function(update, "blush", -1)
+        textbutton _("Cry") xpos 50 yalign 0.57 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "cry") alternate Function(update, "cry", -1)
 
         #textbutton "UpL" xpos 125 yalign 0.80 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "upL")
-        textbutton "BothArms" xpos 200 yalign 0.80 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "botharms") alternate Function(update, "botharms", -1)
-        textbutton "LowL" xpos 50 yalign 0.72 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "lowL") alternate Function(update, "lowL", -1)
+        textbutton _("BothArms") xpos 200 yalign 0.80 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "botharms") alternate Function(update, "botharms", -1)
+        textbutton _("LowL") xpos 50 yalign 0.72 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "lowL") alternate Function(update, "lowL", -1)
         #textbutton "UpR" xpos 625 yalign 0.80 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "upR")
-        textbutton "LowR" xpos 50 yalign 0.80 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "lowR") alternate Function(update, "lowR", -1)
+        textbutton _("LowR") xpos 50 yalign 0.80 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "lowR") alternate Function(update, "lowR", -1)
 
-        textbutton "Costume" xpos 50 yalign 0.95 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "costume") alternate Function(update, "costume", -1)
+        textbutton _("Costume") xpos 50 yalign 0.95 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "costume") alternate Function(update, "costume", -1)
 
         # END Buttons
-        textbutton "COPY_CODE" xpos 250 yalign 0.99 style "choice_button" action Function(addToClipBoard, temp_code)
-        textbutton "DONE" xpos 700 yalign 0.99 style "choice_button" action Jump("control_panel")
+        textbutton _("COPY_CODE") xpos 250 yalign 0.99 style "choice_button" action Function(addToClipBoard, temp_code)
+        textbutton _("DONE") xpos 700 yalign 0.99 style "choice_button" action Jump("control_panel")
 
         # sprite changer section
-        textbutton "Background" xpos 1100 yalign 0.31 style "choice_button" xmaximum 125 ymaximum 35 action ui.callsinnewcontext("timecycleswitch")
-        textbutton "Sprite" xpos 1100 yalign 0.49 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "sprite") alternate Function(update, "sprite", -1)
+        textbutton _("Background") xpos 1100 yalign 0.31 style "choice_button" xmaximum 125 ymaximum 35 action ui.callsinnewcontext("timecycleswitch")
+        textbutton _("Sprite") xpos 1100 yalign 0.49 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "sprite") alternate Function(update, "sprite", -1)
         #text "Design: [sprite]" xpos 550 yalign 0.85 size 30
-        textbutton "Position" xpos 1100 yalign 0.40 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "position") alternate Function(update, "position", -1)
+        textbutton _("Position") xpos 1100 yalign 0.40 style "choice_button" xmaximum 125 ymaximum 35 action Function(update, "position") alternate Function(update, "position", -1)
 
 
 init -1 python:
@@ -2328,7 +2328,7 @@ screen mod_list():
         vbox:
             xoffset 50
             style_prefix "about"
-            label _("{size=*1.25}" + "Mod List" + "{/size}"):
+            label ("{size=*1.25}" + _("Mod List") + "{/size}"):
                 style_prefix "slider"
             if submods.mod_count == 0:
                 text _("You have no submods installed. Submods can be installed under game/submods.")
@@ -2382,7 +2382,7 @@ screen about():
                 text "[gui.about!t]\n"
 #[erased] and MAS \n
             text (
-                """{b}CURRENT HEAD DEVS{/b}
+                "{b}" + _("CURRENT HEAD DEVS") + "{/b}" + """
 
                 Dandyfoot117
                 Third Project Director.
@@ -2414,7 +2414,7 @@ screen about():
                 Tester.
                 General Input and Helper.
 
-                {b}CURRENT DEVS{/b}
+                """ + "{b}" + _("CURRENT DEVS") + "{/b}" + """
 
                 Shoujo Havoc
                 Commissioned Artists.
@@ -2495,7 +2495,7 @@ screen about():
                 Tester.
 
 
-                {b}CURRENT VERIFIED{/b}
+                """ + "{b}" + _("CURRENT VERIFIED") + "{/b}" + """
 
                 Emilia/Bonnie (EYLO)
                 Verified Writer.
@@ -2537,7 +2537,7 @@ screen about():
                 Verified Artist.
                 Verified Art Editor.
 
-                {b}ASSETS{/b}
+                """ + "{b}" + _("ASSETS") + "{/b}" + """
 
                 Chibi Yuri Sprites by Mouhantain
                 Edits by Seanm0451
@@ -2554,7 +2554,7 @@ screen about():
                 for allowing previous use of some of their Monika sprites and the initial Menu code before Unknown's retooling, as well as the past Talk button.
 
 
-                {b}EX-DEVS{/b}
+                """ + "{b}" + _("EX-DEVS") + "{/b}" + """
 
                 Poosi
                 Original Owner.
@@ -2901,7 +2901,7 @@ screen about():
                 HDY Writer.
 
 
-                {b}EX-VERIFIED{/b}
+                """ + "{b}" + _("EX-VERIFIED") + "{/b}" + """
 
                 Gravard
                 For Writing Idle 67.

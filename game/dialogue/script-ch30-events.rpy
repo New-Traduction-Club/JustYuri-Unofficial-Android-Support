@@ -2050,7 +2050,7 @@ label holiday:
             $show_chr("A-GCAAA-ABAE")
             python:
                 if persistent.lovecheck:
-                    placeholder = "my love"
+                    placeholder = __("my love")
                 else:
                     placeholder = player
             y "Thank you, Merry Christmas, [placeholder]!"
@@ -2059,7 +2059,7 @@ label holiday:
             $show_chr("A-GCAAA-ABAE")
             python:
                 if persistent.lovecheck:
-                    placeholder = "my love"
+                    placeholder = __("my love")
                 else:
                     placeholder = player
             y "Thank you, Merry Christmas [placeholder]!"
@@ -2095,9 +2095,9 @@ label new_year_2021:
                 y "You've always been so strong. You always tried to cheer me up when you were probably the one who needed a shoulder..."
                 python:
                     if persistent.lovecheck:
-                        placeholder = "lover"
+                        placeholder = __("lover{#fem}")
                     else:
-                        placeholder = "friend"
+                        placeholder = __("friend{#fem}")
                 $show_chr("A-AFBAA-ABAB")
                 y "I always tried to be a good [placeholder] for you. Did I... at least somewhat succeed?"
                 menu:
@@ -2188,9 +2188,9 @@ label yuritoast_hk:
     $show_chr("A-CCBAA-ALAL")
     python:
         if persistent.lovecheck:
-            placeholder = "my dearest love"
+            placeholder = __("my dearest love")
         else:
-            placeholder = "my friend"
+            placeholder = __("my friend")
     y "A toast to you, [placeholder]."
     y "To the one who brought me so much joy, to the one who's continually presenting me with opportunities of happiness."
     $show_chr("A-ICBBA-ALAL")
@@ -2263,15 +2263,15 @@ label playerres:
     $show_chr("A-ACAAA-ABAB")
     python:
         if persistent.lovecheck:
-            placeholder = "I want you to walk this path together with me, for I truly love you, and I want us to be together for every step that we take into the future."
+            placeholder = __("I want you to walk this path together with me, for I truly love you, and I want us to be together for every step that we take into the future.")
         else:
             if karma_lvl() >= 3:
                 if sanity_lvl() > 2:
-                    placeholder = "I want you to walk together with me, for you are the one who granted me this chance at happiness..."
+                    placeholder = __("I want you to walk together with me, for you are the one who granted me this chance at happiness...")
                 else:
-                    placeholder = "I want you to walk this path together with me, so that we may be together forever."
+                    placeholder = __("I want you to walk this path together with me, so that we may be together forever.")
             else:
-                placeholder = "I want you to walk this path together with me, despite everything."
+                placeholder = __("I want you to walk this path together with me, despite everything.")
     y "[placeholder]"
     y "Did you make up your new year's resolution as well?"
     menu:
@@ -2318,7 +2318,7 @@ label playerres:
             $show_chr("A-EAABA-ALAL")
             python:
                 if persistent.lovecheck:
-                    placeholder = "darling"
+                    placeholder = __("darling")
                 else:
                     placeholder = player
             y "I'm so glad that you want to spend more time with me, [placeholder]!"
@@ -3312,7 +3312,7 @@ label choco_timer:
     screen choco_timer():
         vbox:
             style_prefix "talkbutton"
-            textbutton "Enter" action Jump("choco_wait")
+            textbutton _("Enter") action Jump("choco_wait")
             xalign 0.50
             yalign 0.25
 

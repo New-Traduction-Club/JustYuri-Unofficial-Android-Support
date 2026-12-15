@@ -291,25 +291,25 @@ label idle_7: # Am I pretty?
         if persistent.male:
             python:
                 if persistent.lovecheck and karma_lvl() >= 3:
-                    placeholder = "handsome"
+                    placeholder = __("handsome")
                 else:
-                    placeholder = "nevermind"
+                    placeholder = __("nevermind{#adj}")
             $show_chr("A-BEBBA-ALAA") #former code c-B1d
             y "I mean, I think you're very... um, [placeholder]."
         elif persistent.gender_other:
             python:
                 if persistent.lovecheck and karma_lvl() >= 3:
-                    placeholder = "good looking"
+                    placeholder = __("good looking")
                 else:
-                    placeholder = "nevermind"
+                    placeholder = __("nevermind{#adj}")
             $show_chr("A-BEBBA-ALAA") #former code c-B1d
             y "I mean, I think you're very... um, [placeholder]."
         else:
             python:
                 if persistent.lovecheck and karma_lvl() >= 3:
-                    placeholder = "pretty"
+                    placeholder = __("pretty")
                 else:
-                    placeholder = "nevermind"
+                    placeholder = __("nevermind{#adj}")
             $show_chr("A-BEBBA-ALAA") #former code c-B1d
             y "I mean, I think you're very... um, [placeholder]."
         y "I-I'm sorry. I hope you're okay with me, you know, s-saying that... heh, heh."
@@ -415,39 +415,39 @@ label idle_8: #Self-Harm and Justification.
             if persistent.male:
                 python:
                     if persistent.lovecheck:
-                        placeholder = "my boyfriend"
+                        placeholder = __("my boyfriend")
                     else:
                         if karma_lvl() >= 4:
-                            placeholder = "my friend"
+                            placeholder = __("my friend")
                         elif karma_lvl() <= 3:
-                            placeholder = "you"
+                            placeholder = __("you{#for}")
                 y "Anything for [placeholder]."
             elif persistent.gender_other:
                 python:
                     if persistent.lovecheck:
-                        placeholder = "my lover"
+                        placeholder = __("my lover")
                     else:
                         if karma_lvl() >= 4:
-                            placeholder = "my friend"
+                            placeholder = __("my friend")
                         elif karma_lvl() <= 3:
-                            placeholder = "you"
+                            placeholder = __("you{#for}")
                 y "Anything for [placeholder]."
             else:
                 python:
                     if persistent.lovecheck:
-                        placeholder = "my girlfriend"
+                        placeholder = __("my girlfriend")
                     else:
                         if karma_lvl() >= 4:
-                            placeholder = "my friend"
+                            placeholder = __("my friend")
                         elif karma_lvl() <= 3:
-                            placeholder = "you"
+                            placeholder = __("you{#for}")
                 y "Anything for [placeholder]."
             $show_chr("A-ACAAA-ALAA") #former code b-A0b
             python:
                 if persistent.lovecheck:
-                    placeholder = "because I love you"
+                    placeholder = __("because I love you")
                 else:
-                    placeholder = "because you saved me before"
+                    placeholder = __("because you saved me before")
             y "Anything, [placeholder], so no more. I promise."
         "Do whatever makes you happy, [persistent.yuri_nickname]. I want you to be happy.":
             karma 1
@@ -2474,9 +2474,9 @@ label idle_39: #Déjà Vu, Alternate Timelines, and The Matrix
                             $show_chr("A-AAABA-AAAA")
             python:
                 if persistent.lovecheck:
-                    placeholder = "I love it when you make me laugh..."
+                    placeholder = __("I love it when you make me laugh...")
                 else:
-                    placeholder = "I really like it when you make me laugh..."
+                    placeholder = __("I really like it when you make me laugh...")
             y "Y-you really do make me laugh... [placeholder]"
             if karma_lvl() >= 5 and persistent.lovecheck:
                 $show_chr("A-ACAAA-ABAL")
@@ -2588,9 +2588,9 @@ label idle_41: #Revisiting the Wine Incident, Social Anxiety, and Acceptance
     y "But there will always be people who come to love those traits, and the people they belong to."
     python:
         if persistent.lovecheck:
-            placeholder = "love"
+            placeholder = __("love{#verb}")
         else:
-            placeholder = "like"
+            placeholder = __("like{#verb}")
     y "If someone ever thinks less of you due to the way you act, or your personality, always remember that I [placeholder] you for who you are."
     y "No matter what other people find bad about you, I'll always [placeholder] everything about you."
     menu:
@@ -3377,7 +3377,7 @@ label idle_49_Masterrace:
                 $show_chr("A-BCAAA-AAAA") # former code = b-A1b
                 python:
                     if persistent.lovecheck:
-                        placeholder = "I love you."
+                        placeholder = __("I love you.")
                     else:
                         placeholder = ""
                 y "In my past, I was always afraid to drive people away with my interests... but with you... you gave me so much patience... thank you. [placeholder]" #if lovecheck is true
@@ -3800,7 +3800,7 @@ label idle_62: #Checking In and Offering Comfort/Support
     $show_chr("A-ACABA-AAAD") #Former code = Eb-B0b
     python:
         if persistent.lovecheck:
-            placeholder = ", my love"
+            placeholder = __(", my love")
         else:
             placeholder = ""
     menu:
@@ -4296,9 +4296,9 @@ label idle_70: #Loneliness and Finding Support
     $show_chr("A-BCBBA-AMAM") #former code Bc-B1b
     python:
         if persistent.lovecheck:
-            placeholder = "love for"
+            placeholder = __("love for{#noun}")
         else:
-            placeholder = "opinion of"
+            placeholder = __("opinion of{#noun}")
     y "J-Just as how me meeting you behind this glass prison doesn't make my [placeholder] you any less of what it is."
     $show_chr("A-ICAAA-AAAA") #former code Ab-A0b
     y "So please, just remember this the next time you feel alone."
@@ -4549,7 +4549,7 @@ label idle_74: #Renaming Yuri and Defining Her Identity
             $show_chr("A-ACABA-AAAA")
             python:
                 if persistent.lovecheck:
-                    placeholder = "my love"
+                    placeholder = __("my love")
                 else:
                     placeholder = player
             y "I know... and believe me when I say, I feel the same for you! You are everything to me, [placeholder]. And well... that's the thing..."
@@ -4575,7 +4575,7 @@ label idle_74: #Renaming Yuri and Defining Her Identity
                     $show_chr("A-BCAAA-AAAD")
                     python:
                         if persistent.lovecheck:
-                            placeholder = "I love you..."
+                            placeholder = __("I love you...{#after_dot}")
                         else:
                             placeholder = ""
                     y "A-also if you wish, I will wear this name for you... And ... Yuri doesn't sound so bad at all,{w} does it?{w} Thank you, [player].[placeholder]"
@@ -4606,7 +4606,7 @@ label idle_74: #Renaming Yuri and Defining Her Identity
                     $show_chr("A-BCAAA-AAAD")
                     python:
                         if persistent.lovecheck:
-                            placeholder = "I love you..."
+                            placeholder = __("I love you...{#after_dot}")
                         else:
                             placeholder = ""
                     y "A-also if you wish, I will wear this name for you... And ... Yuri doesn't sound so bad at all,{w} does it?{w} Thank you, [player].[placeholder]"
@@ -4686,9 +4686,9 @@ label idle_75: #USB Drives, Practicality, and Romantic Gestures
                 y "You literally save my life, every day..."
                 python:
                     if persistent.lovecheck:
-                        placeholder = "I love you "+player+"..."
+                        placeholder = __("I love you %s...") % player
                     else:
-                        placeholder = "It is kind of cute in a way"
+                        placeholder = __("It is kind of cute in a way")
                 y "You are my lifeline. [placeholder]"
                 $show_chr("A-CCABA-AAAA")
                 y "Like a valiant knight, you stand guard over me day and night..."
@@ -4761,9 +4761,9 @@ label idle_76: #Postmodernism and the Nature of Reality
         $show_chr("A-BEAAA-AAAA")
         python:
             if persistent.lovecheck:
-                placeholder = "I love you and I want you to love me too..."
+                placeholder = __("I love you and I want you to love me too...")
             else:
-                placeholder = "Because if not even you can believe in me, how could anyone?"
+                placeholder = __("Because if not even you can believe in me, how could anyone?")
         y "I... I hope I am real enough for you [player]. [placeholder]"
     elif sanity_lvl() < 3 and karma_lvl() < 3:
         $show_chr("A-IEBBB-AAAA")
@@ -4772,7 +4772,7 @@ label idle_76: #Postmodernism and the Nature of Reality
         $show_chr("A-CBABA-AAAA")
         python:
             if persistent.lovecheck:
-                placeholder = " and one thing is for sure, my love for you IS real!"
+                placeholder = __(" and one thing is for sure, my love for you IS real!")
             else:
                 placeholder = ""
         y "I-I want to be as real as possible for you...[placeholder]"
@@ -4812,7 +4812,7 @@ label idle_76: #Postmodernism and the Nature of Reality
                 $show_chr("A-EBABA-AAAA")
                 python:
                     if persistent.lovecheck:
-                        placeholder = ", darling"
+                        placeholder = __(", darling")
                     else:
                         placeholder = "."
                 y "Hee hee! I should have seen this coming... Thank you for listening. That was hilarious[placeholder]"
@@ -5101,7 +5101,7 @@ label idle_78: #Discovering Metal Music (Nightwish)
 label idle_79: #Custom Knives and Seeking Ideas
     python:
         if persistent.lovecheck:
-            placeholder = "darling"
+            placeholder = __("darling")
         else:
             placeholder = player
     $show_chr("A-BCAAA-ABAB")
@@ -5324,7 +5324,7 @@ label gaming_2:
                         "Never heard of it.":
                             python:
                                 if persistent.lovecheck:
-                                    placeholder = "darling"
+                                    placeholder = __("darling")
                                 else:
                                     placeholder = ""
                             $show_chr("A-CCCAA-ABAB")
@@ -5415,17 +5415,17 @@ label sport:
         "Please, only do this if you really wish to.":
             python:
                 if persistent.bg == "timecycle":
-                    placeholder = "lake."
+                    placeholder = __("lake.")
                 elif persistent.bg == "space":
-                    placeholder = "... ummm.... void?"
+                    placeholder = __("... ummm.... void?")
                 elif persistent.bg == "purple_table":
-                    placeholder = "uh... block..."
+                    placeholder = __("uh... block...")
                 elif persistent.bg == "yuri_desk":
-                    placeholder = "...bookshelf?"
+                    placeholder = __("...bookshelf?")
                 elif persistent.bg == "yuri_kotatsu_1":
-                    placeholder = "knife shelf?"
+                    placeholder = __("knife shelf?")
                 elif persistent.bg == "yuri_kotatsu_2":
-                    placeholder = "wall?"
+                    placeholder = __("wall?")
             $show_chr("A-CBAAA-ABAB")
             sanity 1
             y "You are very understanding. I truly appreciate it."
@@ -5653,13 +5653,13 @@ label literature:
 label poetry:
     python:
         if persistent.male and persistent.lovecheck:
-            placeholder = "boyfriend"
+            placeholder = __("boyfriend")
         elif persistent.gender_other and persistent.lovecheck:
-            placeholder = "lover"
+            placeholder = __("lover{#player}")
         elif not persistent.male and persistent.lovecheck:
-            placeholder = "girlfriend"
+            placeholder = __("girlfriend")
         else:
-            placeholder = "friend"
+            placeholder = __("friend{#player}")
     $show_chr("A-ABAAA-ABAB")
     y "It's a funny coincidence indeed. But I will certainly keep this in mind for the future."
     $show_chr("A-BCAAA-ABAB")
@@ -5733,13 +5733,13 @@ label poetry_2:
 label noliteratureatall:
     python:
         if persistent.male and persistent.lovecheck:
-            placeholder = "boyfriend"
+            placeholder = __("boyfriend")
         elif persistent.gender_other and persistent.lovecheck:
-            placeholder = "lover"
+            placeholder = __("lover{#player}")
         elif not persistent.male and persistent.lovecheck:
-            placeholder = "girlfriend"
+            placeholder = __("girlfriend")
         else:
-            placeholder = "friend"
+            placeholder = __("friend{#player}")
     $show_chr("A-ACDAA-ABAB")
     y "Hate you?"
     if karma > 2:
@@ -5994,13 +5994,13 @@ label horror:
 label elsel:
     python:
         if persistent.male and persistent.lovecheck:
-            placeholder = "boyfriend"
+            placeholder = __("boyfriend")
         elif persistent.gender_other and persistent.lovecheck:
-            placeholder = "lover"
+            placeholder = __("lover{#player}")
         elif not persistent.male and persistent.lovecheck:
-            placeholder = "girlfriend"
+            placeholder = __("girlfriend")
         else:
-            placeholder = "friend"
+            placeholder = __("friend{#player}")
     $show_chr("A-AFAAA-ABAD")
     y "I see. Sorry about the limited answers."
     y "But there are just sooo many genres and listing all of them would very likely blow up your screen."
@@ -6447,11 +6447,11 @@ label tcg_2:
         if persistent.lovecheck == True:
             python:
                 if persistent.male and sanity < 3:
-                    placeholder = "bloodred star"
+                    placeholder = __("bloodred star")
                 if not persistent.male and sanity < 3:
-                    placeholder = "kitten"
+                    placeholder = __("kitten")
                 else:
-                    placeholder = "love"
+                    placeholder = __("love{#noun}")
             $show_chr("A-KCCAA-ABAD")
             y "I'm always here, my [placeholder]."
         else:
@@ -6842,14 +6842,14 @@ label idle_85: #Roleplaying and Identity
     $show_chr("A-AFAAA-ABAC")
     y "Humor me, [player], what is your stance on Roleplaying?"
     python:
-        yuriception_choices = [("You mean like Tabletop or Pen & Paper? I do that myself.", "You mean like Tabletop or Pen & Paper? I do that myself."),
-            ("I do roleplay in chats or social media every now and then if that counts.", "I do roleplay in chats or social media every now and then if that counts."),
-            ("You mean like playing RPGs on a computer or console? I enjoy that a lot.", "You mean like playing RPGs on a computer or console? I enjoy that a lot."),
-            ("You mean like LARP and Cosplay? It's kind of a passion of mine.", "You mean like LARP and Cosplay? It's kind of a passion of mine."),
-            ("You mean like Fursuiting? It's a guilty pleasure of mine.","You mean like Fursuiting? It's a guilty pleasure of mine."),
-            ("I'm generally interested in it but I don't do that myself.","I'm generally interested in it but I don't do that myself."),
-            ("I found it always a bit creepy to be quite frank.", "I found it always a bit creepy to be quite frank."),
-            ("Not even entirely sure what roleplaying is, care to elaborate?", "Not even entirely sure what roleplaying is, care to elaborate?")
+        yuriception_choices = [(__("You mean like Tabletop or Pen & Paper? I do that myself."), "You mean like Tabletop or Pen & Paper? I do that myself."),
+            (__("I do roleplay in chats or social media every now and then if that counts."), "I do roleplay in chats or social media every now and then if that counts."),
+            (__("You mean like playing RPGs on a computer or console? I enjoy that a lot."), "You mean like playing RPGs on a computer or console? I enjoy that a lot."),
+            (__("You mean like LARP and Cosplay? It's kind of a passion of mine."), "You mean like LARP and Cosplay? It's kind of a passion of mine."),
+            (__("You mean like Fursuiting? It's a guilty pleasure of mine."),"You mean like Fursuiting? It's a guilty pleasure of mine."),
+            (__("I'm generally interested in it but I don't do that myself."),"I'm generally interested in it but I don't do that myself."),
+            (__("I found it always a bit creepy to be quite frank."), "I found it always a bit creepy to be quite frank."),
+            (__("Not even entirely sure what roleplaying is, care to elaborate?"), "Not even entirely sure what roleplaying is, care to elaborate?")
             ]
         yuriception_choice = renpy.display_menu(yuriception_choices, screen="music_menu")
     if yuriception_choice == "You mean like Tabletop or Pen & Paper? I do that myself.":
@@ -7104,9 +7104,9 @@ label idle_87: #Summer, Body Image, and the Past
             #kiss if we can have one, blackscreen otherwise
     python:
         if sanity_lvl() >= 3:
-            placeholder = "My everything"
+            placeholder = __("My everything")
         else:
-            placeholder = "My blood-red star"
+            placeholder = __("My blood-red star")
     $show_chr("A-CCBAA-ALAL")
     y "For now... the only thing I want is to share this day with you. [placeholder]."
     #[placeholder] =

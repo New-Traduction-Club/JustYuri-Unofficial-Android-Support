@@ -327,7 +327,7 @@ screen dates_and_dreams(dict_items, type):
         if(current_dream_chart>0):
             imagebutton xalign 0.01 yalign 0.97 auto "gui/arrow_button_left_%s.png" action Function(Move_left, dict_items)
 
-        textbutton "Back":
+        textbutton _("Back"):
             xpos 585
             yalign 0.97
             style "scrollable_menu_button"
@@ -1779,7 +1779,7 @@ label teadate_timer:
     screen tea_timer():
         vbox:
             style_prefix "talkbutton"
-            textbutton "Enter" action Jump("Wait")
+            textbutton _("Enter") action Jump("Wait")
             xalign 0.50
             yalign 0.25
 

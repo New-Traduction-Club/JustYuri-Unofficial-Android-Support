@@ -59,9 +59,9 @@ label c1:
         y "For that, I can never express just how grateful to you I truly am."
         python:
             if persistent.lovecheck:
-                placeholder = "my love"
+                placeholder = __("my love")
             else:
-                placeholder = "my dear friend"
+                placeholder = __("my dear friend")
         y "Thank you, [placeholder]... thank you for everything."
     elif sanity_lvl() <= 2 and karma_lvl() >= 4:
         if persistent.lovecheck:
@@ -259,9 +259,9 @@ label c3:
         $show_chr("A-GCBAA-AEAB")
         python:
             if persistent.lovecheck:
-                placeholder = "the love of my life"
+                placeholder = __("the love of my life")
             else:
-                placeholder = "my dearest friend"
+                placeholder = __("my dearest friend")
         y "For you, [player], are [placeholder], and I am always happy to be by your side, in times both good and bad..." 
         #Placeholder =
         #"my dearest friend" if lovecheck is FALSE
@@ -277,11 +277,11 @@ label c3:
         $show_chr("A-HCBBA-ABAB")
         python:
             if persistent.male:
-                placeholder = "overlord"
+                placeholder = __("overlord")
             elif persistent.gender_other:
-                placeholder = "master"
+                placeholder = __("master{#glorious}")
             else:
-                placeholder = "mistress"
+                placeholder = __("mistress{#glorious}")
         y "Mmm, It's driving me mad! I love nothing more than making you feel good, my glorious [placeholder]..."
         y "Remember, I am always happy to serve you in any way I can~"
     elif sanity_lvl() >= 3 and karma_lvl() <= 2:
@@ -340,9 +340,9 @@ label c4:
         y "You are all I have, [player]... you are all I need."
         python:
             if persistent.lovecheck:
-                placeholder = "You are truly my one and only love"
+                placeholder = __("You are truly my one and only love")
             else:
-                placeholder = "Because you are the dearest friend I could ever hope to have"
+                placeholder = __("Because you are the dearest friend I could ever hope to have")
         y "[placeholder]... [player]"
     elif sanity_lvl() <= 2 and karma_lvl() >= 4:
     #Karma 4-5, Sanity 1-2
@@ -463,11 +463,11 @@ label c5:
         y "I want to whisper lovely rhymes and lewd promises to it..."
         python:
             if persistent.male:
-                placeholder = "man"
+                placeholder = __("man{#dreams}")
             elif persistent.gender_other:
-                placeholder = "person"
+                placeholder = __("person{#dreams}")
             else:
-                placeholder = "woman"
+                placeholder = __("woman{#dreams}")
         y "For you, [player], are the [placeholder] of my dreams..."
         y "But it is not only your heart I want to touch..."
         y "Every drop of blood in my veins screams for your body..."
@@ -542,9 +542,9 @@ label c6:
         y "O-oh, my!~"
         python:
             if persistent.lovecheck:
-                placeholder = "in love with"
+                placeholder = __("in love with")
             else:
-                placeholder = "close to"
+                placeholder = __("close to")
         y "The fact that you really feel that way towards me makes me feel so much more [placeholder] you..."
         $show_chr("A-GCBAA-AEAB")
         y "You're just adorable, darling~!"
@@ -575,11 +575,11 @@ label c6:
         hide yuri_lewdhug
         python:
             if persistent.male:
-                placeholder = "my lord"
+                placeholder = __("my lord")
             elif persistent.gender_other:
-                placeholder = "my master"
+                placeholder = __("my master")
             else:
-                placeholder = "my mistress"
+                placeholder = __("my mistress")
         y "I'm all yours, [placeholder], you can do with me as you wish!"
         y "I'm the only one who can fulfill all your desires!"
         y "Oh, how much I love you, [player]..."
@@ -658,9 +658,9 @@ label c7:
         $show_chr("A-BCAAA-ABAB")
         python:
             if persistent.lovecheck:
-                placeholder = "kiss"
+                placeholder = __("kiss{#get}")
             else:
-                placeholder = "hug"
+                placeholder = __("hug{#get}")
         y "Will I get a [placeholder] now?"
         y "Would it be too much to say that I'm proud of myself as well?"
         y "We have endured so much together, and we have spent so much time together..."

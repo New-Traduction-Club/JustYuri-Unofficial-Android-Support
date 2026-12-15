@@ -731,11 +731,11 @@ label a14:
         $ show_chr("A-CCAAA-AAAE")
         python:
             if sanity_lvl() <= 2:
-                placeholder = "raging thunder and the delightful screaming of the people caught outside"
+                placeholder = __("raging thunder and the delightful screaming of the people caught outside")
             if sanity_lvl() == 3:
-                placeholder = "raging thunder"
+                placeholder = __("raging thunder")
             if sanity_lvl() >= 4:
-                placeholder = "occasional lightning on the horizon"
+                placeholder = __("occasional lightning on the horizon")
         y "Deep gray clouds darkening the sky, maybe illuminated by [placeholder]..."
         #[placeholder] =
         #"Raging thunder and the delightful screaming of the people caught outside" if Sanity is 1 or 2
@@ -1500,22 +1500,22 @@ label specialpoems:
     window hide
     python:
         specialpoem_choices = [
-            ("Club Doki Doki, by belwynn", "specialpoems_club"),
-            ("Opacity, by LilyAnon", "specialpoems_opacity"),
-            ("The Mold Grows, by The Ocean Survivor", "specialpoems_mold"),
-            ("Love Hurts, by Brian", "specialpoems_love"),
-            ("Temptation and Hope, Delstraw#7128", "specialpoems_temptation"),
-            ("Another Crow, by MFC4#8082", "specialpoems_crow"),
-            ("Real Enough, by KJ#4810", "specialpoems_real"),
-            ("Far Lights, by Barton222", "specialpoems_far"),
-            ("Living Mask, by Horderlock", "specialpoems_living"),
-            ("Beachhead, by Journal Updater#3924", "specialpoems_beachhead"),
-            ("Binary Heartbeat, by Dalek", "specialpoems_binaryheartbeat"),
-            ("All Hallows Eve, by Depresso Espresso#4384", "specialpoems_allhallowseve"),
-            ("== When parallels intersect=-<3, by Dandyfoot177#9873", "specialpoems_parallels"),
-            ("I can't, by PiX911#4952", "specialpoems_icant"),
-            ("My Yuri, by Kurisu#2947", "specialpoems_myyuri"),
-            ("Nevermind", "poetrymenu")
+            (__("Club Doki Doki, by belwynn"), "specialpoems_club"),
+            (__("Opacity, by LilyAnon"), "specialpoems_opacity"),
+            (__("The Mold Grows, by The Ocean Survivor"), "specialpoems_mold"),
+            (__("Love Hurts, by Brian"), "specialpoems_love"),
+            (__("Temptation and Hope, Delstraw#7128"), "specialpoems_temptation"),
+            (__("Another Crow, by MFC4#8082"), "specialpoems_crow"),
+            (__("Real Enough, by KJ#4810"), "specialpoems_real"),
+            (__("Far Lights, by Barton222"), "specialpoems_far"),
+            (__("Living Mask, by Horderlock"), "specialpoems_living"),
+            (__("Beachhead, by Journal Updater#3924"), "specialpoems_beachhead"),
+            (__("Binary Heartbeat, by Dalek"), "specialpoems_binaryheartbeat"),
+            (__("All Hallows Eve, by Depresso Espresso#4384"), "specialpoems_allhallowseve"),
+            (__("== When parallels intersect=-<3, by Dandyfoot177#9873"), "specialpoems_parallels"),
+            (__("I can't, by PiX911#4952"), "specialpoems_icant"),
+            (__("My Yuri, by Kurisu#2947"), "specialpoems_myyuri"),
+            (__("Nevermind"), "poetrymenu")
         ]
         music_choice = renpy.display_menu(specialpoem_choices, screen="music_menu")
         renpy.jump(music_choice)
@@ -2877,7 +2877,7 @@ label a24: #Title in the Talk menu would be "Mind if I talk about how I'm feelin
     $ show_chr("A-ACGBA-AAAD") #former code Eb-B0b
     python:
         if persistent.lovecheck:
-            placeholder = ", my love"
+            placeholder = __(", my love")
         else:
             placeholder = ""
     y "How are you feeling[placeholder]?"
@@ -2915,9 +2915,9 @@ label a24: #Title in the Talk menu would be "Mind if I talk about how I'm feelin
             y "[player], I want you to know, no matter how bad things get for you, I'm always here to talk."
             python:
                 if persistent.lovecheck:
-                    placeholder = "love"
+                    placeholder = __("love{#verb}")
                 else:
-                    placeholder = "care about"
+                    placeholder = __("care about{#verb}")
             y "It hurts to know that I can't do much for you, but I just want you to know that I [placeholder] you, [player]."
             #if lovecheck = true "love"
             #if lovecheck = false "care about"
@@ -3014,9 +3014,9 @@ label a24: #Title in the Talk menu would be "Mind if I talk about how I'm feelin
                 $ show_chr("A-IBGBA-AAAA") #former code Ab-B0a
                 python:
                     if persistent.lovecheck:
-                        placeholder = "love"
+                        placeholder = __("love{#verb}")
                     else:
-                        placeholder = "care for"
+                        placeholder = __("care for{#verb}")
                 y "I [placeholder] you [player], please get some sleep."
                 #placeholder=
                 #"love" if lovecheck is true
@@ -3030,9 +3030,9 @@ label a24: #Title in the Talk menu would be "Mind if I talk about how I'm feelin
                 $ show_chr("A-ICGBA-AAAA") #former code Ab-B0b
                 python:
                     if persistent.lovecheck:
-                        placeholder = "love"
+                        placeholder = __("love{#verb}")
                     else:
-                        placeholder = "care for"
+                        placeholder = __("care for{#verb}")
                 y "I [placeholder] you [player], please get some sleep."
                 #placeholder=
                 #"love" if lovecheck is true
@@ -3049,9 +3049,9 @@ label a24: #Title in the Talk menu would be "Mind if I talk about how I'm feelin
                 $ show_chr("A-ICGBA-AAAA") #former code Ab-B0b
                 python:
                     if persistent.lovecheck:
-                        placeholder = "love"
+                        placeholder = __("love{#verb}")
                     else:
-                        placeholder = "care for"
+                        placeholder = __("care for{#verb}")
                 y "...Anyway, I [placeholder] you, and I hate to see you all exhausted, so please, get some sleep, for me?"
                 #placeholder=
                 #"love" if lovecheck is true
@@ -3070,9 +3070,9 @@ label a24: #Title in the Talk menu would be "Mind if I talk about how I'm feelin
                 $ show_chr("A-CFBBA-AAAA") #former code Ac-B2e
                 python:
                     if persistent.lovecheck:
-                        placeholder = "love"
+                        placeholder = __("love{#verb}")
                     else:
-                        placeholder = "care for"
+                        placeholder = __("care for{#verb}")
                 y "I [placeholder] you, [player], please take care of yourself."
             else:
                 #placeholder=
@@ -3128,9 +3128,9 @@ label a24: #Title in the Talk menu would be "Mind if I talk about how I'm feelin
             $ show_chr("A-ICGBA-AAAA") #former code Ac-B0b
             python:
                 if persistent.lovecheck:
-                    placeholder = "love"
+                    placeholder = __("love{#verb}")
                 else:
-                    placeholder = "care for"
+                    placeholder = __("care for{#verb}")
             y "...I [placeholder] you, [player]."
             #placeholder=
             #"love" if lovecheck is true
@@ -3150,7 +3150,7 @@ label a25:
         y "Was that really necessary [player]?"
         python:
             if persistent.lovecheck:
-                placeholder = "already barely existing"
+                placeholder = __("already barely existing")
             else:
                 placeholder = ""
         y "That is really disrespectful, maybe even a breach of my [placeholder] trust."
@@ -3721,7 +3721,7 @@ label a27: #Nickname code, still needs custom option fixed and facial expression
         "Custom":
             $ done = False
             while not done:
-                $ inputname = renpy.input("What kind of nickname would you prefer to call me by now?",allow="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ -_♥",length=20).strip(' \t\n\r')
+                $ inputname = renpy.input(__("What kind of nickname would you prefer to call me by now?"),allow="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ -_♥",length=20).strip(' \t\n\r')
                 $ lowername = inputname.lower()
                 if not lowername:
                     y "Please try again."
@@ -3967,9 +3967,9 @@ label nicknamereactions:
         elif sanity_lvl() == 4:
             python:
                 if persistent.lovecheck:
-                    placeholder == " with you"
+                    placeholder = __(" with you")
                 else:
-                    placeholder == ""
+                    placeholder = ""
             $show_chr("A-CGBAA-ABAE")
             y "Because I have the feeling that I can never truly have my happy ending[placeholder] until I uncover this mystery...."
         elif sanity_lvl() == 3:
@@ -4585,7 +4585,7 @@ label a30:
     y "Oh, please excuse my ramblings there... "
     python:
         if persistent.lovecheck:
-            placeholder = ", my love"
+            placeholder = __(", my love")
         else:
             placeholder = ""
     y "What do you enjoy about nature[placeholder]?"
@@ -4614,7 +4614,7 @@ label a30:
                 $ show_chr("A-JBAAA-AMAM") #former code Bb-A0a
                 python:
                     if persistent.lovecheck:
-                        placeholder = " Love you~"
+                        placeholder = __(" Love you~")
                     else:
                         placeholder = ""
                 y "Heh... Anyway thanks for listening to all that [player].[placeholder]"
@@ -4623,7 +4623,7 @@ label a30:
                 y "O-oh, the creatures, you say? Ehehehe..."
                 python:
                     if persistent.lovecheck:
-                        placeholder = ", my dear"
+                        placeholder = __(", my dear")
                     else:
                         placeholder = ""
                 y "I can agree from all the written works and pictures I have seen that fauna can come in all lovely forms[placeholder]."
@@ -4838,9 +4838,9 @@ label a30:
                 $ show_chr("A-CCGAA-AMAM") #former code Bb-A2b
                 python:
                     if persistent.lovecheck:
-                        placeholder = "huddled"
+                        placeholder = __("huddled")
                     else:
-                        placeholder = "sitting"
+                        placeholder = __("sitting")
                 y "Maybe just try gazing at the night sky out the window while [placeholder] together with a good book or other written work. Perhaps some tea or other beverages can be in order."
                 #[placeholder] =
                 #"huddled" if lovecheck is true
@@ -5430,7 +5430,7 @@ label a34:
         y "So what shall I call you from now on?"
     $ done = False
     while not done:
-        $ inputname = renpy.input("Please enter your name",allow=" abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",length=20).strip(' \t\n\r')
+        $ inputname = renpy.input(__("Please enter your name"),allow=" abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",length=20).strip(' \t\n\r')
         $ lowername = inputname.lower()
         if not lowername:
             "Please try again."
@@ -5446,18 +5446,18 @@ label a34:
 label a35:
     python:
         if persistent.male:
-            placeholdergender = "male"
+            placeholdergender = __("male{#gender}")
             previousgender = "male"
             oppositegender = "female"
         elif persistent.gender_other:
-            placeholdergender = "male"
+            placeholdergender = __("male{#gender}")
             previousgender = "male"
             oppositegender = "female"
         else:
-            placeholdergender = "female"
+            placeholdergender = __("female{#gender}")
             previousgender = "female"
             oppositegender = "male"
-        time_to_month = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+        time_to_month = [__("January"), __("February"), __("March"), __("April"), __("May"), __("June"), __("July"), __("August"), __("September"), __("October"), __("November"), __("December")]
         birthday = str(time_to_month[int(persistent.bday_month) - 1]) + " " + str(persistent.bday_day)
     $show_chr("A-ACAAA-ALAA")
     y "Oh, I see! Well, I'm glad you're telling me. I wouldn't want to have anything other than the ideal vision of you in mind."
@@ -6229,7 +6229,7 @@ label scp1281timer_follow:
         vbox:
             style_prefix "talkbutton"
             if click_scp_button < 1:
-                textbutton "I'm Done!" action Call("WaitSCP1281")
+                textbutton _("I'm Done!") action Call("WaitSCP1281")
                 xalign 0.518
                 yalign 0.37
 
@@ -6305,7 +6305,7 @@ label scpkrampusmidpart_follow:
         vbox:
             style_prefix "talkbutton"
             if click_scp_button < 1:
-                textbutton "I'm Done!" action Jump("WaitSCP4666")
+                textbutton _("I'm Done!") action Jump("WaitSCP4666")
                 xalign 0.518
                 yalign 0.37
 
@@ -6551,11 +6551,11 @@ label a40:
     y "You are, and always will be..."
     python:
         if persistent.lovecheck:
-            placeholder = "my one and only true love"
+            placeholder = __("my one and only true love")
         elif karma_lvl() > 3:
-            placeholder = "my dearest friend"
+            placeholder = __("my dearest friend")
         else:
-            placeholder = "everything I have left"
+            placeholder = __("everything I have left")
     extend " [placeholder]."
     jump ch30_loop
 
