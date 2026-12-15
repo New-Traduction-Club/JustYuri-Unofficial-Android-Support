@@ -2230,7 +2230,30 @@ translate spanish strings:
     old "Not Recording or Streaming."
     new "Ni grabando ni en directo."
 
-    # game/dialogue/script-ch30-intro.rpy:1049
-    old "What is the [type] of your birthday?:"
-    new "¿Cuál es el [type] de tu cumpleaños?:"
+    # game/dialogue/script-ch30-intro.rpy:1027
+    old "I don't know if that month even exists."
+    new "No sé siquiera si ese mes existe."
 
+    # game/dialogue/script-ch30-intro.rpy:1040
+    old "I don't know if that day even exists."
+    new "No sé siquiera si ese día existe."
+
+    # game/dialogue/script-ch30-intro.rpy:1054
+    old "What is the month of your birthday?:"
+    new "¿Cuál es el mes de tu cumpleaños? (1-12):"
+
+    # game/dialogue/script-ch30-intro.rpy:1054
+    old "What is the day of your birthday?:"
+    new "¿Cuál es el día de tu cumpleaños?:"
+
+    # game/dialogue/script-ch30-intro.rpy:724
+    old "the one who kept me safe all this time..."
+    new "quien me ha mantenido a salvo todo este tiempo..."
+
+    # game/dialogue/script-ch30-intro.rpy:727
+    old "my bloodred star..."
+    new "mi estrella carmesí..."
+
+    # game/dialogue/script-ch30-intro.rpy:730
+    old "a monster..."
+    new "un monstruo..."

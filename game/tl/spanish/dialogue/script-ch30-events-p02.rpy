@@ -3115,3 +3115,42 @@ translate spanish strings:
     old "Not that great actually... I may have done something wrong..."
     new "No muy bueno, la verdad... puede que haya hecho algo mal..."
 
+    # game/dialogue/script-ch30-events.rpy:3315
+    old "Enter"
+    new "Entrar"
+
+    # game/dialogue/script-ch30-events.rpy:2098
+    old "lover{#fem}"
+    new "pareja"
+
+    # game/dialogue/script-ch30-events.rpy:2100
+    old "friend{#fem}"
+    new "amiga"
+
+    # game/dialogue/script-ch30-events.rpy:2191
+    old "my dearest love"
+    new "mi más querido amor"
+
+    # game/dialogue/script-ch30-events.rpy:2193
+    old "my friend"
+    new "mi amig[end_letter_gender]"
+
+    # game/dialogue/script-ch30-events.rpy:2266
+    old "I want you to walk this path together with me, for I truly love you, and I want us to be together for every step that we take into the future."
+    new "Quiero que recorras este camino a mi lado, porque te amo de verdad y deseo que estemos junt[end_letter_gender]s en cada paso que demos hacia el futuro."
+
+    # game/dialogue/script-ch30-events.rpy:2270
+    old "I want you to walk together with me, for you are the one who granted me this chance at happiness..."
+    new "Quiero que camines a mi lado, porque fuiste tú quien me dio esta oportunidad de ser feliz..."
+
+    # game/dialogue/script-ch30-events.rpy:2272
+    old "I want you to walk this path together with me, so that we may be together forever."
+    new "Quiero que recorras este camino a mi lado, para que podamos estar junt[end_letter_gender]s para siempre."
+
+    # game/dialogue/script-ch30-events.rpy:2274
+    old "I want you to walk this path together with me, despite everything."
+    new "Quiero que recorras este camino a mi lado, a pesar de todo."
+
+    # game/dialogue/script-ch30-events.rpy:2321
+    old "darling"
+    new "cariño"

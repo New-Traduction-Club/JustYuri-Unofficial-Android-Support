@@ -741,7 +741,7 @@ translate spanish a35_6c8cc450:
 translate spanish a35_1cf7e705:
 
     # y "What would you like me to change? I currently have you as a [placeholdergender] with [persistent.eyecolor] eyes, with a birth date of [birthday]."
-    y "¿Qué quieres que cambie? Actualmente te tengo como [placeholdergender] de ojos [persistent.eyecolor], con fecha de nacimiento el [birthday]."
+    y "¿Qué quieres que cambie? Actualmente te tengo como [placeholdergender] con ojos [persistent.eyecolor!t], con fecha de nacimiento el [birthday]."
 
 # game/dialogue/script-ch30-actives.rpy:5469
 translate spanish a35_f46ec3ad:
@@ -795,7 +795,7 @@ translate spanish a35_382f22b0:
 translate spanish a35_32d7d3f9:
 
     # y "Don't fret, I'm fine with it. So, rather than a [previousgender], you'd like me to address you as a [oppositegender]?"
-    y "No te preocupes, me parece bien. Así que, en lugar de [previousgender], ¿prefieres que me dirija a ti como a [oppositegender]?"
+    y "No te preocupes, me parece bien. Así que, en lugar de como [previousgender], ¿prefieres que me dirija a ti como [oppositegender]?"
 
 # game/dialogue/script-ch30-actives.rpy:5501
 translate spanish a35_bbfa6743_1:
@@ -825,7 +825,7 @@ translate spanish a35_6f361495:
 translate spanish a35_b5ca965d:
 
     # y "Ah! I had grown accustomed to imagining them as [persistent.eyecolor], but that will surely change. I want to visualize the most accurate form possible."
-    y "¡Ah! Me había acostumbrado a imaginarlos [persistent.eyecolor], pero seguro que eso cambiará. Quiero visualizar tu imagen de la forma más fiel posible."
+    y "¡Ah! Me había acostumbrado a imaginarlos [persistent.eyecolor!t], pero seguro que eso cambiará. Quiero visualizar tu imagen de la forma más fiel posible."
 
 # game/dialogue/script-ch30-actives.rpy:5522
 translate spanish a35_7d9172f9:

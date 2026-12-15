@@ -1852,3 +1852,102 @@ translate spanish strings:
     old "You are as mysterious and beautiful as the wonders of the infinite cosmos..."
     new "Eres tan misteriosa y hermosa como las maravillas del cosmos infinito..."
 
+    # game/dialogue/script-ch30-compliments.rpy:6
+    old "I just wanted to tell you how much I enjoy our time together, [persistent.yuri_nickname]."
+    new "Solo quería decirte cuánto disfruto el tiempo que pasamos junt[end_letter_gender]s, [persistent.yuri_nickname]."
+
+    # game/dialogue/script-ch30-compliments.rpy:6
+    old "[persistent.yuri_nickname], you are as beautiful as the rising moon..."
+    new "[persistent.yuri_nickname], eres tan hermosa como la luna naciente..."
+
+    # game/dialogue/script-ch30-compliments.rpy:6
+    old "You really cheer me up, [persistent.yuri_nickname]."
+    new "Me animas muchísimo, [persistent.yuri_nickname]."
+
+    # game/dialogue/script-ch30-compliments.rpy:6
+    old "I think you are very intelligent!"
+    new "¡Me pareces muy inteligente!"
+
+    # game/dialogue/script-ch30-compliments.rpy:6
+    old "You really know how to touch my heart..."
+    new "De verdad que sabes cómo llegarme al corazón..."
+
+    # game/dialogue/script-ch30-compliments.rpy:6
+    old "I have to say, you're pretty hot!"
+    new "Tengo que decirlo: ¡estás buenísima!"
+
+    # game/dialogue/script-ch30-compliments.rpy:6
+    old "I'm truly proud of you!"
+    new "¡Estoy realmente orgullos[end_letter_gender] de ti!"
+
+    # game/dialogue/script-ch30-compliments.rpy:62
+    old "my love"
+    new "amor mío"
+
+    # game/dialogue/script-ch30-compliments.rpy:64
+    old "my dear friend"
+    new "querid[end_letter_gender] amig[end_letter_gender]"
+
+    # game/dialogue/script-ch30-compliments.rpy:262
+    old "the love of my life"
+    new "el amor de mi vida"
+
+    # game/dialogue/script-ch30-compliments.rpy:280
+    old "overlord"
+    new "glorioso señor"
+
+    # game/dialogue/script-ch30-compliments.rpy:282
+    old "master{#glorious}"
+    new "glorioso amo"
+
+    # game/dialogue/script-ch30-compliments.rpy:284
+    old "mistress{#glorious}"
+    new "gloriosa ama"
+
+    # game/dialogue/script-ch30-compliments.rpy:343
+    old "You are truly my one and only love"
+    new "De verdad eres mi único amor"
+
+    # game/dialogue/script-ch30-compliments.rpy:345
+    old "Because you are the dearest friend I could ever hope to have"
+    new "Porque eres la mejor amistad que jamás podría haber deseado"
+
+    # game/dialogue/script-ch30-compliments.rpy:466
+    old "man{#dreams}"
+    new "el hombre"
+
+    # game/dialogue/script-ch30-compliments.rpy:468
+    old "person{#dreams}"
+    new "la persona"
+
+    # game/dialogue/script-ch30-compliments.rpy:470
+    old "woman{#dreams}"
+    new "la mujer"
+
+    # game/dialogue/script-ch30-compliments.rpy:545
+    old "in love with"
+    new "enamorada de"
+
+    # game/dialogue/script-ch30-compliments.rpy:547
+    old "close to"
+    new "cerca de"
+
+    # game/dialogue/script-ch30-compliments.rpy:578
+    old "my lord"
+    new "mi señor"
+
+    # game/dialogue/script-ch30-compliments.rpy:580
+    old "my master"
+    new "mi amo"
+
+    # game/dialogue/script-ch30-compliments.rpy:582
+    old "my mistress"
+    new "mi ama"
+
+    # game/dialogue/script-ch30-compliments.rpy:661
+    old "kiss{#get}"
+    new "un beso"
+
+    # game/dialogue/script-ch30-compliments.rpy:663
+    old "hug{#get}"
+    new "un abrazo"

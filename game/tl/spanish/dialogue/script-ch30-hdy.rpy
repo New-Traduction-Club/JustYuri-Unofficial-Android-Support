@@ -3388,3 +3388,10 @@ translate spanish strings:
     old "Wait what?"
     new "Espera, ¿qué?"
 
+    # game/dialogue/script-ch30-hdy.rpy:1424
+    old "dad"
+    new "padre"
+
+    # game/dialogue/script-ch30-hdy.rpy:1426
+    old "mom"
+    new "madre"

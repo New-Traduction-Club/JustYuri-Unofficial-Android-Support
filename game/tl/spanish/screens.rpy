@@ -242,3 +242,146 @@ translate spanish strings:
     old "Dependencies"
     new "Dependencias"
 
+    # game/screens.rpy:637
+    old "Join the Official Just Yuri Community!"
+    new "¡Únete a la comunidad oficial de Just Yuri!"
+
+    # game/screens.rpy:644
+    old "Follow Just Yuri on X!"
+    new "¡Sigue a Just Yuri en X!"
+
+    # game/screens.rpy:651
+    old "Subscribe to Just Yuri's Channel!"
+    new "¡Suscríbete al canal de Just Yuri!"
+
+    # game/screens.rpy:2236
+    old "CURRENT CODE: [temp_code] , [spriteIterator], [position_marker]"
+    new "CÓDIGO ACTUAL: [temp_code] , [spriteIterator], [position_marker]"
+
+    # game/screens.rpy:2239
+    old "Head"
+    new "Cabeza"
+
+    # game/screens.rpy:2242
+    old "TIMECYCLE: [current_timecycle_marker]"
+    new "CICLO HORARIO: [current_timecycle_marker]"
+
+    # game/screens.rpy:2243
+    old "Glasses"
+    new "Gafas"
+
+    # game/screens.rpy:2244
+    old "Neko"
+    new "Neko"
+
+    # game/screens.rpy:2248
+    old "Mouth"
+    new "Boca"
+
+    # game/screens.rpy:2249
+    old "Eyebrows"
+    new "Cejas"
+
+    # game/screens.rpy:2250
+    old "Blush"
+    new "Sonrojo"
+
+    # game/screens.rpy:2251
+    old "Cry"
+    new "Llanto"
+
+    # game/screens.rpy:2254
+    old "BothArms"
+    new "Ambos brazos"
+
+    # game/screens.rpy:2255
+    old "LowL"
+    new "Brazo izq."
+
+    # game/screens.rpy:2257
+    old "LowR"
+    new "Brazo der."
+
+    # game/screens.rpy:2259
+    old "Costume"
+    new "Atuendo"
+
+    # game/screens.rpy:2262
+    old "COPY_CODE"
+    new "COPIAR CÓDIGO"
+
+    # game/screens.rpy:2263
+    old "DONE"
+    new "LISTO"
+
+    # game/screens.rpy:2266
+    old "Background"
+    new "Fondo"
+
+    # game/screens.rpy:2267
+    old "Sprite"
+    new "Sprite"
+
+    # game/screens.rpy:2269
+    old "Position"
+    new "Posición"
+
+    # game/screens.rpy:2385
+    old "CURRENT HEAD DEVS"
+    new "DEVS PRINCIPALES ACTUALES"
+
+    # game/screens.rpy:2417
+    old "CURRENT DEVS"
+    new "DEVS ACTUALES"
+
+    # game/screens.rpy:2498
+    old "CURRENT VERIFIED"
+    new "VERIFICADOS ACTUALES"
+
+    # game/screens.rpy:2540
+    old "ASSETS"
+    new "RECURSOS"
+
+    # game/screens.rpy:2557
+    old "EX-DEVS"
+    new "ANTIGUOS DEVS"
+
+    # game/screens.rpy:2904
+    old "EX-VERIFIED"
+    new "ANTIGUOS VERIFICADOS"
+
+    # game/zz_tdclub_extras..rpy:21
+    old "Please select a language"
+    new "Por favor, selecciona un idioma"
+
+    # game/2-constants.rpy:221
+    old "Nat & Yuri"
+    new "Nat y Yuri"
+
+    # game/2-constants.rpy:222
+    old "System"
+    new "Sistema"
+
+    # game/2-constants.rpy:223
+    old "JY Dev."
+    new "Dev de JY"
+
+    # game/discord_rpc.rpy:36
+    old "Spending time with %s %s"
+    new "Pasando tiempo con %s %s"
+
+    # game/discord_rpc.rpy:36
+    old "his"
+    new "su"
+
+    # game/discord_rpc.rpy:36
+    old "her"
+    new "su"
+
+    # game/discord_rpc.rpy:36
+    old "their"
+    new "su"
+
+    # game/discord_rpc.rpy:45
+    old "Launching Just Yuri..."
+    new "Iniciando Just Yuri..."

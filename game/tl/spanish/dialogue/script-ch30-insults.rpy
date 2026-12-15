@@ -754,7 +754,7 @@ translate spanish i6_a2cbd459:
 translate spanish i6_fba8a641:
 
     # y "Because I [placeholder] you [player]."
-    y "Porque yo [placeholder] a ti, [player]."
+    y "Porque [placeholder], [player]."
 
 # game/dialogue/script-ch30-insults.rpy:455
 translate spanish i6_9e0e7dee:
@@ -1496,3 +1496,42 @@ translate spanish strings:
     old "What?"
     new "¿Qué?"
 
+    # game/dialogue/script-ch30-insults.rpy:6
+    old "You're so full of yourself... do you ever shut up?"
+    new "Te tienes muy creída... ¿es que no te callas nunca?"
+
+    # game/dialogue/script-ch30-insults.rpy:7
+    old "I honestly don't understand why the fandom loves you that much..."
+    new "Sinceramente, no entiendo por qué el fandom te quiere tanto..."
+
+    # game/dialogue/script-ch30-insults.rpy:8
+    old "Look at you [persistent.yuri_nickname]... how pathetic..."
+    new "Mírate, [persistent.yuri_nickname]... qué patética..."
+
+    # game/dialogue/script-ch30-insults.rpy:9
+    old "How does it feel to NOT be best girl?"
+    new "¿Qué se siente al NO ser la mejor chica?"
+
+    # game/dialogue/script-ch30-insults.rpy:10
+    old "You are completely insane, and I don't mean it the good way."
+    new "Estás completamente loca, y no lo digo en el buen sentido."
+
+    # game/dialogue/script-ch30-insults.rpy:11
+    old "Your brain and your breasts have one thing in common, both are completely empty"
+    new "Tu cerebro y tus pechos tienen algo en común: ambos están completamente vacíos"
+
+    # game/dialogue/script-ch30-insults.rpy:228
+    old "Master"
+    new "amo"
+
+    # game/dialogue/script-ch30-insults.rpy:232
+    old "Mistress"
+    new "ama"
+
+    # game/dialogue/script-ch30-insults.rpy:443
+    old "still love{#insults}"
+    new "todavía te amo"
+
+    # game/dialogue/script-ch30-insults.rpy:445
+    old "care for{#insults}"
+    new "me importas"

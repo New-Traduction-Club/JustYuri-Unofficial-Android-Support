@@ -250,3 +250,70 @@ translate spanish strings:
     old "Set In_Game Time"
     new "Fijar el tiempo de juego"
 
+    # game/control_panel.rpy:30
+    old "Which seen label do you want to forget?"
+    new "¿Qué label quieres olvidar?"
+
+    # game/control_panel.rpy:57
+    old "Which dialogue do you want to call to?"
+    new "¿A qué diálogo quieres llamar?"
+
+    # game/control_panel.rpy:123
+    old "Enter amount to increase Karma (between -100 and 100):"
+    new "Introduce cuánto aumentar el Karma (entre -100 y 100):"
+
+    # game/control_panel.rpy:137
+    old "Enter amount to increase Sanity (between -100 and 100):"
+    new "Introduce cuánto aumentar la Cordura (entre -100 y 100):"
+
+    # game/control_panel.rpy:151
+    old "Enter amount to decrease Karma (between -100 and 100):"
+    new "Introduce cuánto reducir el Karma (entre -100 y 100):"
+
+    # game/control_panel.rpy:165
+    old "Enter amount to decrease Sanity (between -100 and 100):"
+    new "Introduce cuánto reducir la Cordura (entre -100 y 100):"
+
+    # game/control_panel.rpy:218
+    old "Number of Hours?\n"
+    new "¿Número de horas?\n"
+
+    # game/control_panel.rpy:219
+    old "Number of Days?"
+    new "¿Número de días?"
+
+    # game/control_panel.rpy:33
+    old "forgetting... [forget_label]"
+    new "olvidando... [forget_label]"
+
+    # game/control_panel.rpy:36
+    old "I've never seen [forget_label] before."
+    new "Nunca había visto [forget_label] antes."
+
+    # game/control_panel.rpy:61
+    old "[jumper] does not exist."
+    new "[jumper] no existe."
+
+    # game/control_panel.rpy:128
+    old "Karma increased by [amount]. New Karma Points: [persistent.karma_points]"
+    new "Karma aumentado en [amount]. Nuevos puntos de Karma: [persistent.karma_points]"
+
+    # game/control_panel.rpy:130
+    old "Invalid amount. Must be between -100 and 100."
+    new "Cantidad no válida. Debe estar entre -100 y 100."
+
+    # game/control_panel.rpy:132
+    old "Invalid input. Please enter a number."
+    new "Entrada no válida. Por favor, introduce un número."
+
+    # game/control_panel.rpy:142
+    old "Sanity increased by [amount]. New Sanity Points: [persistent.sanity_points]"
+    new "Cordura aumentada en [amount]. Nuevos puntos de Cordura: [persistent.sanity_points]"
+
+    # game/control_panel.rpy:156
+    old "Karma decreased by [amount]. New Karma: [persistent.karma_points]"
+    new "Karma reducido en [amount]. Nuevo Karma: [persistent.karma_points]"
+
+    # game/control_panel.rpy:170
+    old "Sanity decreased by [amount]. New Sanity: [persistent.sanity_points]"
+    new "Cordura reducida en [amount]. Nueva Cordura: [persistent.sanity_points]"

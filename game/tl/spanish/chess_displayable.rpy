@@ -46,3 +46,18 @@ translate spanish strings:
     old "Select promotion piece type"
     new "Elige la pieza de coronación"
 
+    # game/chess_displayable.rpy:459
+    old "Please select a piece type to promote to"
+    new "Por favor, elige una pieza para coronar"
+
+    # game/chess_displayable.rpy:513
+    old "Checkmate! The winner is %s"
+    new "¡Jaque mate! Ganan las %s"
+
+    # game/chess_displayable.rpy:513
+    old "black{#chess}"
+    new "negras"
+
+    # game/chess_displayable.rpy:513
+    old "white{#chess}"
+    new "blancas"

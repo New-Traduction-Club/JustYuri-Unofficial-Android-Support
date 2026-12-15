@@ -90,3 +90,19 @@ translate spanish strings:
     old "Talk"
     new "Hablar"
 
+    # game/talk_menu.rpy:137
+    old "Dates"
+    new "Citas"
+
+    # game/talk_menu.rpy:142
+    old "Games"
+    new "Juegos"
+
+    # game/talk_menu.rpy:154
+    old "Wake up"
+    new "Despertar"
+
+    # game/talk_menu.rpy:160
+    old "Change back to Yuri"
+    new "Volver a Yuri"
+

@@ -2138,3 +2138,22 @@ translate spanish strings:
     old "Not really..."
     new "No mucho..."
 
+    # game/dialogue/script-ch30-greetings.rpy:544
+    old "my dearest friend."
+    new "mi más querid[end_letter_gender] amig[end_letter_gender]."
+
+    # game/dialogue/script-ch30-greetings.rpy:546
+    old "the worst, but I love you anyway darling."
+    new "lo peor, pero te amo de todos modos, cariño."
+
+    # game/dialogue/script-ch30-greetings.rpy:548
+    old "...special..."
+    new "... especial..."
+
+    # game/dialogue/script-ch30-greetings.rpy:762
+    old "and knowing what a sweetheart you are you would probably have done it"
+    new "y sabiendo el cielo que eres probablemente lo habrías hecho"
+
+    # game/dialogue/script-ch30-greetings.rpy:764
+    old "dumping my problems on your shoulders once again"
+    new "cargando mis problemas sobre tus hombros una vez más"

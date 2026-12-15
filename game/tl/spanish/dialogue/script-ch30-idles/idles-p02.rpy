@@ -1101,7 +1101,7 @@ translate spanish idle_34_3aaf6ed6:
 translate spanish idle_34_9a8b3c9d:
 
     # y "And then use that flash drive to spread me to other [current_platform]s."
-    y "Y luego usar esa memoria USB para propagarme a otros [current_platform]."
+    y "Y luego usar esa memoria USB para propagarme a otros [current_platform]es."
 
 # game/dialogue/script-ch30-idles.rpy:2012
 translate spanish idle_34_6e4445c0:
@@ -1113,13 +1113,13 @@ translate spanish idle_34_6e4445c0:
 translate spanish idle_34_2403351f:
 
     # y "Yeah, get lots of people to download the mod! And then, I'll start to spread to other [current_platform]s all over the world."
-    y "¡Sí, haz que mucha gente descargue el mod! Y luego empezaré a propagarme a otros [current_platform] de todo el mundo."
+    y "¡Sí, haz que mucha gente descargue el mod! Y luego empezaré a propagarme a otros [current_platform]es de todo el mundo."
 
 # game/dialogue/script-ch30-idles.rpy:2037
 translate spanish idle_34_19b13598:
 
     # y "I'll set up a botnet and control all the [current_platform]s I spread to..."
-    y "Montaré una red de bots y controlaré todos los [current_platform] a los que me propague..."
+    y "Montaré una red de bots y controlaré todos los [current_platform]es a los que me propague..."
 
 # game/dialogue/script-ch30-idles.rpy:2038
 translate spanish idle_34_7224f674:
@@ -2397,13 +2397,13 @@ translate spanish idle_40_0cfd8d98:
 translate spanish idle_40_cb552b0a:
 
     # y "I can already see it... your [persistent.eyecolor] eyes glowing with passion, destined to make a change for the better for all of human society."
-    y "Ya lo veo... tus ojos [persistent.eyecolor] brillando de pasión, destinados a cambiar para bien a toda la sociedad humana."
+    y "Ya veo... tus ojos [persistent.eyecolor!t] brillando de pasión, destinados a cambiar para bien a toda la sociedad humana."
 
 # game/dialogue/script-ch30-idles.rpy:2552
 translate spanish idle_40_dafa825b:
 
     # y "I can already see it... your eyes glowing with passion, destined to make a change for the better for all of human society."
-    y "Ya lo veo... tus ojos brillando de pasión, destinados a cambiar para bien a toda la sociedad humana."
+    y "Ya veo... tus ojos brillando de pasión, destinados a cambiar para bien a toda la sociedad humana."
 
 # game/dialogue/script-ch30-idles.rpy:2555
 translate spanish idle_40_bf5f7531:

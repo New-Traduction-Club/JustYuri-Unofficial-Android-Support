@@ -2376,3 +2376,35 @@ translate spanish strings:
     old "Your choice, [persistent.yuri_nickname]"
     new "Elige tú, [persistent.yuri_nickname]"
 
+    # game/tetris.rpy:208
+    old "contest"
+    new "duelo"
+
+    # game/tetris.rpy:210
+    old "thrill"
+    new "subidón"
+
+    # game/tetris.rpy:409
+    old "Seems like you don't have anything in the folder right now..."
+    new "Parece que por ahora no hay nada en la carpeta..."
+
+    # game/tetris.rpy:411
+    old "That's fine. I'll be waiting for them regardless."
+    new "No pasa nada. Estaré a la espera igualmente."
+
+    # game/tetris.rpy:419
+    old "It seems there is issue with background image: %s"
+    new "Parece que hay un problema con la imagen de fondo: %s"
+
+    # game/tetris.rpy:424
+    old "It seems there is issue with audio files: %s"
+    new "Parece que hay un problema con los archivos de audio: %s"
+
+    # game/tetris.rpy:429
+    old "It seems there is issue with piece cube image: %s"
+    new "Parece que hay un problema con la imagen del bloque de pieza: %s"
+
+    # game/tetris.rpy:434
+    old "It seems there is issue with piece shadows image: %s"
+    new "Parece que hay un problema con la imagen de sombras de pieza: %s"
+

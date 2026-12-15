@@ -450,3 +450,70 @@ translate spanish strings:
     old "I wish you could too."
     new "Ojalá tú también pudieras."
 
+    # game/dialogue/script-ch30-farewells.rpy:68
+    old "I'm going to go AFK for a small bit. Would that be fine?"
+    new "Voy a ausentarme un momento. ¿Te importa?"
+
+    # game/dialogue/script-ch30-farewells.rpy:90
+    old "love{#noun}"
+    new "amor"
+
+    # game/dialogue/script-ch30-farewells.rpy:92
+    old "friend{#player}"
+    new "amig[end_letter_gender]"
+
+    # game/dialogue/script-ch30-farewells.rpy:142
+    old "I LOVE YOU SO MUCH.{#after_bang}"
+    new " ¡TE AMO MUCHÍSIMO!"
+
+    # game/dialogue/script-ch30-farewells.rpy:249
+    old "What did I ever do to deserve you{#q}"
+    new "Qué habré hecho yo para merecerte"
+
+    # game/dialogue/script-ch30-farewells.rpy:251
+    old "Are we feeling a bit flirty today{#q}"
+    new "Hoy estamos un poco coquet[end_letter_gender]s"
+
+    # game/dialogue/script-ch30-farewells.rpy:328
+    old "the entire world"
+    new "el mundo entero"
+
+    # game/dialogue/script-ch30-farewells.rpy:329
+    old "loves{#3p}"
+    new "ama"
+
+    # game/dialogue/script-ch30-farewells.rpy:331
+    old "truly important"
+    new "alguien muy importante"
+
+    # game/dialogue/script-ch30-farewells.rpy:332
+    old "cares for{#3p}"
+    new "quiere"
+
+    # game/dialogue/script-ch30-farewells.rpy:337
+    old "my heart begins to race"
+    new "el corazón se me acelera"
+
+    # game/dialogue/script-ch30-farewells.rpy:339
+    old "I get really excited"
+    new "me emociono muchísimo"
+
+    # game/dialogue/script-ch30-farewells.rpy:343
+    old "truly love"
+    new "amas de verdad"
+
+    # game/dialogue/script-ch30-farewells.rpy:345
+    old "can talk to"
+    new "puedes acudir para hablar"
+
+    # game/dialogue/script-ch30-farewells.rpy:355
+    old " my everything"
+    new ", mi todo"
+
+    # game/dialogue/script-ch30-farewells.rpy:357
+    old ". Come back to see me soon"
+    new ". Vuelve pronto a verme"
+
+    # game/dialogue/script-ch30-farewells.rpy:367
+    old "until we meet again"
+    new "hasta que nos volvamos a ver"

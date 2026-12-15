@@ -1000,7 +1000,7 @@ translate spanish rain_dream_a49e13a5:
 translate spanish rain_dream_24a5165f:
 
     # "Staring into their [persistent.eyecolor] eyes, a sly grin emerges and I chuckle softy."
-    "Al clavar la vista en sus ojos [persistent.eyecolor], esbozo una sonrisa pícara y suelto una risita suave."
+    "Al clavar la vista en sus ojos [persistent.eyecolor!t], esbozo una sonrisa pícara y suelto una risita suave."
 
 # game/dreams_and_dates.rpy:629
 translate spanish rain_dream_062f5d5b:

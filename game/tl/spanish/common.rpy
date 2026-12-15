@@ -1232,3 +1232,6 @@ translate spanish strings:
     old "Parsing the script failed."
     new "Falló el análisis del script."
 
+translate spanish python:
+    current_platform = "móvil" if renpy.android else "ordenador"
+

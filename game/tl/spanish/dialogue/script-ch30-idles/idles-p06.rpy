@@ -3101,3 +3101,186 @@ translate spanish strings:
     old "No, I haven't. What's it about?"
     new "No, la verdad es que no. ¿De qué va?"
 
+    # game/dialogue/script-ch30-idles.rpy:6845
+    old "You mean like Tabletop or Pen & Paper? I do that myself."
+    new "¿Te refieres a rol de mesa o de lápiz y papel? Yo también juego."
+
+    # game/dialogue/script-ch30-idles.rpy:6846
+    old "I do roleplay in chats or social media every now and then if that counts."
+    new "Hago rol por chat o redes sociales de vez en cuando, si eso cuenta."
+
+    # game/dialogue/script-ch30-idles.rpy:6847
+    old "You mean like playing RPGs on a computer or console? I enjoy that a lot."
+    new "¿Te refieres a jugar a RPG en ordenador o consola? Me encanta."
+
+    # game/dialogue/script-ch30-idles.rpy:6848
+    old "You mean like LARP and Cosplay? It's kind of a passion of mine."
+    new "¿Te refieres al rol en vivo y al cosplay? Es casi una pasión para mí."
+
+    # game/dialogue/script-ch30-idles.rpy:6849
+    old "You mean like Fursuiting? It's a guilty pleasure of mine."
+    new "¿Te refieres al fursuiting? Es un placer culpable mío."
+
+    # game/dialogue/script-ch30-idles.rpy:6850
+    old "I'm generally interested in it but I don't do that myself."
+    new "En general me interesa, pero yo no lo practico."
+
+    # game/dialogue/script-ch30-idles.rpy:6851
+    old "I found it always a bit creepy to be quite frank."
+    new "Sinceramente, siempre me ha parecido un poco inquietante."
+
+    # game/dialogue/script-ch30-idles.rpy:6852
+    old "Not even entirely sure what roleplaying is, care to elaborate?"
+    new "Ni siquiera estoy segur[end_letter_gender] del todo de qué es el rol, ¿me lo explicas?"
+
+    # game/dialogue/script-ch30-idles.rpy:294
+    old "handsome"
+    new "guapo"
+
+    # game/dialogue/script-ch30-idles.rpy:296
+    old "nevermind{#adj}"
+    new "no, nada"
+
+    # game/dialogue/script-ch30-idles.rpy:302
+    old "good looking"
+    new "atractiv[end_letter_gender]"
+
+    # game/dialogue/script-ch30-idles.rpy:310
+    old "pretty"
+    new "guapa"
+
+    # game/dialogue/script-ch30-idles.rpy:418
+    old "my boyfriend"
+    new "mi novio"
+
+    # game/dialogue/script-ch30-idles.rpy:423
+    old "you{#for}"
+    new "ti"
+
+    # game/dialogue/script-ch30-idles.rpy:428
+    old "my lover"
+    new "mi pareja"
+
+    # game/dialogue/script-ch30-idles.rpy:438
+    old "my girlfriend"
+    new "mi novia"
+
+    # game/dialogue/script-ch30-idles.rpy:448
+    old "because I love you"
+    new "porque te amo"
+
+    # game/dialogue/script-ch30-idles.rpy:450
+    old "because you saved me before"
+    new "porque me salvaste antes"
+
+    # game/dialogue/script-ch30-idles.rpy:2477
+    old "I love it when you make me laugh..."
+    new "Me encanta cuando me haces reír..."
+
+    # game/dialogue/script-ch30-idles.rpy:2479
+    old "I really like it when you make me laugh..."
+    new "Me gusta mucho cuando me haces reír..."
+
+    # game/dialogue/script-ch30-idles.rpy:2593
+    old "like{#verb}"
+    new "aprecio"
+
+    # game/dialogue/script-ch30-idles.rpy:4299
+    old "love for{#noun}"
+    new "amor"
+
+    # game/dialogue/script-ch30-idles.rpy:4301
+    old "opinion of{#noun}"
+    new "estima"
+
+    # game/dialogue/script-ch30-idles.rpy:4578
+    old "I love you...{#after_dot}"
+    new " Te amo..."
+
+    # game/dialogue/script-ch30-idles.rpy:4689
+    old "I love you %s..."
+    new "Te amo, %s..."
+
+    # game/dialogue/script-ch30-idles.rpy:4691
+    old "It is kind of cute in a way"
+    new "Resulta hasta tierno, en cierto modo."
+
+    # game/dialogue/script-ch30-idles.rpy:4764
+    old "I love you and I want you to love me too..."
+    new "Te amo y quiero que tú también me ames..."
+
+    # game/dialogue/script-ch30-idles.rpy:4766
+    old "Because if not even you can believe in me, how could anyone?"
+    new "Porque si ni siquiera tú puedes creer en mí, ¿cómo podría hacerlo alguien más?"
+
+    # game/dialogue/script-ch30-idles.rpy:4775
+    old " and one thing is for sure, my love for you IS real!"
+    new " ¡y una cosa es segura: mi amor por ti SÍ es real!"
+
+    # game/dialogue/script-ch30-idles.rpy:4815
+    old ", darling"
+    new ", cariño."
+
+    # game/dialogue/script-ch30-idles.rpy:5418
+    old "lake."
+    new "lago."
+
+    # game/dialogue/script-ch30-idles.rpy:5420
+    old "... ummm.... void?"
+    new "... mmm... ¿vacío?"
+
+    # game/dialogue/script-ch30-idles.rpy:5422
+    old "uh... block..."
+    new "eh... bloque..."
+
+    # game/dialogue/script-ch30-idles.rpy:5424
+    old "...bookshelf?"
+    new "... ¿estante de libros?"
+
+    # game/dialogue/script-ch30-idles.rpy:5426
+    old "knife shelf?"
+    new "¿estante de cuchillos?"
+
+    # game/dialogue/script-ch30-idles.rpy:5428
+    old "wall?"
+    new "¿muro?"
+
+    # game/dialogue/script-ch30-idles.rpy:5656
+    old "boyfriend"
+    new "novio"
+
+    # game/dialogue/script-ch30-idles.rpy:5658
+    old "lover{#player}"
+    new "pareja"
+
+    # game/dialogue/script-ch30-idles.rpy:5660
+    old "girlfriend"
+    new "novia"
+
+    # game/dialogue/script-ch30-idles.rpy:6450
+    old "bloodred star"
+    new "estrella carmesí"
+
+    # game/dialogue/script-ch30-idles.rpy:6452
+    old "kitten"
+    new "gatita"
+
+    # game/dialogue/script-ch30-idles.rpy:7107
+    old "My everything"
+    new "Mi todo"
+
+    # game/dialogue/script-ch30-idles.rpy:7109
+    old "My blood-red star"
+    new "Mi estrella carmesí"
+
+    # game/dialogue/script-ch30-idles.rpy:5906
+    old "man{#culture}"
+    new "un hombre"
+
+    # game/dialogue/script-ch30-idles.rpy:5908
+    old "connoisseur{#culture}"
+    new "una persona"
+
+    # game/dialogue/script-ch30-idles.rpy:5910
+    old "woman{#culture}"
+    new "una mujer"

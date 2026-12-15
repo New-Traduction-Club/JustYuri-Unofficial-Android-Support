@@ -1545,7 +1545,7 @@ translate spanish idle_87_8c4708f8:
 translate spanish idle_87_1661fac2:
 
     # y "You are a [gender] of culture aren't you?{w} You have a very good taste I have to admit!"
-    y "Todo un ejemplo de '[gender] of culture', ¿eh?{w} ¡Tienes muy buen gusto, he de admitirlo!"
+    y "Eres [gender] de cultura, ¿eh?{w} ¡Tienes muy buen gusto, he de admitirlo!"
 
 # game/dialogue/script-ch30-idles.rpy:7097
 translate spanish idle_87_219d1dc2:

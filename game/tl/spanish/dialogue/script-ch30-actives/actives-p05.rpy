@@ -2151,7 +2151,7 @@ translate spanish TimeCheat1_6accd6f8:
 translate spanish TimeCheat1_dae3eb81:
 
     # y "[current_platform] malfunctions aren't impossible, but only changing the clock isn't very common."
-    y "Los fallos en [current_platform] no son imposibles, pero que cambie solo el reloj no es muy habitual."
+    y "Los fallos del [current_platform] no son imposibles, pero que cambie solo el reloj no es muy habitual."
 
 # game/dialogue/script-ch30-actives.rpy:7801
 translate spanish TimeCheat1_6bdf5be8:
@@ -4073,3 +4073,254 @@ translate spanish strings:
     old "I'll be asleep for quite a while."
     new "Estaré durmiendo bastante rato."
 
+    # game/dialogue/script-ch30-actives.rpy:1503
+    old "Club Doki Doki, by belwynn"
+    new "Club Doki Doki, por belwynn"
+
+    # game/dialogue/script-ch30-actives.rpy:1504
+    old "Opacity, by LilyAnon"
+    new "Opacidad, por LilyAnon"
+
+    # game/dialogue/script-ch30-actives.rpy:1505
+    old "The Mold Grows, by The Ocean Survivor"
+    new "El moho crece, por The Ocean Survivor"
+
+    # game/dialogue/script-ch30-actives.rpy:1506
+    old "Love Hurts, by Brian"
+    new "El amor duele, por Brian"
+
+    # game/dialogue/script-ch30-actives.rpy:1507
+    old "Temptation and Hope, Delstraw#7128"
+    new "Tentación y esperanza, por Delstraw#7128"
+
+    # game/dialogue/script-ch30-actives.rpy:1508
+    old "Another Crow, by MFC4#8082"
+    new "Otro cuervo, por MFC4#8082"
+
+    # game/dialogue/script-ch30-actives.rpy:1509
+    old "Real Enough, by KJ#4810"
+    new "Lo bastante real, por KJ#4810"
+
+    # game/dialogue/script-ch30-actives.rpy:1510
+    old "Far Lights, by Barton222"
+    new "Luces lejanas, por Barton222"
+
+    # game/dialogue/script-ch30-actives.rpy:1511
+    old "Living Mask, by Horderlock"
+    new "Máscara viviente, por Horderlock"
+
+    # game/dialogue/script-ch30-actives.rpy:1512
+    old "Beachhead, by Journal Updater#3924"
+    new "Cabeza de playa, por Journal Updater#3924"
+
+    # game/dialogue/script-ch30-actives.rpy:1513
+    old "Binary Heartbeat, by Dalek"
+    new "Latido binario, por Dalek"
+
+    # game/dialogue/script-ch30-actives.rpy:1514
+    old "All Hallows Eve, by Depresso Espresso#4384"
+    new "Víspera de Todos los Santos, por Depresso Espresso#4384"
+
+    # game/dialogue/script-ch30-actives.rpy:1515
+    old "== When parallels intersect=-<3, by Dandyfoot177#9873"
+    new "== Cuando las paralelas se cruzan=-<3, por Dandyfoot177#9873"
+
+    # game/dialogue/script-ch30-actives.rpy:1516
+    old "I can't, by PiX911#4952"
+    new "No puedo, por PiX911#4952"
+
+    # game/dialogue/script-ch30-actives.rpy:1517
+    old "My Yuri, by Kurisu#2947"
+    new "Mi Yuri, por Kurisu#2947"
+
+    # game/dialogue/script-ch30-actives.rpy:3724
+    old "What kind of nickname would you prefer to call me by now?"
+    new "¿Qué apodo preferirías usar para llamarme a partir de ahora?"
+
+    # game/dialogue/script-ch30-actives.rpy:6232
+    old "I'm Done!"
+    new "¡Ya he terminado!"
+
+    # game/dialogue/script-ch30-actives.rpy:3970
+    old " with you"
+    new " contigo"
+
+    # game/dialogue/script-ch30-actives.rpy:5449
+    old "male{#gender}"
+    new "hombre"
+
+    # game/dialogue/script-ch30-actives.rpy:5457
+    old "female{#gender}"
+    new "mujer"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "January"
+    new "enero"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "February"
+    new "febrero"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "March"
+    new "marzo"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "April"
+    new "abril"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "May"
+    new "mayo"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "June"
+    new "junio"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "July"
+    new "julio"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "August"
+    new "agosto"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "September"
+    new "septiembre"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "October"
+    new "octubre"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "November"
+    new "noviembre"
+
+    # game/dialogue/script-ch30-actives.rpy:5460
+    old "December"
+    new "diciembre"
+
+    # game/dialogue/script-ch30-actives.rpy:5462
+    old "{month} {day}"
+    new "{day} de {month}"
+
+    # game/dialogue/script-ch30-actives.rpy:5464
+    old "unknown{#bday}"
+    new "desconocido"
+
+    # game/dialogue/script-ch30-actives.rpy:5527
+    old "light brown"
+    new "marrón claro"
+
+    # game/dialogue/script-ch30-actives.rpy:5529
+    old "brown"
+    new "marrones"
+
+    # game/dialogue/script-ch30-actives.rpy:5531
+    old "dark brown"
+    new "marrón oscuro"
+
+    # game/dialogue/script-ch30-actives.rpy:5535
+    old "light blue"
+    new "azul claro"
+
+    # game/dialogue/script-ch30-actives.rpy:5537
+    old "blue"
+    new "azules"
+
+    # game/dialogue/script-ch30-actives.rpy:5539
+    old "green"
+    new "verdes"
+
+    # game/dialogue/script-ch30-actives.rpy:5541
+    old "hazel"
+    new "avellana"
+
+    # game/dialogue/script-ch30-actives.rpy:5543
+    old "silver"
+    new "plateados"
+
+    # game/dialogue/script-ch30-actives.rpy:5545
+    old "purple"
+    new "morados"
+
+    # game/dialogue/script-ch30-actives.rpy:5549
+    old "amber"
+    new "ámbar"
+
+    # game/dialogue/script-ch30-actives.rpy:5551
+    old "black"
+    new "negros"
+
+    # game/dialogue/script-ch30-actives.rpy:5553
+    old "red"
+    new "rojos"
+
+    # game/dialogue/script-ch30-actives.rpy:5555
+    old "heterochromatic"
+    new "heterocromáticos"
+
+    # game/0-persistents.rpy:90
+    old "other"
+    new "de otro color"
+
+    # game/dialogue/script-ch30-actives.rpy:734
+    old "raging thunder and the delightful screaming of the people caught outside"
+    new "truenos furiosos y los deliciosos gritos de la gente atrapada fuera"
+
+    # game/dialogue/script-ch30-actives.rpy:736
+    old "raging thunder"
+    new "truenos furiosos"
+
+    # game/dialogue/script-ch30-actives.rpy:738
+    old "occasional lightning on the horizon"
+    new "relámpagos ocasionales en el horizonte"
+
+    # game/dialogue/script-ch30-actives.rpy:2880
+    old ", my love"
+    new ", amor mío"
+
+    # game/dialogue/script-ch30-actives.rpy:2918
+    old "love{#verb}"
+    new "amo"
+
+    # game/dialogue/script-ch30-actives.rpy:2920
+    old "care about{#verb}"
+    new "aprecio"
+
+    # game/dialogue/script-ch30-actives.rpy:3019
+    old "care for{#verb}"
+    new "aprecio"
+
+    # game/dialogue/script-ch30-actives.rpy:3153
+    old "already barely existing"
+    new "ya de por sí casi inexistente"
+
+    # game/dialogue/script-ch30-actives.rpy:4617
+    old " Love you~"
+    new " Te quiero."
+
+    # game/dialogue/script-ch30-actives.rpy:4626
+    old ", my dear"
+    new ", cariño"
+
+    # game/dialogue/script-ch30-actives.rpy:4841
+    old "huddled"
+    new "acurrucados"
+
+    # game/dialogue/script-ch30-actives.rpy:4843
+    old "sitting"
+    new "sentados"
+
+    # game/dialogue/script-ch30-actives.rpy:6554
+    old "my one and only true love"
+    new "mi único y verdadero amor"
+
+    # game/dialogue/script-ch30-actives.rpy:6556
+    old "my dearest friend"
+    new "mi más querid[end_letter_gender] amig[end_letter_gender]"
+
+    # game/dialogue/script-ch30-actives.rpy:6558
+    old "everything I have left"
+    new "todo lo que me queda"
