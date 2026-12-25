@@ -9,5 +9,5 @@ https://github.com/New-Traduction-Club/JustYuri-Android-port
 
 # Translations
 
-- Spanish: [waiting for the repo]
+- Spanish: https://github.com/New-Traduction-Club/JustYuri-TL-ES
 - Portuguese: https://github.com/New-Traduction-Club/JustYuri-TL-PTBR
