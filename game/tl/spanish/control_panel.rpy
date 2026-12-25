@@ -252,7 +252,7 @@ translate spanish strings:
 
     # game/control_panel.rpy:30
     old "Which seen label do you want to forget?"
-    new "¿Qué label quieres olvidar?"
+    new "¿Qué etiqueta vista quieres olvidar?"
 
     # game/control_panel.rpy:57
     old "Which dialogue do you want to call to?"
@@ -260,19 +260,19 @@ translate spanish strings:
 
     # game/control_panel.rpy:123
     old "Enter amount to increase Karma (between -100 and 100):"
-    new "Introduce cuánto aumentar el Karma (entre -100 y 100):"
+    new "Introduce cuánto aumentar el karma (entre -100 y 100):"
 
     # game/control_panel.rpy:137
     old "Enter amount to increase Sanity (between -100 and 100):"
-    new "Introduce cuánto aumentar la Cordura (entre -100 y 100):"
+    new "Introduce cuánto aumentar la cordura (entre -100 y 100):"
 
     # game/control_panel.rpy:151
     old "Enter amount to decrease Karma (between -100 and 100):"
-    new "Introduce cuánto reducir el Karma (entre -100 y 100):"
+    new "Introduce cuánto reducir el karma (entre -100 y 100):"
 
     # game/control_panel.rpy:165
     old "Enter amount to decrease Sanity (between -100 and 100):"
-    new "Introduce cuánto reducir la Cordura (entre -100 y 100):"
+    new "Introduce cuánto reducir la cordura (entre -100 y 100):"
 
     # game/control_panel.rpy:218
     old "Number of Hours?\n"

@@ -4,7 +4,7 @@
 translate spanish chess_d4e85c6e:
 
     # y "Oh, so you'd like to play some chess, hm?" nointeract
-    y "Ah, así que te gustaría jugar al ajedrez, ¿eh?" nointeract
+    y "Ah, así que te apetece echar una partida de ajedrez, ¿eh?" nointeract
 
 # game/chess.rpy:13
 translate spanish chess_460e8114:
@@ -28,13 +28,13 @@ translate spanish chess_dde3ed59:
 translate spanish chess_e472e3dd:
 
     # y "Perhaps some other time, then."
-    y "Quizá en otra ocasión."
+    y "Quizá en otra ocasión, entonces."
 
 # game/chess.rpy:22
 translate spanish chess_2fc3b5ce:
 
     # y "You... want to play Chess...?" nointeract
-    y "¿Tú... quieres jugar al ajedrez...?" nointeract
+    y "¿Quieres... jugar al ajedrez...?" nointeract
 
 # game/chess.rpy:24
 translate spanish chess_4af5053a:
@@ -52,13 +52,13 @@ translate spanish chess_9e5485f8:
 translate spanish chess_9f63a45c:
 
     # y "I have to wonder if you'll mock me for losing."
-    y "No puedo evitar preguntarme si te burlarás de mí si pierdo."
+    y "Me pregunto si te burlarás de mí si pierdo."
 
 # game/chess.rpy:27
 translate spanish chess_47d56014:
 
     # y "Judging from how much pleasure you derive from my misery I assume you will."
-    y "A juzgar por el placer que te produce mi desdicha, supongo que sí."
+    y "A juzgar por lo mucho que disfrutas viéndome sufrir, supongo que sí."
 
 # game/chess.rpy:28
 translate spanish chess_4057d8ed:
@@ -76,13 +76,13 @@ translate spanish chess_4af5053a_1:
 translate spanish chess_8f422a2b:
 
     # y "Perhaps... some other time, then."
-    y "Quizá... en otra ocasión."
+    y "Quizá... en otra ocasión, entonces."
 
 # game/chess.rpy:36
 translate spanish chess_8f95fed8:
 
     # y "Y-you want to play chess, yes?" nointeract
-    y "¿Q-Quieres jugar al ajedrez, sí?" nointeract
+    y "¿Q-Quieres jugar al ajedrez, verdad?" nointeract
 
 # game/chess.rpy:38
 translate spanish chess_da554607:
@@ -100,7 +100,7 @@ translate spanish chess_7ac4d85d_1:
 translate spanish chess_07ccb8c6:
 
     # y "It doesn't matter which one you'll choose, I'm sure you'll still dominate me no matter what you choose!~"
-    y "Da igual cuál elijas, ¡estoy segura de que me dominarás elijas la que elijas!"
+    y "No importa cuál escojas, ¡estoy segura de que me dominarás elijas la que elijas!"
 
 # game/chess.rpy:43
 translate spanish chess_8f82eb44:
@@ -118,7 +118,7 @@ translate spanish chess_ae7f22e8:
 translate spanish chess_6e92cc87:
 
     # y "Alright..."
-    y "Vale..."
+    y "Está bien..."
 
 # game/chess.rpy:46
 translate spanish chess_3b3aae3c:
@@ -136,13 +136,13 @@ translate spanish chess_5a6e12e4:
 translate spanish chess_c48be35b:
 
     # y "I'm sure you'll somehow find a way to make even such a trivial matter into a nightmare for me..."
-    y "Estoy segura de que encontrarás la manera de convertir incluso algo tan trivial en una pesadilla para mí..."
+    y "Estoy segura de que te las ingeniarás para convertir hasta algo tan trivial en una pesadilla para mí..."
 
 # game/chess.rpy:53
 translate spanish chess_817bff8e:
 
     # y "Somehow you'll still find a way to humiliate me..."
-    y "De algún modo acabarás encontrando la forma de humillarme..."
+    y "De algún modo acabarás encontrando la manera de humillarme..."
 
 # game/chess.rpy:54
 translate spanish chess_87ff6dd3:
@@ -196,43 +196,43 @@ translate spanish chess_35fb6b93:
 translate spanish chess_cf35142a:
 
     # y "Oh I see~ Trying to warm up with a slight challenge eh?"
-    y "Ah, ya veo... Calentando con un pequeño reto, ¿eh?"
+    y "Ah, ya veo. Calentando con un pequeño reto, ¿eh?"
 
 # game/chess.rpy:79
 translate spanish chess_ef0603b4:
 
     # y "Well then. I would like to see how you do!"
-    y "Pues bien, ¡me gustaría ver qué tal se te da!"
+    y "Pues muy bien. ¡Me gustaría ver qué tal se te da!"
 
 # game/chess.rpy:80
 translate spanish chess_4322c388:
 
     # y "It is good to get out of your comfort zone a bit more."
-    y "Está bien salir un poco más de tu zona de confort."
+    y "Viene bien salir un poco más de la zona de confort."
 
 # game/chess.rpy:85
 translate spanish chess_03257879:
 
     # y "Oh huhuhehehe... Really turning the dial up are you now, [player]?"
-    y "Ah, je, je, je... Así que decides subir el listón, ¿eh, [player]?"
+    y "Ah, je, je, je... Así que quieres subir el nivel, ¿eh, [player]?"
 
 # game/chess.rpy:86
 translate spanish chess_4d990962:
 
     # y "Well I do like it when you get a bit more daring~ It is rather inspiring."
-    y "Bueno, sí que me gusta cuando te arriesgas un poco más. Resulta bastante inspirador."
+    y "Bueno, la verdad es que me gusta cuando te vuelves un poco más atrevid[end_letter_gender]. Resulta bastante inspirador."
 
 # game/chess.rpy:88
 translate spanish chess_93fbb8e0:
 
     # y "Well as people say nowadays, I guess, let these games begin!"
-    y "Bueno, como se dice hoy en día, supongo... ¡que empiecen los juegos!"
+    y "Bueno, como suele decirse hoy en día, supongo... ¡que comiencen los juegos!"
 
 # game/chess.rpy:89
 translate spanish chess_e6d78206:
 
     # y "O-oh but don't go too hard on yourself [player]... Eheheh."
-    y "A-Ah, pero no te exijas demasiado, [player]... Je, je, je."
+    y "A-Ah, pero no te exijas demasiado, [player]... Je, je."
 
 # game/chess.rpy:93
 translate spanish chess_87e0cb84:
@@ -299,4 +299,3 @@ translate spanish strings:
     # game/chess.rpy:92
     old "Black"
     new "Negras"
-

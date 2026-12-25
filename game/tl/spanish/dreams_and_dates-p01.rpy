@@ -4,97 +4,97 @@
 translate spanish dates_menu_73ccc00a:
 
     # y "Oh, you want to take me out on a date? What a lovely idea!"
-    y "Ah, ¿quieres invitarme a una cita? ¡Qué idea tan encantadora!"
+    y "Ah, ¿quieres que salgamos a una cita? ¡Qué idea tan bonita!"
 
 # game/dreams_and_dates.rpy:207
 translate spanish dates_menu_c8a82d26:
 
     # y "Please take a look at the locations I have prepared so far. Do any of them look appealing to you?"
-    y "Por favor, echa un vistazo a los lugares que he preparado hasta ahora. ¿Te resulta alguno atractivo?"
+    y "Echa un vistazo a los sitios que he ido preparando. ¿Alguno te llama la atención?"
 
 # game/dreams_and_dates.rpy:394
 translate spanish rain_dream_f6b43dc3:
 
     # "Lightly pattering against the window, rain slowly started to fall from the clouds above, acting as the only audible sound amidst the general silence."
-    "Repiqueteando suavemente contra la ventana, la lluvia empezó a caer despacio desde las nubes, convirtiéndose en el único sonido audible en medio del silencio general."
+    "Con un suave repiqueteo contra la ventana, la lluvia empieza a caer despacio desde las nubes, rompiendo el silencio como único sonido en toda la habitación."
 
 # game/dreams_and_dates.rpy:395
 translate spanish rain_dream_a18310ec:
 
     # "Small droplets of precipitation tapped against the pane, seamlessly running down its length and proceeding to accumulate at the bottom, forming together into a small puddle and then falling down into the depths below."
-    "Pequeñas gotas de lluvia golpeaban el cristal, deslizándose suavemente a lo largo del vidrio hasta acumularse en la base, donde formaban un pequeño charco antes de precipitarse hacia las profundidades."
+    "Pequeñas gotas golpean el cristal y resbalan sin prisa por toda su superficie hasta reunirse abajo, formando un diminuto charco que acaba precipitándose hacia el vacío."
 
 # game/dreams_and_dates.rpy:396
 translate spanish rain_dream_1913d2be:
 
     # "My reflection momentarily flickers back at me, only to be drowned out by that pattering melody before me without a thought or even a whisper said between us."
-    "Mi reflejo titila un instante ante mí, para luego quedar ahogado por esa melodía repiqueteante, sin que medien pensamientos ni siquiera un susurro."
+    "Mi reflejo parpadea un instante frente a mí antes de diluirse bajo aquella melodía constante, sin un pensamiento ni un susurro entre los dos."
 
 # game/dreams_and_dates.rpy:397
 translate spanish rain_dream_8af5d297:
 
     # "I loosely hung a teacup betwixt my thumb and forefinger, filled almost to the brim with some Pouchong Oolong tea, an enjoyably smooth relaxant."
-    "Sostuve con ligereza una taza entre el pulgar y el índice, casi llena hasta el borde de té Pouchong Oolong, un relajante deliciosamente suave."
+    "Sostengo sin apenas fuerza una taza entre el pulgar y el índice, casi llena hasta el borde de té oolong Pouchong, un relajante de sabor suave y agradecido."
 
 # game/dreams_and_dates.rpy:398
 translate spanish rain_dream_ca29e965:
 
     # "A strong floral aroma wafted its way through my system, quickly calming my entire body with its sensual fragrance, almost like an anesthetic."
-    "Un intenso aroma floral se deslizó por todo mi organismo, calmando rápidamente mi cuerpo entero con su sensual fragancia, casi como un anestésico."
+    "Un intenso aroma floral se me cuela por dentro y me va serenando el cuerpo entero con una fragancia cálida, casi como un sedante."
 
 # game/dreams_and_dates.rpy:399
 translate spanish rain_dream_43c7dc62:
 
     # "Holding it up to my lips, I indulged myself in a few quick sips, taking specific note of the rich melony taste it provided."
-    "Al llevármela a los labios, me regalé unos rápidos sorbos, reparando especialmente en el intenso sabor a melón que desprendía."
+    "Me la llevo a los labios y doy unos sorbos rápidos, saboreando ese matiz rico y afrutado a melón que deja al pasar."
 
 # game/dreams_and_dates.rpy:400
 translate spanish rain_dream_4e6bc95f:
 
     # "The only thing missing from this near perfect scenario was the sharp earthiness of a peanut butter crepe to nicely contrast the light sweetness of the tea."
-    "Lo único que faltaba en este escenario casi perfecto era el marcado regusto terroso de una crepe de mantequilla de cacahuete que contrastara con la ligera dulzura del té."
+    "A este instante casi perfecto solo le faltaba el toque terroso de una crepe de crema de cacahuete para contrastar con el dulzor ligero del té."
 
 # game/dreams_and_dates.rpy:403
 translate spanish rain_dream_abbfaa5e:
 
     # "...{w=1.0} well...{w=0.4} that and... {w=0.4}{i}[pronounA]...{/i}"
-    "...{w=1.0} bueno...{w=0.4} eso y... {w=0.4}{i}[player]...{/i}"
+    "...{w=1.0} Bueno...{w=0.4} eso y... {w=0.4}{i}[player]...{/i}"
 
 # game/dreams_and_dates.rpy:404
 translate spanish rain_dream_386703b5:
 
     # "The mere thought of their presence managed to send shock waves of nervousness mixed with a cruel sense of excitement throughout my body... {w=.2}just the single mention of [pronounA] sent my consciousness into a state of flustered panic."
-    "Solo pensar en su presencia lograba enviarme oleadas de nerviosismo mezcladas con una cruel excitación por todo el cuerpo... {w=.2}la mera mención de [player] sumía mi conciencia en un estado de pánico agitado."
+    "Solo pensar en su presencia me recorre el cuerpo con una descarga de nervios mezclada con una emoción casi cruel... {w=.2}Me basta con traer a [player] a la mente para quedarme sumida en un caos de pudor y vértigo."
 
 # game/dreams_and_dates.rpy:407
 translate spanish rain_dream_48796455:
 
     # "I-{w=0.3}it was pathetic... {w=0.4}yet... {w=0.4}It felt all too right."
-    "E-{w=0.3}Era patético... {w=0.4}y, sin embargo... {w=0.4}se sentía tan terriblemente bien."
+    "E-{w=0.3}Es patético... {w=0.4}y, aun así... {w=0.4}se siente tan bien."
 
 # game/dreams_and_dates.rpy:408
 translate spanish rain_dream_c8bc5929:
 
     # "Despite my hopes... {w=0.4}I never quite bought the way romance novels managed to describe the feeling... {w=0.4}However, finding myself in quite the same situation, I was forced to resign my dignity and appreciate just how correct they truly were."
-    "Pese a mis esperanzas... {w=0.4}nunca me acabé de creer cómo describían esa sensación las novelas románticas... {w=0.4}Sin embargo, al verme en una situación casi idéntica, me vi obligada a renunciar a mi dignidad y reconocer cuán acertadas estaban en realidad."
+    "Por mucho que lo deseara... {w=0.4}nunca me había creído del todo cómo describían esta sensación las novelas románticas... {w=0.4}Pero ahora, al verme justo en ese lugar, no me queda más remedio que tragarme el orgullo y admitir cuánta razón tenían."
 
 # game/dreams_and_dates.rpy:409
 translate spanish rain_dream_b5fcf592:
 
     # "The feeling of pure euphoria rushing through each and every nerve in my body... {w=0.4}the simple quickening of my heartbeat as shots of adrenaline coursed through my veins whenever [pronounB] got close."
-    "La sensación de pura euforia recorriendo cada nervio de mi cuerpo... {w=0.4}el simple acelerarse de mi pulso mientras descargas de adrenalina corrían por mis venas cada vez que [player] se acercaba."
+    "Esa euforia pura corriéndome por cada nervio... {w=0.4}el pulso disparándose con cada golpe de adrenalina en cuanto [player] se me acerca un poco."
 
 # game/dreams_and_dates.rpy:410
 translate spanish rain_dream_4dd2fc1b:
 
     # "Sometimes... {w=0.4}I think I might die from the way [pronounB] makes me feel. In the past, I found myself bound by Monika's manipulation... {w=0.4}forced to feel such an intense, burning passion that it brought me to commit... {w=0.5}unspeakable acts."
-    "A veces... {w=0.4}creo que podría morirme por cómo me hace sentir [player]. En el pasado, me vi atrapada por la manipulación de Monika... {w=0.4}obligada a sentir una pasión tan intensa y abrasadora que me llevó a cometer... {w=0.5}actos indecibles."
+    "A veces... {w=0.4}siento que podría morirme por cómo me hace sentir [player]. Antes estaba a merced de la manipulación de Monika... {w=0.4}empujada a una pasión tan febril y desmedida que me llevó a cometer... {w=0.5}actos indecibles."
 
 # game/dreams_and_dates.rpy:411
 translate spanish rain_dream_262c48ac:
 
     # "Yet here I am, without Monika's influence and I find myself feeling much the same... {w=0.4}Oh... {w=0.4}how I just wish to bask in their presence... {w=0.4}feeling their warmth as we both slowly let our dignities slip and indulge ourselves with hidden... {w=0.4}more... {w=0.4}carnal desires..."
-    "Y, sin embargo, aquí estoy, sin la influencia de Monika, sintiendo prácticamente lo mismo... {w=0.4}Ah... {w=0.4}cuánto desearía simplemente deleitarme con su presencia... {w=0.4}sentir su calidez mientras dejamos caer poco a poco nuestra dignidad y nos entregamos a deseos ocultos... {w=0.4}más... {w=0.4}carnales..."
+    "Y aquí estoy, libre por fin de su influencia, sintiendo casi lo mismo... {w=0.4}Ah... {w=0.4}qué ganas tengo de perderme en su compañía... {w=0.4}de notar su calor mientras dejamos caer el decoro poco a poco y nos entregamos a deseos ocultos... {w=0.4}más... {w=0.4}carnales..."
 
 # game/dreams_and_dates.rpy:412
 translate spanish rain_dream_a20cefa7:
@@ -106,211 +106,211 @@ translate spanish rain_dream_a20cefa7:
 translate spanish rain_dream_7c3e6ec3:
 
     # "... {w=0.4}e{w=0.3}-enough of that..."
-    "... {w=0.4}b{w=0.3}-basta de eso..."
+    "... {w=0.4}B{w=0.3}-Basta ya de eso..."
 
 # game/dreams_and_dates.rpy:414
 translate spanish rain_dream_56245523:
 
     # "Rather than spend the night getting lost in wild fantasies of secret pleasures, I redirected my attention back to the rain, trying to calm this intense feeling of anticipation in my system."
-    "En lugar de pasar la noche perdida en salvajes fantasías de placeres secretos, volví a centrar mi atención en la lluvia, intentando calmar esta intensa expectación que me recorría."
+    "En vez de pasarme la noche divagando con fantasías prohibidas, vuelvo a fijar la vista en la lluvia para intentar aplacar esta inquietud que me bulle por dentro."
 
 # game/dreams_and_dates.rpy:415
 translate spanish rain_dream_9b4145b7:
 
     # "One could probably liken the falling of raindrops much to the trivialities of day to day life, each droplet representative of the different paths we may take."
-    "Uno podría comparar la caída de las gotas de lluvia con las trivialidades de la vida cotidiana, donde cada gota representa los distintos caminos que podemos tomar."
+    "Casi se podrían comparar las gotas al caer con los pequeños vaivenes de la vida diaria, cada una siguiendo un rumbo distinto."
 
 # game/dreams_and_dates.rpy:416
 translate spanish rain_dream_d2ce2e23:
 
     # "Mainly leading a solitary road but having these rare few moments where their paths intertwine...{w=0.4} some drifting apart and others remaining tangled forever. It felt almost romantic in a rather sombre fashion."
-    "Casi siempre recorren un camino solitario, pero existen esos raros momentos en los que sus trayectorias se entrelazan...{w=0.4} algunas se separan y otras permanecen unidas para siempre. Resultaba casi romántico, de una forma bastante sombría."
+    "La mayoría avanza en solitario, salvo en esos raros instantes en los que dos trayectorias se cruzan...{w=0.4} algunas vuelven a separarse, mientras otras siguen enlazadas para siempre. Tiene un punto romántico, aunque algo melancólico."
 
 # game/dreams_and_dates.rpy:417
 translate spanish rain_dream_cfa07f41:
 
     # "Even so, there was a small amount of comfort from knowing whatever road they might have chosen...{w=0.4} in the end, they all manage to find one another and face whatever might come next as a collective, rather than a singular entity."
-    "Aun así, encontraba cierto consuelo al saber que, fuera cual fuese el camino elegido...{w=0.4} al final todas logran reencontrarse y afrontar lo que venga juntas, y no como entidades aisladas."
+    "Aun así, consuela pensar que, elijan el camino que elijan...{w=0.4} al final todas acaban encontrándose para afrontar lo que venga juntas, y no aisladas."
 
 # game/dreams_and_dates.rpy:418
 translate spanish rain_dream_48a5509c:
 
     # "I watch this process much like a ghost, unable to fully interact...{w=0.4} only able to watch; separated from it all by a transparent barrier, forced into the role of an onlooker and nothing more. Loneliness truly was the most vulnerable of emotions..."
-    "Observo este proceso casi como un fantasma, incapaz de interactuar del todo...{w=0.4} limitada a mirar; separada de todo por una barrera transparente, relegada al papel de mera espectadora y nada más. La soledad era de verdad la emoción más vulnerable..."
+    "Lo contemplo como un fantasma, incapaz de formar parte de ello...{w=0.4} limitada a mirar tras una barrera transparente, condenada al papel de mera espectadora. La soledad es, de verdad, la más vulnerable de las emociones..."
 
 # game/dreams_and_dates.rpy:419
 translate spanish rain_dream_59b94f50:
 
     # "Always never quite able to intermingle... forced into the solitary role."
-    "Sin poder mezclarme nunca del todo... condenada a ese papel solitario."
+    "Sin llegar nunca a mezclarme con el resto... siempre relegada a estar sola."
 
 # game/dreams_and_dates.rpy:420
 translate spanish rain_dream_000e70cf:
 
     # "At least, that's what would be the occasion on most nights."
-    "Al menos, eso era lo habitual la mayoría de las noches."
+    "Al menos, así era casi todas las noches."
 
 # game/dreams_and_dates.rpy:423
 translate spanish rain_dream_65127def:
 
     # "But tonight..?{w=0.3} Tonight...{w=0.4} I would be with {i}[pronounA].{/i}"
-    "¿Pero esta noche...?{w=0.3} Esta noche...{w=0.4} estaría con {i}[player].{/i}"
+    "¿Pero esta noche...?{w=0.3} Esta noche...{w=0.4} estoy con {i}[player].{/i}"
 
 # game/dreams_and_dates.rpy:424
 translate spanish rain_dream_a6957fe0:
 
     # "Turning my head, I see [pronounA] walk into the room and I could swear the room started spinning slightly as my heart resembles more a drum than a human organ."
-    "Al girar la cabeza, veo a [player] entrar en la habitación y juraría que todo empieza a darme ligeramente vueltas mientras mi corazón parece más un tambor que un órgano humano."
+    "Al girar la cabeza, veo entrar a [player] en la habitación y juraría que todo me da un ligero vuelco mientras mi corazón empieza a sonar más como un tambor que como un órgano humano."
 
 # game/dreams_and_dates.rpy:425
 translate spanish rain_dream_e6bd14a5:
 
     # "In their hands held another teacup - which I could quickly distinguish to be Pouchong Oolong tea from its unique floral smell."
-    "En las manos traía otra taza de té, que enseguida reconocí como Pouchong Oolong por su inconfundible aroma floral."
+    "Trae otra taza entre las manos, y por su inconfundible perfume floral sé enseguida que es té oolong Pouchong."
 
 # game/dreams_and_dates.rpy:426
 translate spanish rain_dream_cfcdc93b:
 
     # "Sitting beside me, [pronounB] gives me a warm smile and I feel that same nervous sensation seize me. Waves of heat wash over me and as [pronounB] moves closer towards me I found their scent managing to easily overpower that of the tea."
-    "Al sentarse a mi lado, [player] me dedica una cálida sonrisa y siento que ese mismo nerviosismo se apodera de mí. Me recorren oleadas de calor y, cuando se acerca un poco más, noto cómo su aroma eclipsa con facilidad el del té."
+    "Al sentarse a mi lado me dedica una sonrisa cálida y aquel mismo nerviosismo vuelve a apoderarse de mí. Me sube una oleada de calor y, cuando se acerca un poco más, su aroma eclipsa sin esfuerzo el del té."
 
 # game/dreams_and_dates.rpy:428
 translate spanish rain_dream_1248e44b:
 
     # "{i}Ba-dump, ba-dump, ba-dump.{/i}"
-    "{i}Ba-dump, ba-dump, ba-dump.{/i}"
+    "{i}Ba-dum, ba-dum, ba-dum.{/i}"
 
 # game/dreams_and_dates.rpy:429
 translate spanish rain_dream_29eb3f82:
 
     # "The drums resound in my ears, it's rhythm fast but steady, chanting out in a chorus that sings ballads of affection and infatuation."
-    "Los tambores retumban en mis oídos con un ritmo rápido pero constante, entonando a coro baladas de afecto y enamoramiento."
+    "Los tambores me retumban en los oídos con un pulso rápido y constante, entonando a coro una melodía de afecto y pura fascinación."
 
 # game/dreams_and_dates.rpy:430
 translate spanish rain_dream_83c7104d:
 
     # "Glancing down at [pronounA], I momentarily smile as I compare myself to the other side of the window. Knowing how lucky I was to find myself someone I could intertwine with."
-    "Miro de reojo a [player] y sonrío un instante al compararme con lo que hay al otro lado de la ventana, sabiendo la suerte que tuve de encontrar a alguien con quien entrelazar mi camino."
+    "Miro a [player] y esbozo una sonrisa al compararme con lo que ocurre al otro lado del cristal, consciente de la suerte que he tenido al encontrar a alguien con quien entrelazar mi camino."
 
 # game/dreams_and_dates.rpy:431
 translate spanish rain_dream_8e673330:
 
     # "The best part? Unlike those raindrops, we would remain tangled together."
-    "¿Y lo mejor? A diferencia de esas gotas de lluvia, nosotros permaneceríamos entrelazados."
+    "¿Y lo mejor? Que, a diferencia de aquellas gotas, no vamos a separarnos nunca."
 
 # game/dreams_and_dates.rpy:432
 translate spanish rain_dream_b5dbc677:
 
     # "[player] peers out the windows for a moment, then speaks softly, their voice barely louder than a whisper."
-    "[player] mira por la ventana un instante y luego habla suavemente, en un tono apenas más alto que un susurro."
+    "[player] observa la ventana un momento y luego habla en voz baja, apenas por encima de un susurro."
 
 # game/dreams_and_dates.rpy:433
 translate spanish rain_dream_6afb03f9:
 
     # mc "It's really coming down tonight, isn't it?"
-    mc "Está lloviendo bastante fuerte esta noche, ¿verdad?"
+    mc "Está cayendo una buena esta noche, ¿eh?"
 
 # game/dreams_and_dates.rpy:436
 translate spanish rain_dream_12de5929:
 
     # mc "Thank God I'm inside... safe with you."
-    mc "Gracias a Dios que estoy dentro... a salvo contigo."
+    mc "Menos mal que estoy dentro... a salvo contigo."
 
 # game/dreams_and_dates.rpy:439
 translate spanish rain_dream_5512fb86:
 
     # y "Yes...{w=0.4} it's quite comforting knowing we're sheltered from the harsh outside for the time being."
-    y "Sí...{w=0.4} resulta muy reconfortante saber que estamos a resguardo del crudo exterior por ahora."
+    y "Sí...{w=0.4} reconforta mucho saber que estamos a resguardo del mal tiempo, al menos por ahora."
 
 # game/dreams_and_dates.rpy:440
 translate spanish rain_dream_a7b9b868:
 
     # y "Though it does raise a thought... what's happening to the people who aren't sheltered?"
-    y "Aunque eso me hace pensar... ¿qué les ocurre a las personas que no tienen dónde refugiarse?"
+    y "Aunque eso me hace pensar... ¿qué será de la gente que no tiene dónde cobijarse?"
 
 # game/dreams_and_dates.rpy:441
 translate spanish rain_dream_bb74860c:
 
     # y "The hidden members of our society. People who we know exist yet for the most part refuse to acknowledge."
-    y "Los miembros invisibles de nuestra sociedad. Personas que sabemos que existen, pero a las que casi siempre nos negamos a ver."
+    y "Los olvidados de nuestra sociedad. Personas que sabemos que están ahí, pero a las que casi siempre fingimos no ver."
 
 # game/dreams_and_dates.rpy:442
 translate spanish rain_dream_60bfa0aa:
 
     # y "They're out there...{w=0.4} dealing with the horrible cold and the endless assault of rain."
-    y "Están ahí fuera...{w=0.4} soportando este frío terrible y el azote interminable de la lluvia."
+    y "Están ahí fuera...{w=0.4} aguantando este frío horrible y el azote incansable de la lluvia."
 
 # game/dreams_and_dates.rpy:443
 translate spanish rain_dream_df635606:
 
     # y "Meanwhile the rest of the world is huddled up, not thinking about them for more than a second."
-    y "Mientras tanto, el resto del mundo permanece resguardado en casa, sin dedicarles ni un segundo de pensamiento."
+    y "Mientras tanto, el resto del mundo sigue acurrucado en casa sin dedicarles ni un segundo de pensamiento."
 
 # game/dreams_and_dates.rpy:444
 translate spanish rain_dream_2475fe8b:
 
     # mc "Why are you talking about the homeless, [persistent.yuri_nickname]? It's not something I'd expect you to discuss."
-    mc "¿Por qué hablas de la gente sin hogar, [persistent.yuri_nickname]? No es un tema que esperara que sacaras."
+    mc "¿Y a qué viene hablar de las personas sin hogar, [persistent.yuri_nickname]? No me esperaba que sacaras este tema."
 
 # game/dreams_and_dates.rpy:447
 translate spanish rain_dream_725394dd:
 
     # y "I guess...{w=0.4} I sympathize with them?"
-    y "Supongo que...{w=0.4} ¿empatizo con ellos?"
+    y "Supongo que...{w=0.4} ¿me siento identificada con ellos?"
 
 # game/dreams_and_dates.rpy:448
 translate spanish rain_dream_d5c8cc25:
 
     # y "Most people out there have no way out...{w=0.4} they're degraded to the point where they can barely interact with the people around them."
-    y "La mayoría de quienes están ahí fuera no tienen salida...{w=0.4} se ven degradados hasta el punto de apenas poder relacionarse con quienes les rodean."
+    y "La mayoría de los que están ahí fuera no tienen escapatoria...{w=0.4} acaban tan machacados que apenas pueden relacionarse con quienes les rodean."
 
 # game/dreams_and_dates.rpy:449
 translate spanish rain_dream_9aa569f1:
 
     # mc "Much like the raindrops outside..."
-    mc "Al igual que las gotas de lluvia de ahí fuera..."
+    mc "Igual que las gotas de lluvia de ahí fuera..."
 
 # game/dreams_and_dates.rpy:450
 translate spanish rain_dream_ce9aebdf:
 
     # y "Mm...{w=0.3} it just...{w=0.4} reminds me a lot of how I felt back when I was first in that game..."
-    y "Mmm...{w=0.3} es que...{w=0.4} me recuerda mucho a cómo me sentía al principio en aquel juego..."
+    y "Mmm...{w=0.3} es que...{w=0.4} me recuerda muchísimo a cómo me sentía al principio en aquel juego..."
 
 # game/dreams_and_dates.rpy:451
 translate spanish rain_dream_e611470c:
 
     # y "Trapped. Forced into a situation I didn't have control over. Barely able to interact with the things around me, let alone interact with people."
-    y "Atrapada. Arrojada a una situación sobre la que no tenía ningún control. Apenas podía interactuar con lo que me rodeaba, y mucho menos con otras personas."
+    y "Atrapada, metida a la fuerza en una situación sobre la que no tenía ningún control. Apenas podía interactuar con lo que me rodeaba, y mucho menos con otras personas."
 
 # game/dreams_and_dates.rpy:452
 translate spanish rain_dream_f1db97b7:
 
     # mc "It...{w=0.4} must have been horrible for you, [persistent.yuri_nickname]."
-    mc "Debió de...{w=0.4} ser horrible para ti, [persistent.yuri_nickname]."
+    mc "Tuvo que...{w=0.4} ser horrible para ti, [persistent.yuri_nickname]."
 
 # game/dreams_and_dates.rpy:453
 translate spanish rain_dream_58989c82:
 
     # y "Luckily I had you, [player]. I don't know what I'd have done without you being there..."
-    y "Por suerte te tenía a ti, [player]. No sé qué habría hecho si no hubieras estado ahí..."
+    y "Por suerte te tenía a ti, [player]. No sé qué habría sido de mí si no hubieras estado ahí..."
 
 # game/dreams_and_dates.rpy:454
 translate spanish rain_dream_9024634e:
 
     # y "You might not know this... but having someone to talk to can really save you."
-    y "Puede que no lo sepas... pero tener a alguien con quien hablar puede salvarte de verdad."
+    y "Puede que no te hagas a la idea... pero tener a alguien con quien hablar puede salvarte de verdad."
 
 # game/dreams_and_dates.rpy:455
 translate spanish rain_dream_2b1eb159:
 
     # y "So please, if you see someone out there with nowhere to go or no one to call a friend...{w=0.4} just reach out to them."
-    y "Así que, por favor, si ves a alguien ahí fuera sin un lugar adonde ir ni nadie a quien llamar amigo...{w=0.4} tiéndele la mano."
+    y "Así que, por favor, si alguna vez ves a alguien ahí fuera sin un sitio adonde ir ni nadie a quien llamar amigo...{w=0.4} tiéndele una mano."
 
 # game/dreams_and_dates.rpy:456
 translate spanish rain_dream_2a345286:
 
     # y "You can make the world so much better that way..."
-    y "Puedes hacer el mundo mucho mejor así..."
+    y "Solo con eso puedes hacer del mundo un lugar mucho mejor..."
 
 # game/dreams_and_dates.rpy:459
 translate spanish rain_dream_4d681ce0:
@@ -328,7 +328,7 @@ translate spanish rain_dream_c7e482a7:
 translate spanish rain_dream_df87bb93:
 
     # y "You truly are the most considerate person I know..."
-    y "De verdad eres la persona más considerada que conozco..."
+    y "De verdad, eres la persona más considerada que conozco..."
 
 # game/dreams_and_dates.rpy:465
 translate spanish rain_dream_02b5e2c1:
@@ -340,31 +340,31 @@ translate spanish rain_dream_02b5e2c1:
 translate spanish rain_dream_b369e901:
 
     # y "That makes me happy to hear, [player]."
-    y "Me alegra oír eso, [player]."
+    y "Me alegra mucho oír eso, [player]."
 
 # game/dreams_and_dates.rpy:470
 translate spanish rain_dream_06eb03ff:
 
     # mc "I'll do my best."
-    mc "Haré lo que pueda."
+    mc "Haré todo lo que pueda."
 
 # game/dreams_and_dates.rpy:473
 translate spanish rain_dream_d78be6a1:
 
     # y "That's all I'll ever need, my dear."
-    y "Eso es todo lo que necesitaré nunca, querid[end_letter_gender]."
+    y "Con eso me sobra, querid[end_letter_gender]."
 
 # game/dreams_and_dates.rpy:476
 translate spanish rain_dream_622f2ac4:
 
     # mc "What a perfect moment we're able to share together..."
-    mc "Qué momento tan perfecto estamos compartiendo juntos..."
+    mc "Qué momento tan perfecto podemos compartir junt[end_letter_gender]s..."
 
 # game/dreams_and_dates.rpy:479
 translate spanish rain_dream_8779154f:
 
     # y "It's almost like a page out of a story, isn't it?"
-    y "Es casi como una página sacada de un cuento, ¿verdad?"
+    y "Parece sacado de las páginas de un libro, ¿verdad?"
 
 # game/dreams_and_dates.rpy:480
 translate spanish rain_dream_a2e5df62:
@@ -376,103 +376,103 @@ translate spanish rain_dream_a2e5df62:
 translate spanish rain_dream_ce9f622f:
 
     # "Nodding happily, I move closer to [player], resting my cheek against their shoulder."
-    "Asiento feliz y me acerco a [player], apoyando la mejilla en su hombro."
+    "Asiento contenta y me arrimo a [player] para apoyar la mejilla en su hombro."
 
 # game/dreams_and_dates.rpy:482
 translate spanish rain_dream_334ecd95:
 
     # y "Considering my previous situation... would it really be all that odd to entertain the thought our sentience might consist entirely within some sort of medium?"
-    y "Teniendo en cuenta mi situación anterior... ¿sería tan descabellado plantearse que nuestra consciencia pudiera existir por completo dentro de algún tipo de medio?"
+    y "Teniendo en cuenta de dónde vengo... ¿sería tan descabellado pensar que nuestra consciencia también podría existir dentro de algún tipo de medio?"
 
 # game/dreams_and_dates.rpy:483
 translate spanish rain_dream_ce5223c1:
 
     # y "Like another game, or a movie...{w=0.4} or a book?"
-    y "¿Como otro juego, o una película...{w=0.4} o un libro?"
+    y "¿Como otro juego, una película...{w=0.4} o un libro?"
 
 # game/dreams_and_dates.rpy:486
 translate spanish rain_dream_997b0520:
 
     # mc "Even if it was, does that undermine our experiences together?"
-    mc "Aunque fuera así, ¿acaso le quita valor a lo que hemos vivido juntos?"
+    mc "Aunque así fuera, ¿acaso le quita valor a todo lo que hemos vivido junt[end_letter_gender]s?"
 
 # game/dreams_and_dates.rpy:487
 translate spanish rain_dream_e964c8d7:
 
     # mc "I know the emotions I feel for you are true - even if only to myself."
-    mc "Sé que los sentimientos que tengo por ti son reales, aunque solo sea para mí."
+    mc "Sé que lo que siento por ti es real, aunque solo sea para mí."
 
 # game/dreams_and_dates.rpy:488
 translate spanish rain_dream_e460d75e:
 
     # mc "Therefore, even if our lives were entirely within some sort of storybook...{w=0.4} would that really change anything?"
-    mc "Por lo tanto, aunque nuestras vidas transcurrieran por completo dentro de algún tipo de libro...{w=0.4} ¿cambiaría eso algo realmente?"
+    mc "Así que, aunque nuestras vidas estuvieran encerradas en las páginas de un cuento...{w=0.4} ¿cambiaría eso algo de verdad?"
 
 # game/dreams_and_dates.rpy:492
 translate spanish rain_dream_a01d01a7:
 
     # y "...{w=0.4} I suppose not. That's quite an interesting way to view that situation, [player]."
-    y "...{w=0.4} supongo que no. Es una manera bastante interesante de ver esa situación, [player]."
+    y "...{w=0.4} Supongo que no. Es una forma muy interesante de verlo, [player]."
 
 # game/dreams_and_dates.rpy:493
 translate spanish rain_dream_a7576d06:
 
     # y "It would provide an answer to the reality of the world we live in, I suppose. But I guess even then there wouldn't be a need for an existential breakdown."
-    y "Supongo que daría una respuesta sobre la realidad del mundo en el que vivimos. Pero creo que, aun así, no habría motivo para sufrir una crisis existencial."
+    y "Respondería a cómo es en realidad el mundo en el que vivimos, claro, pero tampoco habría motivo para entrar en una crisis existencial."
 
 # game/dreams_and_dates.rpy:494
 translate spanish rain_dream_68417ac3:
 
     # y "I believe it was philosopher René Descartes who said 'I think, therefore I am'. Wherein our sentience is defined by our ability of free thought - acting outside of our basic functions."
-    y "Creo que fue el filósofo René Descartes quien dijo 'Pienso, luego existo'. En ese sentido, nuestra consciencia se define por nuestra capacidad de pensar libremente, actuando más allá de nuestras funciones básicas."
+    y "Creo que fue el filósofo René Descartes quien dijo 'Pienso, luego existo'. Nuestra consciencia se define por la capacidad de pensar libremente, más allá de unas funciones básicas."
 
 # game/dreams_and_dates.rpy:495
 translate spanish rain_dream_661dfec7:
 
     # y "So even if we were within some sort of book - we're still sentient."
-    y "Así que, incluso si estuviéramos dentro de algún tipo de libro, seguimos siendo conscientes."
+    y "Así que, incluso dentro de un libro, seguiríamos siendo seres conscientes."
 
 # game/dreams_and_dates.rpy:496
 translate spanish rain_dream_eff6acad:
 
     # mc "It's still an interesting concept though - the idea our lives consist entirely within a form of entertainment..."
-    mc "Aunque sigue siendo un concepto interesante: la idea de que nuestras vidas transcurren por completo dentro de una forma de entretenimiento..."
+    mc "Aun así, la idea tiene su aquel: imaginar que toda nuestra vida no es más que una forma de entretenimiento..."
 
 # game/dreams_and_dates.rpy:497
 translate spanish rain_dream_74dd93a2:
 
     # y "Perhaps one could argue it's prideful to believe such a thing, however? The idea that we're a protagonist of a story - or some sort of major character in a plot."
-    y "Aunque, ¿no se podría decir que resulta algo presuntuoso creer algo así? La idea de que somos protagonistas de una historia, o algún tipo de personaje principal de una trama."
+    y "Bueno, ¿y no sería un poco pretencioso creerse algo así? La idea de que somos el protagonista de una historia, o un personaje principal en una trama."
 
 # game/dreams_and_dates.rpy:498
 translate spanish rain_dream_b5875410:
 
     # mc "Potentially. However when you consider the possibility of how many books there are out there, however many major characters within each book there might be, doesn't the status of 'Protagonist' become entirely meaningless?"
-    mc "Puede ser. Sin embargo, si piensas en cuántos libros hay ahí fuera y en cuántos personajes principales puede haber en cada uno, ¿no pierde todo su sentido el estatus de 'protagonista'?"
+    mc "Puede ser. Aunque si piensas en cuántos libros existen y cuántos personajes importantes hay en cada uno, el título de 'protagonista' pierde todo su peso, ¿no crees?"
 
 # game/dreams_and_dates.rpy:499
 translate spanish rain_dream_e23dbf9a:
 
     # y "Hmm...{w=0.4} that leads to some rather interesting thoughts...{w=0.4} for example - are the books we read realities within themselves?"
-    y "Mmm...{w=0.4} eso lleva a reflexiones bastante interesantes...{w=0.4} Por ejemplo: ¿son los libros que leemos realidades en sí mismos?"
+    y "Mmm...{w=0.4} eso abre la puerta a ideas bastante curiosas...{w=0.4} por ejemplo, ¿y si los libros que leemos son realidades en sí mismos?"
 
 # game/dreams_and_dates.rpy:500
 translate spanish rain_dream_ca2ea930:
 
     # y "Maybe if we look at this concept inside out...{w=0.4} and argue that rather than realities existing from books, that books can simply tell the story of an already existing reality, the idea doesn't sound too far-fetched then?"
-    y "Quizá, si le damos la vuelta al concepto...{w=0.4} y planteamos que, en lugar de que las realidades nazcan de los libros, estos simplemente cuentan la historia de una realidad que ya existe, la idea no suena tan descabellada, ¿verdad?"
+    y "Tal vez si le damos la vuelta al asunto...{w=0.4} y pensamos que no son los libros los que crean realidades, sino que simplemente cuentan la historia de una realidad que ya existe, entonces no suena tan loco, ¿verdad?"
 
 # game/dreams_and_dates.rpy:501
 translate spanish rain_dream_79067b43:
 
     # mc "Considering the theory of there being an infinite amount of different realities, that might be closer to the truth than we might realize."
-    mc "Considerando la teoría de que hay una cantidad infinita de realidades distintas, eso podría estar más cerca de la verdad de lo que podemos llegar a pensar."
+    mc "Si nos fiamos de la teoría de que existen infinitas realidades, igual está más cerca de la verdad de lo que pensamos."
 
 # game/dreams_and_dates.rpy:504
 translate spanish rain_dream_1c0d3c0a:
 
     # y "Exactly! Oh, [player]...{w=0.4} thank you so much for indulging this thought of mine. I love it that you're able to appreciate my ramblings..."
-    y "¡Exacto! Ah, [player]...{w=0.4} muchas gracias por seguirme el hilo con esta reflexión. Me encanta que sepas apreciar mis divagaciones..."
+    y "¡Exacto! Ah, [player]...{w=0.4} gracias por seguirme el hilo con estas cosas. Me encanta que disfrutes de mis divagaciones..."
 
 # game/dreams_and_dates.rpy:505
 translate spanish rain_dream_21af00a8:
@@ -484,61 +484,61 @@ translate spanish rain_dream_21af00a8:
 translate spanish rain_dream_dc5e2949:
 
     # mc "Then that means other people can bear witness to our love."
-    mc "Entonces eso significa que otras personas pueden ser testigos de nuestro amor."
+    mc "Entonces eso quiere decir que otras personas pueden ser testigos de nuestro amor."
 
 # game/dreams_and_dates.rpy:508
 translate spanish rain_dream_a1e5c5e6:
 
     # y "Afufu.~ You're sounding a little like an exhibitionist, dear."
-    y "Je, je, je. Suenas un poco exhibicionista, querid[end_letter_gender]."
+    y "Je, je, je... Suenas un poco exhibicionista, querid[end_letter_gender]."
 
 # game/dreams_and_dates.rpy:509
 translate spanish rain_dream_6bb343e3:
 
     # y "Still... I'm not entirely sure how I feel about my most private moments being on public display."
-    y "Aun así... no estoy del todo segura de cómo me siento al saber que mis momentos más privados están expuestos en público."
+    y "Aun así... no sé muy bien qué opinar de que nuestros momentos más íntimos queden expuestos al público."
 
 # game/dreams_and_dates.rpy:510
 translate spanish rain_dream_ec9d7543:
 
     # mc "It would be a little creepy, I'll admit."
-    mc "Sería un poco inquietante, lo admito."
+    mc "La verdad es que daría un poco de repelús, lo reconozco."
 
 # game/dreams_and_dates.rpy:511
 translate spanish rain_dream_3b862aeb:
 
     # mc "Having someone be able to so easily unravel your deepest fears and desires - without even being able to give a single input on the situation."
-    mc "Que alguien pueda desentrañar tan fácilmente tus miedos y deseos más profundos, sin que tú puedas siquiera opinar al respecto."
+    mc "Que alguien pudiera desentrañar con tanta facilidad tus miedos y deseos más profundos sin que tú tuvieras ni voz ni voto."
 
 # game/dreams_and_dates.rpy:514
 translate spanish rain_dream_15a0a35f:
 
     # y "I'm glad you understand, [player]..."
-    y "Me alegra que lo entiendas, [player]..."
+    y "Me alegra que me entiendas, [player]..."
 
 # game/dreams_and_dates.rpy:515
 translate spanish rain_dream_b8af7061:
 
     # y "I'll be honest, considering the situation I was in previously... I was really worried something would happen which meant you had unrestricted access to all my private thoughts and feelings..."
-    y "Si te soy sincera, teniendo en cuenta mi situación anterior... me preocupaba mucho que ocurriera algo que te diera acceso ilimitado a todos mis pensamientos y sentimientos más íntimos..."
+    y "Te voy a ser sincera: después de todo lo que pasé antes, me angustiaba mucho la idea de que pudieras tener acceso sin límites a todos mis pensamientos y sentimientos más privados..."
 
 # game/dreams_and_dates.rpy:516
 translate spanish rain_dream_3e313436:
 
     # y "I couldn't help but think what you might have control over behind the scenes."
-    y "No podía evitar pensar en qué cosas podrías estar controlando entre bastidores."
+    y "No podía evitar preguntarme qué estarías controlando entre bambalinas."
 
 # game/dreams_and_dates.rpy:517
 translate spanish rain_dream_d5c1df08:
 
     # y "Part of me would've been angry... but I guess part of me wouldn't have blamed you."
-    y "Una parte de mí habría estado enfadada... pero supongo que otra parte de mí no te habría culpado."
+    y "Una parte de mí se habría enfadado... pero supongo que otra parte no te habría culpado."
 
 # game/dreams_and_dates.rpy:520
 translate spanish rain_dream_672412ca:
 
     # y "If I were in that situation... I know I'd be tampering with everything."
-    y "Si yo estuviera en esa situación... sé que estaría manipulándolo todo."
+    y "Si yo hubiera estado en esa posición... sé que habría acabado toqueteándolo todo."
 
 # game/dreams_and_dates.rpy:521
 translate spanish rain_dream_32614fe5:
@@ -550,67 +550,67 @@ translate spanish rain_dream_32614fe5:
 translate spanish rain_dream_f21dc546:
 
     # y "As long as you weren't delving too deep, I guess I'd have been fine, my love."
-    y "Mientras no indagaras demasiado, supongo que no me habría importado, mi amor."
+    y "Mientras no hubieras escarbado demasiado hondo, creo que me habría parecido bien, mi amor."
 
 # game/dreams_and_dates.rpy:524
 translate spanish rain_dream_f7f33c2a:
 
     # mc "Seems a little far-fetched if I'm being honest, [persistent.yuri_nickname]."
-    mc "Suena un poco descabellado, si te soy sincer[end_letter_gender], [persistent.yuri_nickname]."
+    mc "Suena un poco rebuscado, si te soy sincer[end_letter_gender], [persistent.yuri_nickname]."
 
 # game/dreams_and_dates.rpy:527
 translate spanish rain_dream_ecbec74d:
 
     # y "Really? I thought otherwise, considering that I was originally a character in a game, who proceeded to become a character in a mod of said game, then to become a person within your reality."
-    y "¿En serio? Yo pensaba lo contrario, teniendo en cuenta que originalmente era un personaje de un juego, que pasó a ser un personaje de un mod de dicho juego y que acabó convirtiéndose en una persona dentro de tu realidad."
+    y "¿En serio? Pues a mí no tanto, teniendo en cuenta que empecé siendo un personaje de un juego, pasé a ser un personaje de un mod de ese juego y luego acabé convirtiéndome en alguien dentro de tu realidad."
 
 # game/dreams_and_dates.rpy:528
 translate spanish rain_dream_a3849fef:
 
     # y "At this point is it really that much of a stretch to assume that maybe this world we live in is also some sort of medium?"
-    y "A estas alturas, ¿es de verdad tan descabellado suponer que quizá este mundo en el que vivimos también sea algún tipo de medio?"
+    y "Llegados a este punto, ¿de verdad cuesta tanto imaginar que este mundo en el que vivimos también sea algún tipo de ficción?"
 
 # game/dreams_and_dates.rpy:529
 translate spanish rain_dream_cc98b1c3:
 
     # y "Nonetheless... I'm alright as long as I'm with you, my love."
-    y "No obstante... estoy bien siempre que esté contigo, mi amor."
+    y "De todas formas... mientras esté contigo, me da igual, mi amor."
 
 # game/dreams_and_dates.rpy:532
 translate spanish rain_dream_654fa507:
 
     # mc "Makes me want to huddle closer to you... reside in your warmth."
-    mc "Me dan ganas de acurrucarme más cerca de ti... refugiarme en tu calidez."
+    mc "Me dan ganas de acurrucarme aún más contigo... y quedarme en tu calidez."
 
 # game/dreams_and_dates.rpy:533
 translate spanish rain_dream_347be45c:
 
     # y "Oh? In which case... do come closer. I'm here to keep you safe and warm, darling."
-    y "¿Ah, sí? En ese caso... acércate. Estoy aquí para mantenerte a salvo y abrigad[end_letter_gender], cariño."
+    y "¿Ah, sí? Pues entonces acércate. Aquí estoy para darte calor y cuidarte, cariño."
 
 # game/dreams_and_dates.rpy:534
 translate spanish rain_dream_054566f2:
 
     # "[player] quickly takes the opportunity to pull me closer to [pronounA], wrapping a protective arm around me and smiling to themselves."
-    "[player] aprovecha enseguida la ocasión para atraerme hacia sí, rodeándome con un brazo protector mientras sonríe para sus adentros."
+    "[player] no pierde el tiempo: me estrecha contra su cuerpo, me rodea con un brazo protector y sonríe para sus adentros."
 
 # game/dreams_and_dates.rpy:539
 translate spanish rain_dream_9e2760cc:
 
     # "{i}Ba-dump,{w=0.4} ba-dump,{w=0.4} {cps=*1.25}ba-dum ba-dum ba-dum ba-dump-dump{/cps}{/i}"
-    "{i}Ba-dump,{w=0.4} ba-dump,{w=0.4} {cps=*1.25}ba-dum ba-dum ba-dum ba-dump-dump{/cps}{/i}"
+    "{i}Ba-dum,{w=0.4} ba-dum,{w=0.4} {cps=*1.25}ba-dum ba-dum ba-dum ba-dum-dum{/cps}{/i}"
 
 # game/dreams_and_dates.rpy:540
 translate spanish rain_dream_d5340250:
 
     # "We sit in silence for a few minutes, taking sips of our tea and enjoying the light sound of rain hitting against the window."
-    "Permanecemos sentados en silencio unos minutos, bebiendo a sorbos nuestro té y disfrutando del suave sonido de la lluvia contra la ventana."
+    "Pasamos unos minutos en silencio, bebiendo a sorbitos el té y disfrutando del murmullo de la lluvia contra el cristal."
 
 # game/dreams_and_dates.rpy:541
 translate spanish rain_dream_bdf5cfad:
 
     # "W-{w=0.3}well...{w=0.4} I would have been enjoying the sound if it weren't for the fact that the damned drum was still resounding out into my ears!"
-    "B-{w=0.3}Bueno...{w=0.4} ¡habría estado disfrutando del sonido si no fuera porque el maldito tambor seguía retumbándome en los oídos!"
+    "B-{w=0.3}Bueno...{w=0.4} estaría disfrutándolo si no fuera porque el dichoso tambor sigue retumbándome en los oídos."
 
 # game/dreams_and_dates.rpy:542
 translate spanish rain_dream_56f676a3:
@@ -622,7 +622,7 @@ translate spanish rain_dream_56f676a3:
 translate spanish rain_dream_c1ef5d2f:
 
     # "They look from the window, then down at me, a slight smile on display at their lips."
-    "Aparta la vista de la ventana y baja la mirada hacia mí, con una leve sonrisa en los labios."
+    "Aparta la vista de la ventana para mirarme con una leve sonrisa en los labios."
 
 # game/dreams_and_dates.rpy:544
 translate spanish rain_dream_588694c9:
@@ -634,7 +634,7 @@ translate spanish rain_dream_588694c9:
 translate spanish rain_dream_78a53e70:
 
     # y "I've been...{w=0.4} thinking recently. It's about the concept of love."
-    y "He estado...{w=0.4} pensando últimamente. Sobre el concepto del amor."
+    y "Últimamente...{w=0.4} he estado dándole vueltas a una cosa. Sobre el concepto del amor."
 
 # game/dreams_and_dates.rpy:546
 translate spanish rain_dream_7f387fbf:
@@ -646,175 +646,175 @@ translate spanish rain_dream_7f387fbf:
 translate spanish rain_dream_6a694b89:
 
     # y "Is it chemical? Is it spiritual? Is it unique to humans, or is it prevalent in every creature?"
-    y "¿Es químico? ¿Es espiritual? ¿Es exclusivo de los humanos o está presente en todas las criaturas?"
+    y "¿Es química? ¿Es algo espiritual? ¿Es exclusivo de los humanos o lo sienten todas las criaturas?"
 
 # game/dreams_and_dates.rpy:548
 translate spanish rain_dream_d4e1b3ad:
 
     # y "Some would argue love is spiritual...{w=0.4} that it cannot be defined by simple chemicals."
-    y "Algunos dirían que el amor es espiritual...{w=0.4} que no puede reducirse a simples sustancias químicas."
+    y "Hay quien diría que el amor es espiritual...{w=0.4} que no puede reducirse a simples reacciones químicas."
 
 # game/dreams_and_dates.rpy:549
 translate spanish rain_dream_62a5f369:
 
     # y "That love is a spiritual concept completely larger than life itself."
-    y "Que el amor es un concepto espiritual que trasciende por completo la vida misma."
+    y "Que es algo trascendente, mucho más grande que la propia vida."
 
 # game/dreams_and_dates.rpy:550
 translate spanish rain_dream_f1ae757a:
 
     # y "Others however would argue that love is chemical. That it's simply hormonal reactions to the body's need to mate combined with the mind's want to interact with people."
-    y "Otros, sin embargo, argumentarían que el amor es químico. Que son simplemente reacciones hormonales a la necesidad del cuerpo de reproducirse, combinadas con el deseo de la mente de interactuar con la gente."
+    y "Otros, en cambio, defienden que es pura química. Simples respuestas hormonales ligadas al instinto de reproducción y a la necesidad de la mente de conectar con otros."
 
 # game/dreams_and_dates.rpy:551
 translate spanish rain_dream_0f44e58c:
 
     # y "Does the idea of love being chemical ruin the idea of love, though?"
-    y "Aun así, ¿arruina la idea del amor el hecho de que sea químico?"
+    y "Pero ¿acaso pensar que es químico le quita la magia al amor?"
 
 # game/dreams_and_dates.rpy:552
 translate spanish rain_dream_9787a148:
 
     # y "We've elevated the intense emotion of love onto such a pedestal, one could raise the question of whether love being chemical ruins the ideology behind it."
-    y "Hemos elevado la intensa emoción del amor a un pedestal tan alto que uno podría plantearse si el hecho de que sea químico arruina toda la filosofía que hay detrás."
+    y "Hemos puesto ese sentimiento en un pedestal tan alto que cabe preguntarse si explicarlo mediante la química echa por tierra todo lo que significa."
 
 # game/dreams_and_dates.rpy:553
 translate spanish rain_dream_ff9d1456:
 
     # y "But if it is a spiritual concept, what's the criteria for feeling love? Do insects feel love? Does being sentient mean that you're applicable for feeling love?"
-    y "Pero si es un concepto espiritual, ¿cuál es el criterio para sentir amor? ¿Sienten amor los insectos? ¿Basta con tener consciencia para poder sentir amor?"
+    y "Y si es algo espiritual, ¿cuál es el requisito para sentirlo? ¿Los insectos sienten amor? ¿Basta con tener consciencia para poder amar?"
 
 # game/dreams_and_dates.rpy:554
 translate spanish rain_dream_ed463d01:
 
     # y "What do you think, [player]?"
-    y "¿Qué opinas, [player]?"
+    y "¿Tú qué opinas, [player]?"
 
 # game/dreams_and_dates.rpy:557
 translate spanish rain_dream_535732d9:
 
     # mc "Love is chemical."
-    mc "El amor es químico."
+    mc "El amor es pura química."
 
 # game/dreams_and_dates.rpy:558
 translate spanish rain_dream_bb4bb68e:
 
     # mc "I don't think love needs to be one large grandiose emotion that we can't comprehend, personally."
-    mc "Personalmente, no creo que el amor tenga que ser una emoción grandiosa e incomprensible."
+    mc "Personalmente, no creo que tenga que ser una emoción grandiosa e incomprensible."
 
 # game/dreams_and_dates.rpy:559
 translate spanish rain_dream_3db86229:
 
     # mc "I like the idea of it simply being chemical. There's satisfaction behind the idea of it being more...{w=0.4} human?"
-    mc "Me gusta la idea de que sea simplemente químico. Hay algo satisfactorio en pensar que es más...{w=0.4} ¿humano?"
+    mc "Me gusta la idea de que sea simplemente química. Tiene su encanto pensar que es algo más...{w=0.4} ¿humano?"
 
 # game/dreams_and_dates.rpy:560
 translate spanish rain_dream_06b130d4:
 
     # mc "I don't think it ruins the idea of it, per se."
-    mc "No creo que arruine la idea en sí misma."
+    mc "No creo que eso lo estropee, la verdad."
 
 # game/dreams_and_dates.rpy:561
 translate spanish rain_dream_2af41df7:
 
     # mc "As long as the feeling is still prevalent, then I'm content."
-    mc "Mientras el sentimiento siga presente, me doy por satisfech[end_letter_gender]."
+    mc "Mientras el sentimiento siga ahí, a mí me basta."
 
 # game/dreams_and_dates.rpy:564
 translate spanish rain_dream_de23524a:
 
     # y "That's a rather mature way to view it, [player]."
-    y "Es una manera bastante madura de verlo, [player]."
+    y "Es una postura bastante madura, [player]."
 
 # game/dreams_and_dates.rpy:565
 translate spanish rain_dream_5325ff67:
 
     # y "Personally I like to think it's a mixture between chemical and spiritual."
-    y "Personalmente, me gusta pensar que es una mezcla entre lo químico y lo espiritual."
+    y "Yo prefiero pensar que es una mezcla de química y algo espiritual."
 
 # game/dreams_and_dates.rpy:566
 translate spanish rain_dream_bd68d838:
 
     # y "You're right in the idea that as long as the feeling is prevalent, people should be content, though."
-    y "Aunque tienes razón en que, mientras el sentimiento siga presente, la gente debería darse por satisfecha."
+    y "Aunque tienes razón en que, mientras el sentimiento siga ahí, no hace falta pedirle más."
 
 # game/dreams_and_dates.rpy:567
 translate spanish rain_dream_9d4df8d2:
 
     # y "I do love our conversations, [player]..."
-    y "De verdad me encantan nuestras conversaciones, [player]..."
+    y "Cómo me gustan nuestras conversaciones, [player]..."
 
 # game/dreams_and_dates.rpy:569
 translate spanish rain_dream_83e5a013:
 
     # mc "Love is spiritual."
-    mc "El amor es espiritual."
+    mc "El amor es algo espiritual."
 
 # game/dreams_and_dates.rpy:570
 translate spanish rain_dream_9277e77c:
 
     # mc "Why do you think it's a topic so many writers are drawn to?"
-    mc "¿Por qué crees que es un tema que atrae a tantos escritores?"
+    mc "¿Por qué crees que tantos escritores se sienten atraídos por ese tema?"
 
 # game/dreams_and_dates.rpy:571
 translate spanish rain_dream_520a6c24:
 
     # mc "Shakespeare, romantic poetry..."
-    mc "Shakespeare, poesía romántica..."
+    mc "Shakespeare, la poesía romántica..."
 
 # game/dreams_and_dates.rpy:572
 translate spanish rain_dream_1861f7b7:
 
     # mc "It comes in so many different forms, and dawns on people in so many separate ways."
-    mc "Se manifiesta de tantas formas y surge en la gente de tantas maneras distintas."
+    mc "Adopta muchísimas formas distintas y le llega a cada persona de una manera diferente."
 
 # game/dreams_and_dates.rpy:573
 translate spanish rain_dream_1614bb5a:
 
     # mc "Love being chemical can't explain that, I think."
-    mc "Creo que el hecho de que el amor sea químico no puede explicar eso."
+    mc "Si fuera solo química, no creo que bastara para explicar todo eso."
 
 # game/dreams_and_dates.rpy:574
 translate spanish rain_dream_deda826a:
 
     # mc "It is easily the strongest emotion someone can feel, it can make or break someone's whole life if they feel it strongly enough."
-    mc "Es, con diferencia, la emoción más intensa que se puede sentir; puede salvarte o arruinarte la vida entera si la sientes con suficiente fuerza."
+    mc "Es sin duda la emoción más intensa que alguien puede sentir, capaz de cambiarte la vida entera para bien o para mal si la vives con suficiente fuerza."
 
 # game/dreams_and_dates.rpy:577
 translate spanish rain_dream_ab4dffef:
 
     # y "I see...{w=0.4} that's quite an idealistic approach to the topic. I do like to think it's a little larger than us in some sort of way."
-    y "Ya veo...{w=0.4} es un enfoque bastante idealista del tema. Me gusta pensar que es un poco más grande que nosotros de alguna manera."
+    y "Entiendo...{w=0.4} es un punto de vista muy idealista. A mí también me gusta pensar que es algo un poco más grande que nosotros."
 
 # game/dreams_and_dates.rpy:578
 translate spanish rain_dream_4df9f98a:
 
     # y "However I also do believe there's a dash of chemistry to the concept of love as well."
-    y "Sin embargo, también creo que hay una pizca de química en el concepto del amor."
+    y "Aunque también creo que hay una pizca de química detrás."
 
 # game/dreams_and_dates.rpy:579
 translate spanish rain_dream_267bcbbf:
 
     # y "No matter what the answer might be, my love for you will never dull, [player]."
-    y "Sea cual sea la respuesta, mi amor por ti nunca se apagará, [player]."
+    y "Sea cual sea la respuesta, lo que siento por ti nunca va a apagarse, [player]."
 
 # game/dreams_and_dates.rpy:581
 translate spanish rain_dream_b72d9025:
 
     # mc "Love is both spiritual and chemical."
-    mc "El amor es a la vez espiritual y químico."
+    mc "El amor es tanto espiritual como químico."
 
 # game/dreams_and_dates.rpy:582
 translate spanish rain_dream_9c5b115d:
 
     # mc "On the one hand, I feel like the idea of love being a mix of our want to mate, sexual desire, and our want to interact, romantic affection, certainly play a hand in love."
-    mc "Por un lado, creo que la mezcla de nuestro instinto de reproducirnos —el deseo sexual— y nuestras ganas de relacionarnos —el afecto romántico— sin duda desempeña un papel importante en el amor."
+    mc "Por un lado, creo que el instinto, el deseo sexual y la necesidad de conectar emocionalmente tienen mucho que ver."
 
 # game/dreams_and_dates.rpy:583
 translate spanish rain_dream_d37b8ea1:
 
     # mc "However it also makes sense to believe there's something more to it, something we might not be able to explain through regular means."
-    mc "Sin embargo, también tiene sentido creer que hay algo más, algo que quizá no podamos explicar por medios ordinarios."
+    mc "Pero también tiene sentido pensar que hay algo más, algo que no podemos explicar del todo por medios normales."
 
 # game/dreams_and_dates.rpy:584
 translate spanish rain_dream_a5fb9802:
@@ -826,109 +826,109 @@ translate spanish rain_dream_a5fb9802:
 translate spanish rain_dream_cf7dcb7b:
 
     # y "Ah! That's exactly how I view it, [player]."
-    y "¡Ah! Es exactamente así como lo veo, [player]."
+    y "¡Ah! Pienso exactamente igual que tú, [player]."
 
 # game/dreams_and_dates.rpy:588
 translate spanish rain_dream_340d8b34:
 
     # y "I personally like to think that love is a mixture between chemical and spiritual."
-    y "Personalmente me gusta pensar que el amor es una mezcla entre lo químico y lo espiritual."
+    y "A mí me gusta creer que el amor es una mezcla entre lo químico y lo espiritual."
 
 # game/dreams_and_dates.rpy:589
 translate spanish rain_dream_ae4a11b6:
 
     # y "It answers a lot of my questions and gives the most satisfying answer, I think."
-    y "Responde a muchas de mis preguntas y, creo, da la respuesta más satisfactoria."
+    y "Responde a muchas de mis dudas y es la explicación que más me convence."
 
 # game/dreams_and_dates.rpy:590
 translate spanish rain_dream_245c6821:
 
     # y "Seems we really are connected, [player]."
-    y "Parece que de verdad estamos conectados, [player]."
+    y "Se nota que estamos en la misma sintonía, [player]."
 
 # game/dreams_and_dates.rpy:591
 translate spanish rain_dream_9dec8301:
 
     # "After our discussion, we resume watching the droplets fall down the length of the pane."
-    "Tras nuestra conversación, volvemos a contemplar cómo caen las gotas por el cristal."
+    "Tras nuestra charla, volvemos a mirar cómo resbalan las gotas por el cristal."
 
 # game/dreams_and_dates.rpy:592
 translate spanish rain_dream_5f206399:
 
     # "Soon enough, we find we've both finished our tea, and thus we place our teacups aside and huddle closer together."
-    "Al poco rato vemos que ambos hemos terminado el té, así que dejamos las tazas a un lado y nos acurrucamos más juntos."
+    "Al poco rato nos damos cuenta de que hemos terminado el té, así que dejamos las tazas a un lado y nos acurrucamos más cerca."
 
 # game/dreams_and_dates.rpy:593
 translate spanish rain_dream_1248e44b_1:
 
     # "{i}Ba-dump, ba-dump, ba-dump.{/i}"
-    "{i}Ba-dump, ba-dump, ba-dump.{/i}"
+    "{i}Ba-dum, ba-dum, ba-dum.{/i}"
 
 # game/dreams_and_dates.rpy:594
 translate spanish rain_dream_1a9147a3:
 
     # "The drums play softly in the background, and the familiar aroma of jasmine oil starts to waft into my nose."
-    "Los tambores suenan suavemente de fondo y el familiar aroma del aceite de jazmín empieza a llegarme."
+    "Los tambores resuenan suavemente de fondo y, de pronto, el aroma familiar del aceite de jazmín me llega a la nariz."
 
 # game/dreams_and_dates.rpy:598
 translate spanish rain_dream_68265b0b:
 
     # y "D-{w=0.3}Did you...?"
-    y "¿L-{w=0.3}Lo has...?"
+    y "¿H-{w=0.3}Has...?"
 
 # game/dreams_and_dates.rpy:599
 translate spanish rain_dream_f6ecc6ee:
 
     # mc "Mhm...{w=0.4} I put some in the diffuser as I came in..."
-    mc "Mmm...{w=0.4} puse un poco en el difusor al entrar..."
+    mc "Ajá...{w=0.4} Puse un poco en el difusor al entrar..."
 
 # game/dreams_and_dates.rpy:600
 translate spanish rain_dream_eb57b16c:
 
     # "Slowly, I recollect the first time I'd used jasmine oil around [player]...{w=0.4} back before the festival."
-    "Poco a poco, recuerdo la primera vez que usé aceite de jazmín estando con [player]...{w=0.4} antes del festival."
+    "Poco a poco, recuerdo la primera vez que usé aceite de jazmín delante de [player]...{w=0.4} antes del festival."
 
 # game/dreams_and_dates.rpy:601
 translate spanish rain_dream_bcbbe00c:
 
     # "Before I was aware of the horrors of the reality I once lived in."
-    "Antes de ser consciente de los horrores de la realidad en la que una vez viví."
+    "Antes de conocer los horrores de la realidad en la que vivía entonces."
 
 # game/dreams_and_dates.rpy:602
 translate spanish rain_dream_4f22c6c3:
 
     # "Th-{w=0.3}the towel...{w=0.4} that...{w=0.4} warmness against my cheek that dragged me into a state of such security."
-    "E-{w=0.3}Esa toalla...{w=0.4} esa...{w=0.4} calidez contra mi mejilla que me envolvió en una sensación de tanta seguridad."
+    "L-{w=0.3}La toalla...{w=0.4} aquel...{w=0.4} calor contra mi mejilla que me envolvió en una sensación absoluta de seguridad."
 
 # game/dreams_and_dates.rpy:603
 translate spanish rain_dream_cf9f4561:
 
     # "Another wave of familiarity hits me as I compare the warmness back then to the current feeling I was experiencing right now, with [player] against me..."
-    "Otra oleada de familiaridad me invade al comparar la calidez de entonces con lo que siento ahora mismo, con [player] junto a mí..."
+    "Me invade otra oleada de nostalgia al comparar aquel calor con lo que siento justo ahora, con [player] pegad[end_letter_gender] a mí..."
 
 # game/dreams_and_dates.rpy:605
 translate spanish rain_dream_c4017e1b:
 
     # "{b}{i}BA-DUMP.{w=1} BA-DUMP.{w=1} BA-DUMP.{w=1}{/i}{/b}"
-    "{b}{i}BA-DUMP.{w=1} BA-DUMP.{w=1} BA-DUMP.{w=1}{/i}{/b}"
+    "{b}{i}BA-DUM.{w=1} BA-DUM.{w=1} BA-DUM.{w=1}{/i}{/b}"
 
 # game/dreams_and_dates.rpy:606
 translate spanish rain_dream_22890f1e:
 
     # "My eyes slowly drifted to [player]'s lips. The quick and frantic beat of the drum that I'd grown accustomed to had shifted into a slow, but loud beat - the song of anticipation."
-    "Mi mirada se desvió despacio hacia los labios de [player]. El ritmo rápido y frenético del tambor al que me había acostumbrado dio paso a un compás lento pero atronador: la melodía de la expectación."
+    "Mi mirada desciende despacio hasta los labios de [player]. El golpeteo rápido y frenético al que ya me había acostumbrado se ha vuelto lento, pero atronador: el latido de la expectación."
 
 # game/dreams_and_dates.rpy:607
 translate spanish rain_dream_e171ff08:
 
     # "...{w=0.4} I{w=0.3}-If I could just--{nw}"
-    "...{w=0.4} S{w=0.3}-Si solo pudiera--{nw}"
+    "...{w=0.4} S{w=0.3}-Si pudiera tan solo...{nw}"
 
 # game/dreams_and_dates.rpy:608
 translate spanish rain_dream_e1c0c445:
 
     # mc "I'll go make us some more tea."
-    mc "Voy a prepararnos más té."
+    mc "Voy a preparar un poco más de té."
 
 # game/dreams_and_dates.rpy:609
 translate spanish rain_dream_7afba655:
@@ -946,25 +946,25 @@ translate spanish rain_dream_f81ca05a:
 translate spanish rain_dream_ab3afd4f:
 
     # "As [pronounB] got up, instincts took over and I reached out to grab [pronounA], latching onto their arm and yanking them back."
-    "Cuando se levantó, el instinto tomó el control y alargué la mano para aferrarme al brazo de [player] y tirar hacia atrás."
+    "En cuanto se levanta, el instinto toma el mando: alargo la mano, le agarro del brazo y tiro hacia mí."
 
 # game/dreams_and_dates.rpy:612
 translate spanish rain_dream_2ee401d3:
 
     # "However as I pulled [pronounA] back onto me, I lost my footing and slipped. Causing the two of us to careen back..."
-    "Sin embargo, al tirar de [player] hacia mí, perdí el equilibrio y resbalé, haciendo que ambos cayéramos hacia atrás..."
+    "Pero al tirar de [player] para atraer su cuerpo de vuelta, pierdo el equilibrio, resbalo y los dos caemos hacia atrás..."
 
 # game/dreams_and_dates.rpy:616
 translate spanish rain_dream_44ef08ec:
 
     # "{b}THUNK{/b}"
-    "{b}PUM{/b}"
+    "{b}¡PUM!{/b}"
 
 # game/dreams_and_dates.rpy:617
 translate spanish rain_dream_1a120511:
 
     # "{w=0.5}...{w=0.4} with me sprawled out on the couch, and [player] on top of me."
-    "{w=0.5}...{w=0.4} quedando yo tendida en el sofá y [player] encima de mí."
+    "{w=0.5}...{w=0.4} conmigo tendida sobre el sofá y [player] encima de mí."
 
 # game/dreams_and_dates.rpy:618
 translate spanish rain_dream_a20cefa7_1:
@@ -976,37 +976,37 @@ translate spanish rain_dream_a20cefa7_1:
 translate spanish rain_dream_24bede59:
 
     # "Both of us pause for a few seconds, as if needing that time to correctly process what was going on."
-    "Los dos nos quedamos inmóviles unos segundos, como si necesitáramos ese tiempo para asimilar lo que acababa de pasar."
+    "Nos quedamos sin movernos unos segundos, como si necesitáramos ese instante para asimilar lo que acaba de pasar."
 
 # game/dreams_and_dates.rpy:622
 translate spanish rain_dream_e5578118:
 
     # "The mixture of jasmine oil combined with [player]'s scent and this overwhelming warmth completely fried my thoughts in a sensory overload."
-    "La mezcla del aceite de jazmín con el aroma de [player] y esta calidez abrumadora me nubló por completo los pensamientos en una sobrecarga sensorial."
+    "La mezcla del aceite de jazmín con el olor de [player] y este calor arrollador me nubla por completo los pensamientos en una sobrecarga de sentidos."
 
 # game/dreams_and_dates.rpy:623
 translate spanish rain_dream_60308ce1:
 
     # "Without thinking, I coil my arms around their neck and pull [pronounA] in closer, to the point where our lips are touching."
-    "Sin pensarlo, rodeo su cuello con los brazos y atraigo a [player] hacia mí hasta que nuestros labios se rozan."
+    "Sin pensarlo dos veces, le rodeo el cuello con los brazos y tiro de [player] hacia mí hasta que nuestros labios se rozan."
 
 # game/dreams_and_dates.rpy:625
 translate spanish rain_dream_a49e13a5:
 
     # "Staring into their eyes, a sly grin emerges and I chuckle softly."
-    "Al clavar la vista en sus ojos, esbozo una sonrisa pícara y suelto una risita suave."
+    "Al mirarle a los ojos, se me escapa una sonrisa pícara y una risita baja."
 
 # game/dreams_and_dates.rpy:627
 translate spanish rain_dream_24a5165f:
 
     # "Staring into their [persistent.eyecolor] eyes, a sly grin emerges and I chuckle softy."
-    "Al clavar la vista en sus ojos [persistent.eyecolor!t], esbozo una sonrisa pícara y suelto una risita suave."
+    "Al mirar sus ojos [persistent.eyecolor], se me escapa una sonrisa pícara y una risita baja."
 
 # game/dreams_and_dates.rpy:629
 translate spanish rain_dream_062f5d5b:
 
     # y "S{w=0.3}-Sorry [player], I just can't control myself when I'm with you."
-    y "P{w=0.3}-Perdona, [player], es que no puedo controlarme cuando estoy contigo."
+    y "P{w=0.3}-Perdona, [player], es que cuando estoy contigo no puedo controlarme."
 
 # game/dreams_and_dates.rpy:630
 translate spanish rain_dream_758f139a:
@@ -1018,25 +1018,25 @@ translate spanish rain_dream_758f139a:
 translate spanish rain_dream_43507c58:
 
     # "Our lips embrace, and with that all background noise is reduced to null - the soft patter of the rain and our pants and moans all became solitary whispers."
-    "Nuestros labios se funden en un beso y todo el ruido de fondo desaparece: el suave repiqueteo de la lluvia, nuestros jadeos y nuestros gemidos se convierten en meros susurros."
+    "Nuestros labios se funden y todo sonido de fondo desaparece: el rumor de la lluvia, nuestras respiraciones agitadas y nuestros gemidos se reducen a meros susurros."
 
 # game/dreams_and_dates.rpy:633
 translate spanish rain_dream_5791443e:
 
     # "{i}ba-dump...{w=0.5} ba-dump...{w=0.5} ba-dump...{w=0.5}{/i}"
-    "{i}ba-dump...{w=0.5} ba-dump...{w=0.5} ba-dump...{w=0.5}{/i}"
+    "{i}ba-dum...{w=0.5} ba-dum...{w=0.5} ba-dum...{w=0.5}{/i}"
 
 # game/dreams_and_dates.rpy:634
 translate spanish rain_dream_8092b7bc:
 
     # "The only thing I could hear was the faint, resigned drum."
-    "Lo único que podía oír era el tambor tenue y resignado."
+    "Lo único que oigo ya es ese tambor tenue y rendido."
 
 # game/dreams_and_dates.rpy:635
 translate spanish rain_dream_c076d5f6:
 
     # "An overwhelming warmth fills my entire body as I call out their name."
-    "Una calidez abrumadora recorre todo mi cuerpo mientras pronuncio su nombre."
+    "Un calor abrumador me recorre de pies a cabeza mientras pronuncio su nombre."
 
 # game/dreams_and_dates.rpy:636
 translate spanish rain_dream_c80daf62:
@@ -1048,13 +1048,13 @@ translate spanish rain_dream_c80daf62:
 translate spanish rain_dream_038d4425:
 
     # "My fingers intertwine with theirs and I move their hand to my chest."
-    "Mis dedos se entrelazan con los suyos y llevo su mano hasta mi pecho."
+    "Entrelazo mis dedos con los suyos y guío su mano hasta mi pecho."
 
 # game/dreams_and_dates.rpy:638
 translate spanish rain_dream_e388e0e9:
 
     # y "[player]! Feel the beat of my heart...{w=0.4} it sings for you and you alone. A song only you and I can hear."
-    y "¡[player]! Siente el latido de mi corazón...{w=0.4} canta por ti y solo por ti. Una canción que solo tú y yo podemos oír."
+    y "¡[player]! Siente el latido de mi corazón...{w=0.4} canta solo para ti. Una melodía que únicamente podemos oír tú y yo."
 
 # game/dreams_and_dates.rpy:639
 translate spanish rain_dream_a586b068:
@@ -1066,19 +1066,19 @@ translate spanish rain_dream_a586b068:
 translate spanish rain_dream_5bd08db8:
 
     # "They cry out my name, and wrap their arms around my body, holding me firmly in their clutches."
-    "Exclama mi nombre y me rodea con los brazos, estrechándome con firmeza."
+    "Grita mi nombre y me rodea con sus brazos, apretándome con fuerza contra su cuerpo."
 
 # game/dreams_and_dates.rpy:641
 translate spanish rain_dream_287944fb:
 
     # y "[player]...{w=0.4} I love you...{w=0.4} p-{w=0.3}please don't ever let me go..."
-    y "[player]...{w=0.4} te amo...{w=0.4} p-{w=0.3}por favor, no me sueltes jamás..."
+    y "[player]...{w=0.4} te amo...{w=0.4} p-{w=0.3}por favor, no me sueltes nunca..."
 
 # game/dreams_and_dates.rpy:642
 translate spanish rain_dream_90eba1e7:
 
     # y "If you keep me held forever...{w=0.4} my heart will always sing for you."
-    y "Si me abrazas para siempre...{w=0.4} mi corazón cantará siempre por ti."
+    y "Si me abrazas así para siempre...{w=0.4} mi corazón siempre cantará para ti."
 
 # game/dreams_and_dates.rpy:643
 translate spanish rain_dream_fc08409b:
@@ -1090,169 +1090,169 @@ translate spanish rain_dream_fc08409b:
 translate spanish rain_dream_22107f23:
 
     # mc "I will never leave..."
-    mc "Nunca me marcharé..."
+    mc "Nunca me iré..."
 
 # game/dreams_and_dates.rpy:674
 translate spanish ocean_dream_9e828227:
 
     # y "So gentle... I can hear the soft waves whispering lovely things into my ears.. as the water flows so warmly over my skin..."
-    y "Qué suavidad... Puedo oír las mansas olas susurrándome cosas hermosas al oído... mientras el agua fluye tan cálida sobre mi piel..."
+    y "Qué suavidad... Oigo cómo las olas me susurran cosas preciosas al oído mientras el agua resbala tibia por mi piel..."
 
 # game/dreams_and_dates.rpy:675
 translate spanish ocean_dream_f6317790:
 
     # y "This is where life once began, from organisms so small that they can see a single grain of sand..."
-    y "Aquí es donde la vida comenzó una vez, a partir de organismos tan pequeños que pueden ver un solo grano de arena..."
+    y "Aquí es donde nació la vida hace tanto tiempo, a partir de organismos diminutos, tan pequeños que podrían abarcar un solo grano de arena..."
 
 # game/dreams_and_dates.rpy:676
 translate spanish ocean_dream_86ff5ebb:
 
     # y "The sunlight, shrouded from the water around me, but still so bright that it hurts in my eyes..."
-    y "La luz del sol, amortiguada por el agua que me rodea, pero aún tan brillante que me hace daño en los ojos..."
+    y "La luz del sol, tamizada por el agua que me rodea, sigue brillando con tanta fuerza que casi me escuecen los ojos..."
 
 # game/dreams_and_dates.rpy:677
 translate spanish ocean_dream_6f1e459d:
 
     # y "My heart beats slow... but still so full of life that I can hear it pounding... have I ever felt this way before?..."
-    y "Mi corazón late despacio... pero está tan lleno de vida que puedo oír cómo retumba... ¿Alguna vez me había sentido así...?"
+    y "Mi corazón late despacio, pero tan lleno de vida que lo oigo retumbar... ¿Alguna vez me había sentido así?"
 
 # game/dreams_and_dates.rpy:678
 translate spanish ocean_dream_5d942709:
 
     # y "All the decadence I have indulged in, all the pleasures I have forced upon myself, but here I am and I find myself unable to do much else but marvel at such beauty..."
-    y "Toda la decadencia a la que me he entregado, todos los placeres que me he impuesto, y aquí estoy, incapaz de hacer otra cosa que maravillarme ante tanta belleza..."
+    y "Con toda la decadencia a la que me he entregado y todos los placeres que me he impuesto, aquí estoy, sin poder hacer otra cosa que maravillarme ante tanta belleza..."
 
 # game/dreams_and_dates.rpy:679
 translate spanish ocean_dream_e6c9e38c:
 
     # y "It is astounding, how pretty the world can be if it is untouched by mankind..."
-    y "Es asombroso lo hermoso que puede ser el mundo cuando el ser humano no lo ha tocado..."
+    y "Es asombroso lo hermoso que puede llegar a ser el mundo cuando no lo ha tocado la mano del hombre..."
 
 # game/dreams_and_dates.rpy:680
 translate spanish ocean_dream_9a9acdb2:
 
     # y "My life amongst them made me see the world in shades of grey, but here I feel as if I can see the colors for the first time in my life..."
-    y "Mi vida entre ellos me hizo ver el mundo en tonos de gris, pero aquí siento que puedo ver los colores por primera vez en mi vida..."
+    y "Vivir entre ellos me hacía verlo todo en tonos grises, pero aquí siento como si descubriera los colores por primera vez en mi vida..."
 
 # game/dreams_and_dates.rpy:681
 translate spanish ocean_dream_b73c6f1a:
 
     # y "How much I would love to stay, but there is so much more to see..."
-    y "Cuánto me gustaría quedarme, pero hay mucho más que ver..."
+    y "Cuánto me gustaría quedarme, pero aún queda muchísimo por ver..."
 
 # game/dreams_and_dates.rpy:682
 translate spanish ocean_dream_64411bd9:
 
     # y "Maybe I should indulge myself further... just this once... towards the fantastic wonders I've yet to witness in this realm."
-    y "Quizá debería dejarme llevar un poco más... solo esta vez... hacia las maravillas fantásticas que aún no he contemplado en este reino."
+    y "Quizá debería permitirme seguir un poco más... solo esta vez... hacia las maravillas que aún me esperan en este lugar."
 
 # game/dreams_and_dates.rpy:686
 translate spanish ocean_dream_55bf2baf:
 
     # y "Uhuhuhu... like a little underwater town..."
-    y "Je, je, je... Como una pequeña ciudad submarina..."
+    y "Je, je, je... Parece un pueblecito submarino..."
 
 # game/dreams_and_dates.rpy:687
 translate spanish ocean_dream_433fc0e0:
 
     # y "Actually, maybe I'm not incorrect to assume that places like this are home to many creatures?"
-    y "En realidad, quizá no me equivoco al suponer que lugares como este son el hogar de muchas criaturas."
+    y "De hecho, no creo que me equivoque al pensar que sitios así son el hogar de muchísimas criaturas, ¿verdad?"
 
 # game/dreams_and_dates.rpy:688
 translate spanish ocean_dream_8306bf43:
 
     # y "Maybe I can take a little peek, just a look..."
-    y "Quizá pueda asomarme un poco, solo echar un vistazo..."
+    y "Tal vez pueda echar un vistazo rápido, solo curiosear un poco..."
 
 # game/dreams_and_dates.rpy:689
 translate spanish ocean_dream_2ce63915:
 
     # y "Just to see which lovely creatures made this place their home..."
-    y "Solo para ver qué criaturas tan bonitas han hecho de este lugar su hogar..."
+    y "Solo para ver qué criaturitas tan adorables han hecho de este rincón su hogar..."
 
 # game/dreams_and_dates.rpy:690
 translate spanish ocean_dream_ac536f83:
 
     # y "The water feels so calm... I can almost feel all the stress and the pressure floating away..."
-    y "El agua está tan en calma... Casi puedo sentir cómo todo el estrés y la presión se alejan flotando..."
+    y "El agua se nota tan serena... Casi puedo sentir cómo todo el estrés y la presión se alejan flotando..."
 
 # game/dreams_and_dates.rpy:691
 translate spanish ocean_dream_e5ec9ecf:
 
     # y "My eyes used to feel so heavy from the reading and sometimes the lack of sleep, but now I feel awake and so alive."
-    y "Antes me pesaban tanto los ojos por leer y, a veces, por la falta de sueño, pero ahora me siento despierta y muy viva."
+    y "Antes me pesaban muchísimo los ojos de tanto leer y dormir poco, pero ahora me siento despierta y más viva que nunca."
 
 # game/dreams_and_dates.rpy:692
 translate spanish ocean_dream_49cb8d27:
 
     # y "My back used to hurt from the burden of my body, but now I feel so agile and as fresh as the early morning."
-    y "Antes me dolía la espalda por el peso de mi propio cuerpo, pero ahora me siento ágil y fresca como el amanecer."
+    y "Me dolía la espalda por el peso de mi propio cuerpo, pero ahora me siento ágil y fresca como una mañana recién estrenada."
 
 # game/dreams_and_dates.rpy:693
 translate spanish ocean_dream_1bb1f5ee:
 
     # y "My mind was once in turmoil like a flickering light, from racing thoughts and unstable emotions..."
-    y "Mi mente estuvo antaño agitada como una luz parpadeante, presa de pensamientos acelerados y emociones inestables..."
+    y "Mi mente solía estar hecha un torbellino, como una luz parpadeante entre pensamientos acelerados y emociones inestables..."
 
 # game/dreams_and_dates.rpy:694
 translate spanish ocean_dream_b972519a:
 
     # y "But now, it feels like all my burdens are just washed away by the waves..."
-    y "Pero ahora siento como si las olas se llevaran todas mis cargas..."
+    y "Pero ahora es como si las olas se llevaran todas mis cargas consigo..."
 
 # game/dreams_and_dates.rpy:695
 translate spanish ocean_dream_28fe6c69:
 
     # y "I can feel the vibrations in the water around me... all the noises from the world above have been replaced by the gentle whispering of the sea..."
-    y "Puedo sentir las vibraciones en el agua que me rodea... todos los ruidos del mundo de arriba han sido sustituidos por el suave susurro del mar..."
+    y "Siento las vibraciones del agua a mi alrededor... todo el ruido del mundo de arriba ha sido sustituido por el suave murmullo del mar..."
 
 # game/dreams_and_dates.rpy:696
 translate spanish ocean_dream_27b01410:
 
     # y "It is as if I always belonged here... as if I were misplaced in the other world, I always felt like that anyway..."
-    y "Es como si siempre hubiera pertenecido aquí... como si estuviera fuera de lugar en el otro mundo, aunque siempre me sentí así..."
+    y "Es como si siempre hubiera pertenecido a este sitio, como si estuviera fuera de lugar en aquel otro mundo... aunque, bueno, siempre me sentí así."
 
 # game/dreams_and_dates.rpy:697
 translate spanish ocean_dream_fdde0956:
 
     # y "Maybe here I can find the place I have been denied above..."
-    y "Quizá aquí pueda encontrar el lugar que se me ha negado en la superficie..."
+    y "Quizá aquí encuentre al fin el lugar que se me negó ahí arriba..."
 
 # game/dreams_and_dates.rpy:700
 translate spanish ocean_dream_3fb6a85a:
 
     # y "It almost feels like flying through the skies, but instead of the wind howling through my hair I feel nothing but the salty water washing over me..."
-    y "Es casi como volar por el cielo, pero en lugar del viento aullando entre mi pelo, solo siento el agua salada envolviéndome..."
+    y "Casi parece que estuviera volando por el cielo, solo que en vez del viento aullándome en el pelo siento únicamente el agua salada envolviéndome..."
 
 # game/dreams_and_dates.rpy:701
 translate spanish ocean_dream_a32bd26e:
 
     # y "Even when the waves are raging on the surface, down below the water feels so calm and gentle."
-    y "Incluso cuando las olas se embravecen en la superficie, aquí abajo el agua está tan tranquila y serena."
+    y "Incluso cuando las olas rugen en la superficie, aquí abajo el agua sigue siendo tranquila y mansa."
 
 # game/dreams_and_dates.rpy:702
 translate spanish ocean_dream_9ba0ed11:
 
     # y "The cycle of life feels just so perfect here... even with all the creatures feasting upon the plants, there seems to never be a lack of them..."
-    y "El ciclo de la vida resulta tan perfecto aquí... Incluso con todas las criaturas dándose un festín con las plantas, parece que nunca escasean..."
+    y "El ciclo de la vida parece tan perfecto aquí... Por muchas criaturas que se alimenten de las plantas, nunca dan la impresión de agotarse..."
 
 # game/dreams_and_dates.rpy:703
 translate spanish ocean_dream_a4b7f217:
 
     # y "And they are just so wonderful. Maybe I should build my home inside of them, like many other fishes do..."
-    y "Y son tan maravillosas. Quizá debería construir mi hogar dentro de ellas, como hacen muchos otros peces..."
+    y "Y son tan bonitas... Igual debería construirme una casa entre ellas, como hacen muchos peces..."
 
 # game/dreams_and_dates.rpy:704
 translate spanish ocean_dream_31415e0c:
 
     # y "Or maybe... I could take a tiny little bite... just a little nibble to quench my appetite..."
-    y "O quizá... podría dar un mordisquito diminuto... un pequeño bocado para calmar el apetito..."
+    y "O tal vez... darles un mordisquito... solo probar un poco para quitarme el gusanillo..."
 
 # game/dreams_and_dates.rpy:705
 translate spanish ocean_dream_33dda0ff:
 
     # y "So simple, but it tastes as if I never needed anything else... maybe those would go along just fine with Oolong Tea..."
-    y "Qué sabor tan sencillo, y sin embargo parece que nunca hubiera necesitado nada más... Quizá combinarían muy bien con té oolong..."
+    y "Qué sencillo, pero sabe como si no necesitara nada más... Quizá combinaran muy bien con un té oolong..."
 
 # game/dreams_and_dates.rpy:706
 translate spanish ocean_dream_8e33c83d:
@@ -1264,25 +1264,25 @@ translate spanish ocean_dream_8e33c83d:
 translate spanish ocean_dream_d37979ea:
 
     # y "Saw something..."
-    y "He visto algo..."
+    y "he visto algo..."
 
 # game/dreams_and_dates.rpy:710
 translate spanish ocean_dream_6144cb3c:
 
     # y "O~Oh my..."
-    y "A-Ah, madre mía..."
+    y "V-Vaya..."
 
 # game/dreams_and_dates.rpy:711
 translate spanish ocean_dream_f65d3975:
 
     # y "Hello there, little friends... would you like to join my literature club?"
-    y "Hola, amiguitos... ¿os gustaría uniros a mi club de literatura?"
+    y "Hola, amiguitos... ¿Os gustaría uniros a mi club de literatura?"
 
 # game/dreams_and_dates.rpy:717
 translate spanish ocean_dream_d4984bc5:
 
     # y "It is just me, and my [placeholder] [player]..."
-    y "Solo estoy yo, y mi [placeholder] [player]..."
+    y "Solo somos yo y mi [placeholder] [player]..."
 
 # game/dreams_and_dates.rpy:718
 translate spanish ocean_dream_ff183fb2:
@@ -1294,145 +1294,145 @@ translate spanish ocean_dream_ff183fb2:
 translate spanish ocean_dream_6c519d47:
 
     # y "All the deep and intriguing poems we could make about these lovely tides you share..."
-    y "Todos los poemas profundos e intrigantes que podríamos escribir sobre estas hermosas mareas que compartís..."
+    y "Imaginaos todos los poemas profundos y fascinantes que podríamos escribir sobre estas corrientes que compartís..."
 
 # game/dreams_and_dates.rpy:720
 translate spanish ocean_dream_eced7fb5:
 
     # y "Oh... Or did I... interrupt you? Were you about to..."
-    y "Ah... ¿o es que... os he interrumpido? ¿Ibais a...?"
+    y "Ah... ¿O acaso os he... interrumpido? ¿Estabais a punto de...?"
 
 # game/dreams_and_dates.rpy:721
 translate spanish ocean_dream_49b9f1f3:
 
     # y "Nevermind... forgive me, little friends, I will leave you alone in peace again. Farewell..."
-    y "No importa... perdonadme, amiguitos, os dejaré en paz de nuevo. Adiós..."
+    y "No importa... Perdonadme, amiguitos, os dejo tranquilos otra vez. Hasta pronto..."
 
 # game/dreams_and_dates.rpy:724
 translate spanish ocean_dream_8a6533aa:
 
     # y "And so I dive deeper into the seemingly endless void... wondering about the things I might see down there..."
-    y "Y así me sumerjo más hondo en ese vacío aparentemente infinito... preguntándome qué cosas podré ver allá abajo..."
+    y "Y así sigo descendiendo hacia este abismo aparentemente infinito, preguntándome qué encontraré ahí abajo..."
 
 # game/dreams_and_dates.rpy:725
 translate spanish ocean_dream_26581643:
 
     # y "I am no stranger to the dark... and I can only giggle in delight about the secrets such a place might hold..."
-    y "La oscuridad no me es ajena... y no puedo más que reírme de alegría pensando en los secretos que un lugar así podría esconder..."
+    y "La oscuridad no me es ajena... y no puedo evitar reírme con ilusión al imaginar los secretos que guarda un sitio así..."
 
 # game/dreams_and_dates.rpy:726
 translate spanish ocean_dream_21e8ab5f:
 
     # y "Or the eldritch horrors one could see below..."
-    y "O en los horrores primigenios que uno podría avistar allá abajo..."
+    y "O los horrores primigenios que podrían acechar en las profundidades..."
 
 # game/dreams_and_dates.rpy:727
 translate spanish ocean_dream_d9d2bf97:
 
     # y "Perhaps, there is a bottom after all..."
-    y "Quizá, después de todo, sí exista un fondo..."
+    y "Al final, quizá sí que haya un fondo..."
 
 # game/dreams_and_dates.rpy:730
 translate spanish ocean_dream_0e1d6b42:
 
     # y "The deeper I dive, the colder it becomes... but still, it fills my heart with so much warmth.."
-    y "Cuanto más hondo me sumerjo, más frío hace... pero, aun así, me llena el corazón de tanta calidez..."
+    y "Cuanto más bajo, más fría está el agua... y, sin embargo, me llena el pecho de una calidez inmensa..."
 
 # game/dreams_and_dates.rpy:731
 translate spanish ocean_dream_f4b5cc17:
 
     # y "How petite and pretty... even in the dark one could find such... such... I can't even find the proper words for it..."
-    y "Qué diminuta y bonita... incluso en la oscuridad se podría encontrar algo tan... tan... ni siquiera encuentro las palabras adecuadas para describirlo..."
+    y "Qué pequeño y precioso... Incluso en plena oscuridad puede hallarse algo tan... tan... Ni siquiera encuentro palabras a la altura..."
 
 # game/dreams_and_dates.rpy:732
 translate spanish ocean_dream_edd6cb1b:
 
     # y "Maybe words are just not suited to describe this level of finesse, maybe that is the reason why the deeps do not carry one's voice..."
-    y "Quizá las palabras no estén hechas para describir tal delicadeza; quizá sea esa la razón por la que las profundidades no transmiten la voz..."
+    y "Tal vez las palabras no basten para describir tanta delicadeza, y por eso las profundidades no dejan viajar la voz..."
 
 # game/dreams_and_dates.rpy:733
 translate spanish ocean_dream_11f24a4a:
 
     # y "But now I miss the warmth of the sun, so I shall carry on and see where the waves might take me..."
-    y "Pero ahora echo de menos el calor del sol, así que seguiré adelante a ver adónde me llevan las olas..."
+    y "Pero ya echo de menos el calor del sol, así que seguiré adelante y veré adónde me llevan las olas..."
 
 # game/dreams_and_dates.rpy:736
 translate spanish ocean_dream_918b625b:
 
     # y "Maybe just... a little peek..."
-    y "Quizá solo... un pequeño vistazo..."
+    y "Quizá solo... asomar un poquito..."
 
 # game/dreams_and_dates.rpy:739
 translate spanish ocean_dream_d620062d:
 
     # y "On the world above again...."
-    y "Al mundo de arriba otra vez..."
+    y "al mundo de arriba una vez más..."
 
 # game/dreams_and_dates.rpy:743
 translate spanish ocean_dream_2458ab71:
 
     # y "Wait no! Please don't. Please let me go! This can't be how my journey ends, this can not..."
-    y "¡Espera, no! Por favor, no. ¡Por favor, suéltame! Mi viaje no puede terminar así, no puede..."
+    y "¡Espera, no! ¡Por favor, no! ¡Suéltame! ¡Mi viaje no puede acabar así, no puede...!"
 
 # game/dreams_and_dates.rpy:763
 translate spanish ocean_man_2458ab71:
 
     # y "Wait no! Please don't. Please let me go! This can't be how my journey ends, this can not..."
-    y "¡Espera, no! Por favor, no. ¡Por favor, suéltame! Mi viaje no puede terminar así, no puede..."
+    y "¡Espera, no! ¡Por favor, no! ¡Suéltame! ¡Mi viaje no puede acabar así, no puede...!"
 
 # game/dreams_and_dates.rpy:818
 translate spanish highway_dream_86286d56:
 
     # y "Ah. I've had this dream before! I've a chance to do some lucid dreaming!"
-    y "Ah. ¡Ya he tenido este sueño antes! ¡Tengo la oportunidad de disfrutar de un sueño lúcido!"
+    y "¡Ah! ¡Este sueño ya lo he tenido antes! ¡Es mi oportunidad de tener un sueño lúcido!"
 
 # game/dreams_and_dates.rpy:835
 translate spanish highway_dream_98336e8e:
 
     # "The sun shines down on the three of us. Me, [player], and the wide open highway."
-    "El sol brilla sobre nosotros tres: yo, [player] y la inmensa carretera abierta."
+    "El sol brilla sobre los tres: yo, [player] y la carretera abierta de par en par."
 
 # game/dreams_and_dates.rpy:836
 translate spanish highway_dream_0710b88c:
 
     # "Before now, I never really understood the appeal of a convertible. But now that the countryside is soaring past; now that the wind is blowing freely through my hair..."
-    "Hasta ahora nunca había entendido del todo el atractivo de un descapotable. Pero ahora que el paisaje pasa volando y el viento me acaricia libremente el pelo..."
+    "Hasta hoy nunca había entendido del todo el encanto de un descapotable. Pero ahora que el campo pasa volando a nuestro lado y el viento me agita el pelo con total libertad..."
 
 # game/dreams_and_dates.rpy:837
 translate spanish highway_dream_a7b485ab:
 
     # "The sheer joy of liberation is intoxicating."
-    "La pura alegría de la liberación es embriagadora."
+    "Esa pura sensación de libertad resulta embriagadora."
 
 # game/dreams_and_dates.rpy:838
 translate spanish highway_dream_ef65df0e:
 
     # "I'm glad [player] has the driving part of this handled. I needn't concern myself with the rules of the road. No speed limits, no overtaking more sluggish vehicles, no speedometer to divert my attention from the beauty of this; my Arcadia."
-    "Me alegra que [player] se encargue de conducir. No tengo por qué preocuparme por las normas de circulación. Sin límites de velocidad, sin adelantar a vehículos más lentos, sin ningún velocímetro que me distraiga de la belleza de esto: mi Arcadia."
+    "Me alegra que [player] se encargue del volante. Así no tengo que preocuparme por las normas de tráfico: ni límites de velocidad, ni adelantar a coches más lentos, ni ningún velocímetro que me distraiga de la belleza de este lugar, mi propia Arcadia."
 
 # game/dreams_and_dates.rpy:839
 translate spanish highway_dream_7f1c94e9:
 
     # "It occurs to me that I've no recollection of what our destination is this gorgeous afternoon."
-    "Me doy cuenta de que no tengo ningún recuerdo de cuál es nuestro destino en esta preciosa tarde."
+    "De pronto me doy cuenta de que no tengo ni idea de adónde vamos en esta tarde tan espléndida."
 
 # game/dreams_and_dates.rpy:840
 translate spanish highway_dream_086aa211:
 
     # "But honestly, does it matter? Wherever we may wind up, [player] will be there with me, sharing every moment."
-    "Pero, sinceramente, ¿acaso importa? Acabemos donde acabemos, [player] estará ahí conmigo, compartiendo cada instante."
+    "Pero, sinceramente, ¿qué más da? Acabemos donde acabemos, [player] estará conmigo compartiendo cada instante."
 
 # game/dreams_and_dates.rpy:841
 translate spanish highway_dream_42448887:
 
     # "And wherever we end up, it {i}won't{/i} be that dreadful classroom I've spent far too much time trapped within."
-    "Y vayamos adonde vayamos, {i}no{/i} será aquella aula espantosa en la que he pasado demasiado tiempo encerrada."
+    "Y vayamos adonde vayamos, {i}no{/i} será esa espantosa aula en la que pasé demasiado tiempo encerrada."
 
 # game/dreams_and_dates.rpy:842
 translate spanish highway_dream_e88651f3:
 
     # "So, I'm sure I'll enjoy it."
-    "Así que seguro que lo voy a disfrutar."
+    "Así que estoy segura de que lo disfrutaré."
 
 # game/dreams_and_dates.rpy:857
 translate spanish highway_dream_1_02bbe0e3:
@@ -1444,7 +1444,7 @@ translate spanish highway_dream_1_02bbe0e3:
 translate spanish highway_dream_1_ff0e12a8:
 
     # "[pronounB] says my name. The tone of it suggests that [pronounB]'s seen something [pronounB] thinks I'd be interested in."
-    "[player] pronuncia mi nombre. Su tono sugiere que ha visto algo que cree que podría interesarme."
+    "Pronuncia mi nombre con ese tono que usa cuando ha visto algo que cree que me va a gustar."
 
 # game/dreams_and_dates.rpy:859
 translate spanish highway_dream_1_3c9283d8:
@@ -1456,181 +1456,181 @@ translate spanish highway_dream_1_3c9283d8:
 translate spanish highway_dream_1_48b8dbe2:
 
     # "[player] points to a sign passing to our right. I have just enough time to read the words 'SCENIC OVERLOOK' before it passes us by."
-    "[player] señala una señal que aparece a nuestra derecha. Apenas me da tiempo a leer las palabras 'MIRADOR PANORÁMICO' antes de dejarla atrás."
+    "[player] señala un cartel que pasa a nuestra derecha. Me da el tiempo justo de leer 'MIRADOR PANORÁMICO' antes de dejarlo atrás."
 
 # game/dreams_and_dates.rpy:861
 translate spanish highway_dream_1_d41fabad:
 
     # "Much like a hundred other things I hadn't even noticed passing."
-    "Igual que otro centenar de cosas que ni siquiera había advertido al pasar."
+    "Como otros cien detalles que ni siquiera había notado pasar."
 
 # game/dreams_and_dates.rpy:862
 translate spanish highway_dream_1_baecb9a5:
 
     # mc "Want to go give that a look? It's not coming up at the very next exit, but we'd better figure it out now."
-    mc "¿Quieres que vayamos a echar un vistazo? No está en la próxima salida, pero será mejor decidirlo ya."
+    mc "¿Te apetece que nos pasemos a verlo? No es en la siguiente salida, pero conviene decidirlo ya."
 
 # game/dreams_and_dates.rpy:863
 translate spanish highway_dream_1_a3a85a70:
 
     # "Well, we don't have anywhere we need to be, do we? That was kind of the whole point of our little excursion."
-    "Bueno, no tenemos ningún sitio al que ir obligatoriamente, ¿no? Al fin y al cabo, ese era el sentido de nuestra pequeña escapada."
+    "Bueno, no tenemos prisa por llegar a ningún sitio, ¿no? Al fin y al cabo, de eso trataba esta escapada."
 
 # game/dreams_and_dates.rpy:864
 translate spanish highway_dream_1_fb5c129d:
 
     # "For once, the answer to a question comes quite easily to me."
-    "Por una vez, la respuesta a una pregunta me sale bastante fácil."
+    "Por una vez, la respuesta me sale sin pensármelo dos veces."
 
 # game/dreams_and_dates.rpy:865
 translate spanish highway_dream_1_9dd249bd:
 
     # y "Certainly! There's no such thing as too much beauty in your life, is there?"
-    y "¡Por supuesto! Nunca sobra la belleza en la vida, ¿verdad?"
+    y "¡Por supuesto! Nunca sobra un poco más de belleza en la vida, ¿verdad?"
 
 # game/dreams_and_dates.rpy:866
 translate spanish highway_dream_1_fe1030ec:
 
     # "[player] chuckles. I'm not so certain what's funny about what I said, but-"
-    "[player] suelta una risita. No estoy tan segura de qué tiene de gracioso lo que he dicho, pero-"
+    "[player] suelta una risita. No sé muy bien qué le ha hecho gracia de lo que he dicho, pero..."
 
 # game/dreams_and_dates.rpy:867
 translate spanish highway_dream_1_0af76b00:
 
     # mc "I love the way you think, [y]. I could just put that thought in a frame and hang it over the mantle."
-    mc "Me encanta cómo piensas, [y]. Enmarcaría esa frase y la colgaría sobre la chimenea."
+    mc "Me encanta cómo piensas, [y]. Es para enmarcar esa frase y colgarla encima de la chimenea."
 
 # game/dreams_and_dates.rpy:868
 translate spanish highway_dream_1_c9f18335:
 
     # "Ah, there it is."
-    "Ah, ahí está."
+    "Ah, era por eso."
 
 # game/dreams_and_dates.rpy:873
 translate spanish highway_dream_1_a9892a30:
 
     # "I must say, they certainly picked the perfect place to set up a scenic overlook."
-    "He de decir que han elegido sin duda el lugar perfecto para instalar un mirador."
+    "He de admitir que eligieron el sitio perfecto para construir un mirador."
 
 # game/dreams_and_dates.rpy:874
 translate spanish highway_dream_1_24fc5eef:
 
     # "It stands at one end of a vast, arboreal valley. At the other, a great, sprawling mountain ridge towers into the sky."
-    "Se alza en un extremo de un vasto valle arbolado. En el otro, una gran cresta montañosa se eleva hacia el cielo."
+    "Se alza en un extremo de un enorme valle cubierto de árboles, y al otro lado una imponente cordillera se eleva hacia el cielo."
 
 # game/dreams_and_dates.rpy:875
 translate spanish highway_dream_1_1b84181b:
 
     # "In the center a river, briefly interrupted by a lake, flows by."
-    "En el centro discurre un río, brevemente interrumpido por un lago."
+    "Por el centro discurre un río, interrumpido brevemente por un lago."
 
 # game/dreams_and_dates.rpy:876
 translate spanish highway_dream_1_c4770452:
 
     # "The ageless sculptor of this scene, still sitting as the centerpiece."
-    "El escultor atemporal de esta estampa, presidiendo todavía el centro del paisaje."
+    "El eterno escultor de este paisaje, presidiéndolo todavía desde el centro."
 
 # game/dreams_and_dates.rpy:877
 translate spanish highway_dream_1_45b51b6b:
 
     # "I can only imagine how much change this river was here to witness. Untold numbers of forgotten human struggles, natural disasters. The birth and death of the trees it nourished."
-    "Solo puedo imaginar cuántos cambios habrá presenciado este río. Un sinfín de luchas humanas olvidadas, desastres naturales. El nacimiento y la muerte de los árboles que nutría."
+    "Solo puedo imaginar cuántos cambios habrá presenciado este río: innumerables luchas humanas ya olvidadas, desastres naturales, el nacer y morir de los árboles a los que ha dado vida."
 
 # game/dreams_and_dates.rpy:878
 translate spanish highway_dream_1_f2097d79:
 
     # "Perhaps even the march of evolution itself."
-    "Quizá incluso la marcha de la propia evolución."
+    "Tal vez incluso la propia marcha de la evolución."
 
 # game/dreams_and_dates.rpy:879
 translate spanish highway_dream_1_b4d53f8c:
 
     # "And through it all, the river continued to flow. West to east, every day without cessation. Perhaps the river has swelled or shrunk, but here it remains to this day."
-    "Y a través de todo ello, el río siguió fluyendo. De oeste a este, cada día sin cesar. Quizá el río haya crecido o menguado, pero aquí sigue hasta el día de hoy."
+    "Y, pese a todo, el río siguió fluyendo de oeste a este, día tras día, sin detenerse jamás. Quizá haya crecido o menguado con el tiempo, pero aquí sigue hoy."
 
 # game/dreams_and_dates.rpy:880
 translate spanish highway_dream_1_3297dadf:
 
     # "It makes my life seem so tragically short by comparison. Yet at the same time, it puts my troubles into perspective."
-    "Hace que mi vida parezca tan tristemente corta por comparación. Y, al mismo tiempo, pone mis problemas en perspectiva."
+    "Hace que mi vida parezca trágicamente fugaz en comparación, pero a la vez pone mis problemas en perspectiva."
 
 # game/dreams_and_dates.rpy:881
 translate spanish highway_dream_1_469995ab:
 
     # "If this river could keep flowing in face of more troubles than even humanity at large can even remember, then who's to say that I can't continue my own proverbial flow through the troubles that surround me?"
-    "Si este río ha podido seguir fluyendo frente a más calamidades de las que la humanidad entera es capaz de recordar, ¿quién dice que yo no pueda mantener mi propio caudal proverbial ante los problemas que me rodean?"
+    "Si este río ha sido capaz de seguir adelante frente a más calamidades de las que la humanidad entera puede recordar, ¿por qué no voy a poder mantener yo mi propio cauce entre las dificultades que me rodean?"
 
 # game/dreams_and_dates.rpy:882
 translate spanish highway_dream_1_24ad1a4c:
 
     # mc "You look pretty deep in thought, [y]."
-    mc "Pareces bastante absorta en tus pensamientos, [y]."
+    mc "Te veo muy metida en tus pensamientos, [y]."
 
 # game/dreams_and_dates.rpy:883
 translate spanish highway_dream_1_f5e60311:
 
     # mc "Then again, you usually are, aren't you?"
-    mc "Aunque bueno, suele ser lo habitual en ti, ¿no?"
+    mc "Aunque, bueno, suele ser lo habitual en ti, ¿no?"
 
 # game/dreams_and_dates.rpy:884
 translate spanish highway_dream_1_1824da60:
 
     # "[player]'s voice breaks me from my reverie, but it's a gentle break, so I don't mind."
-    "La voz de [player] me saca de mis ensoñaciones, pero es una interrupción tan suave que no me importa."
+    "La voz de [player] me saca de mi ensimismamiento, pero lo hace con tanta delicadeza que no me importa en absoluto."
 
 # game/dreams_and_dates.rpy:885
 translate spanish highway_dream_1_9d043d6a:
 
     # y "Just enjoying the beauty is all."
-    y "Solo estoy disfrutando de la belleza, nada más."
+    y "Solo estaba disfrutando de la belleza del paisaje."
 
 # game/dreams_and_dates.rpy:886
 translate spanish highway_dream_1_5b4db789:
 
     # mc "Yeah? Well..."
-    mc "¿Sí? Bueno..."
+    mc "¿Ah, sí? Bueno..."
 
 # game/dreams_and_dates.rpy:887
 translate spanish highway_dream_1_74fc6761:
 
     # mc "Me too."
-    mc "Yo también."
+    mc "Y yo."
 
 # game/dreams_and_dates.rpy:888
 translate spanish highway_dream_1_c40e14ef:
 
     # "[player] says that with [pronounC] eyes on me, rather than on the overlook."
-    "[player] dice eso con la mirada en mí, y no en el mirador."
+    "[player] dice eso mirándome fijamente a mí, y no al mirador."
 
 # game/dreams_and_dates.rpy:889
 translate spanish highway_dream_1_9e170967:
 
     # "Did [pronounB] just..."
-    "¿[player] acaba de...?"
+    "¿Acaba de...?"
 
 # game/dreams_and_dates.rpy:890
 translate spanish highway_dream_1_22875bdc:
 
     # "I must say. [player] can be quite smooth when [pronounB] wants to be."
-    "He de admitirlo: [player] sabe muy bien cómo encandilarme cuando quiere."
+    "Hay que reconocerlo: [player] tiene bastante labia cuando se lo propone."
 
 # game/dreams_and_dates.rpy:891
 translate spanish highway_dream_1_5e79272e:
 
     # mc "Hey, want to take a picture together? The two of us, in front of this?"
-    mc "Oye, ¿quieres que nos hagamos una foto juntos? ¿Los dos, con esto de fondo?"
+    mc "Oye, ¿nos hacemos una foto junt[end_letter_gender]s? Tú y yo, con esto de fondo."
 
 # game/dreams_and_dates.rpy:892
 translate spanish highway_dream_1_c5277b49:
 
     # "That does sound like an excellent way to commemorate this small moment. We might just have to get this photo framed."
-    "Eso suena a una excelente manera de conmemorar este pequeño momento. Quizá tengamos que enmarcar esta foto."
+    "Suena a una manera magnífica de inmortalizar este pequeño instante. Igual hasta acabamos enmarcándola."
 
 # game/dreams_and_dates.rpy:893
 translate spanish highway_dream_1_737099ac:
 
     # y "Without a doubt, [player]."
-    y "Sin duda, [player]."
+    y "Sin ninguna duda, [player]."
 
 # game/dreams_and_dates.rpy:908
 translate spanish highway_dream_2_a20cefa7:
@@ -1642,13 +1642,13 @@ translate spanish highway_dream_2_a20cefa7:
 translate spanish highway_dream_2_cb984561:
 
     # "The scent of something burning breaks me from my reverie."
-    "El olor a quemado me saca de mis ensoñaciones."
+    "Un olor a quemado me saca de golpe de mi ensimismamiento."
 
 # game/dreams_and_dates.rpy:912
 translate spanish highway_dream_2_4f3f74c2:
 
     # "Not the pleasant kind, such as incense or firewood. But the noxious smell of burning machinery and industrial fluid. The sort of burning that is almost always a sign of something terrible to come."
-    "No ese olor agradable del incienso o la leña, sino el tufo nocivo de maquinaria y fluidos industriales ardiendo. Esa clase de olor a quemado que casi siempre augura algo terrible."
+    "No el olor agradable del incienso o de la leña, sino el hedor acre de maquinaria ardiendo y líquido industrial. Ese tipo de olor que casi siempre anuncia un desastre."
 
 # game/dreams_and_dates.rpy:913
 translate spanish highway_dream_2_e58058f3:
@@ -1666,43 +1666,43 @@ translate spanish highway_dream_2_ac0dedc2:
 translate spanish highway_dream_2_cc39e3c3:
 
     # mc "Oh, god {i}dammit!{/i}"
-    mc "¡Ay, Dios, {i}maldita sea{/i}!"
+    mc "¡Ah, {i}maldita sea{/i}!"
 
 # game/dreams_and_dates.rpy:917
 translate spanish highway_dream_2_d0e77e24:
 
     # "[player] hastily pulls our car over to the side of the road. With the ignition off, [pronounB] unfastens the hood, but to my surprise, doesn't actually open it all the way."
-    "[player] detiene apresuradamente el coche en el arcén. Tras quitar el contacto, desengancha el capó, pero, para mi sorpresa, no llega a abrirlo del todo."
+    "[player] aparta el coche rápidamente hacia el arcén. Tras apagar el motor, suelta el cierre del capó, aunque para mi sorpresa no llega a abrirlo del todo."
 
 # game/dreams_and_dates.rpy:918
 translate spanish highway_dream_2_0e4a6fe3:
 
     # "I put my hand near the hood, and the radiant heat quickly demonstrates to me why [pronounB] didn't."
-    "Acerco la mano al capó y el calor que irradia me demuestra enseguida por qué no lo hizo."
+    "Acerco la mano al capó y el calor que desprende me explica enseguida por qué no lo ha hecho."
 
 # game/dreams_and_dates.rpy:919
 translate spanish highway_dream_2_d746968d:
 
     # "A quick visual check yields no sign that I'd burned myself. But when my gaze returns to our car, I see that the hood has opened of its own accord."
-    "Una rápida comprobación visual no revela señal de que me haya quemado. Pero cuando mi mirada vuelve a nuestro coche, veo que el capó se ha abierto por sí solo."
+    "Un vistazo rápido me confirma que no me he quemado, pero al volver a mirar el coche veo que el capó se ha levantado solo."
 
 # game/dreams_and_dates.rpy:925
 translate spanish highway_dream_2_dc1e22e9:
 
     # "Some sort of motorization, perhaps? I know precious little about cars."
-    "¿Algún mecanismo motorizado, quizá? Sé poquísimo de coches."
+    "¿Será algún mecanismo motorizado? La verdad es que no sé casi nada de coches."
 
 # game/dreams_and_dates.rpy:926
 translate spanish highway_dream_2_b62c7a88:
 
     # "And perhaps because of how little I know, this seems like the sort of situation where fear would be warranted. But I don't see any in [player]."
-    "Y quizá por lo poco que sé, esta me parece el tipo de situación en la que el miedo estaría justificado. Pero no veo ni rastro de él en [player]."
+    "Y quizá por eso mismo me parece una situación en la que tendría sentido asustarse, pero en [player] no veo ni rastro de miedo."
 
 # game/dreams_and_dates.rpy:927
 translate spanish highway_dream_2_a1f8ac8f:
 
     # "[pronounBC] looks much more annoyed than anything. When [pronounB] drops [pronounC] head between [pronounC] thumb and forefinger, I know that his annoyance is pointed inward."
-    "Más que nada, [player] parece molest[end_letter_gender]. Cuando se apoya la frente entre el pulgar y el índice, sé que su enfado va dirigido contra sí mism[end_letter_gender]."
+    "Más bien parece enfadad[end_letter_gender]. Al ver que agacha la cabeza y se aprieta el entrecejo entre el pulgar y el índice, sé que toda esa rabia va dirigida contra sí mism[end_letter_gender]."
 
 # game/dreams_and_dates.rpy:928
 translate spanish highway_dream_2_406cfded:
@@ -1714,67 +1714,67 @@ translate spanish highway_dream_2_406cfded:
 translate spanish highway_dream_2_aa37d176:
 
     # y "Now [player], can you really blame yourself for a mechanical failure?"
-    y "Vamos, [player], ¿de verdad puedes culparte por una avería mecánica?"
+    y "Vamos, [player], ¿de verdad vas a echarte la culpa por una avería mecánica?"
 
 # game/dreams_and_dates.rpy:930
 translate spanish highway_dream_2_8ffe1495:
 
     # mc "I can. I forgot to check the coolant level before we left."
-    mc "Sí que puedo. Se me olvidó comprobar el nivel del líquido refrigerante antes de salir."
+    mc "Sí puedo. Se me olvidó revisar el nivel del refrigerante antes de salir."
 
 # game/dreams_and_dates.rpy:931
 translate spanish highway_dream_2_0cb647f0:
 
     # "Oh dear... That certainly does sound like something I'd kick myself over. I've no idea just how much damage an overheat can cause."
-    "Ay... Eso suena sin duda a algo por lo que me culparía a mí misma. No tengo ni idea de cuánto daño puede causar un sobrecalentamiento."
+    "Ay, vaya... Eso sí que suena a algo por lo que yo también me machacaría. No tengo ni idea de cuánto daño puede causar un sobrecalentamiento."
 
 # game/dreams_and_dates.rpy:932
 translate spanish highway_dream_2_4c2270cb:
 
     # "With the way [player] pinches [pronounC] nose and groans, I can tell this is really beginning to bother [pronounA]. I can't just leave [pronounA] to his self flagellation..."
-    "Por cómo [player] se pellizca el puente de la nariz y resopla, noto que esto está empezando a afectarle de verdad. No puedo dejar que se torture así..."
+    "Por cómo se pellizca el puente de la nariz y resopla, noto que esto le está afectando de verdad. No puedo quedarme de brazos cruzados mientras se castiga así..."
 
 # game/dreams_and_dates.rpy:935
 translate spanish highway_dream_2_89dd2787:
 
     # "So I pull [pronounA] into my embrace."
-    "Así que atraigo a [player] entre mis brazos."
+    "Así que estrecho a [player] en un abrazo."
 
 # game/dreams_and_dates.rpy:936
 translate spanish highway_dream_2_ddd4bc5c:
 
     # y "If it's any comfort, I'm not angry with you, dear."
-    y "Si de algo sirve, no estoy enfadada contigo, cariño."
+    y "Si te sirve de consuelo, yo no estoy enfadada contigo, querid[end_letter_gender]."
 
 # game/dreams_and_dates.rpy:937
 translate spanish highway_dream_2_df4806f1:
 
     # mc "I'm angry with myself."
-    mc "Estoy enfadad[end_letter_gender] conmigo mism[end_letter_gender]."
+    mc "Quien está enfadad[end_letter_gender] conmigo soy yo."
 
 # game/dreams_and_dates.rpy:938
 translate spanish highway_dream_2_68a2a531:
 
     # mc "I was going to take you somewhere nice. I didn't know where, but nicer than the side of a highway!"
-    mc "Iba a llevarte a un sitio bonito. No sabía adónde, ¡pero a un sitio mejor que el arcén de una autopista!"
+    mc "Quería llevarte a algún sitio bonito. No sabía adónde, pero desde luego algo mejor que el arcén de una autopista."
 
 # game/dreams_and_dates.rpy:939
 translate spanish highway_dream_2_5c5d0312:
 
     # y "Don't worry about that. It's okay if we just go to a service shop's waiting room. As long as we're out together, mission accomplished."
-    y "No te preocupes por eso. No pasa nada si vamos solo a la sala de espera de un taller. Mientras estemos fuera juntos, misión cumplida."
+    y "No te preocupes por eso. Aunque acabemos en la sala de espera de un taller me parecerá bien. Mientras estemos fuera junt[end_letter_gender]s, misión cumplida."
 
 # game/dreams_and_dates.rpy:940
 translate spanish highway_dream_2_2e53caf3:
 
     # mc "Service shop... right! Thank you for reminding me."
-    mc "Un taller... ¡es verdad! Gracias por recordármelo."
+    mc "El taller... ¡es verdad! Gracias por recordármelo."
 
 # game/dreams_and_dates.rpy:941
 translate spanish highway_dream_2_7cfe4614:
 
     # "[player] gently pulls a hand free of my hug so that [pronounB] can retrieve [pronounC] phone. But as [pronounB] searches for the number of a nearby mechanic's shop, I keep my arms around [pronounA]. We could both use one another's calming presence right now."
-    "[player] libera suavemente una mano de mi abrazo para sacar el móvil. Pero mientras busca el número de un taller mecánico cercano, yo no suelto el abrazo. Ahora mismo, a los dos nos viene muy bien la presencia tranquilizadora del otro."
+    "[player] libera suavemente una mano de mi abrazo para sacar el móvil. Mientras busca el número de un taller cercano, yo sigo rodeándol[end_letter_gender] con los brazos. Ahora mismo a los dos nos viene bien la calma del otro."
 
 # game/dreams_and_dates.rpy:942
 translate spanish highway_dream_2_a20cefa7_1:
@@ -1792,7 +1792,7 @@ translate spanish highway_dream_2_321b2681:
 translate spanish highway_dream_2_fce1bcfa:
 
     # "I catch [pronounA] saying 'hold on' to the person on the other end."
-    "Oigo a [player] decir 'un momento' a la persona del otro lado."
+    "Alcanzo a oír que le dice 'un segundo' a la persona al otro lado de la línea."
 
 # game/dreams_and_dates.rpy:945
 translate spanish highway_dream_2_f49fff8f:
@@ -1810,37 +1810,37 @@ translate spanish highway_dream_2_6a70e0d0:
 translate spanish highway_dream_3_e8f555c0:
 
     # mc "Hm... We're going to need gas soon."
-    mc "Mmm... Pronto necesitaremos gasolina."
+    mc "Mmm... Pronto tendremos que echar gasolina."
 
 # game/dreams_and_dates.rpy:960
 translate spanish highway_dream_3_5e269a53:
 
     # y "Oh?"
-    y "¿Ah?"
+    y "¿Ah, sí?"
 
 # game/dreams_and_dates.rpy:961
 translate spanish highway_dream_3_d639a8f1:
 
     # "I lean back in an attempt to see the car's instrumentation. Sun glare thwarts this attempt, so I simply take [player]'s word for it."
-    "Me inclino para intentar ver el cuadro de mandos del coche. El reflejo del sol frustra mi intento, así que me limito a fiarme de la palabra de [player]."
+    "Me inclino un poco para intentar ver el salpicadero, pero el reflejo del sol me lo impide, así que me fío sin más de la palabra de [player]."
 
 # game/dreams_and_dates.rpy:962
 translate spanish highway_dream_3_3c580850:
 
     # "A gas station certainly wasn't what I had in mind for our eventual destination, but it shouldn't take more than a few minutes."
-    "Desde luego, una gasolinera no era lo que tenía en mente como destino final, pero no deberíamos tardar más de unos minutos."
+    "Una gasolinera no era precisamente el destino que me imaginaba, pero tampoco nos llevará más de unos minutos."
 
 # game/dreams_and_dates.rpy:963
 translate spanish highway_dream_3_2802787a:
 
     # "It would be nice to stretch my legs, though."
-    "Aunque estaría bien estirar las piernas."
+    "Además, me vendrá bien estirar un poco las piernas."
 
 # game/dreams_and_dates.rpy:964
 translate spanish highway_dream_3_1f195727:
 
     # mc "And gas stations {i}usually{/i} have a little convenience store attached to them. Want to come have a look?"
-    mc "Y las gasolineras {i}suelen{/i} tener una tiendecita al lado. ¿Quieres venir a echar un vistazo?"
+    mc "Y las gasolineras {i}suelen{/i} tener una tiendecita al lado. ¿Te vienes a echar un ojo?"
 
 # game/dreams_and_dates.rpy:965
 translate spanish highway_dream_3_c5ab0060:
@@ -1852,145 +1852,145 @@ translate spanish highway_dream_3_c5ab0060:
 translate spanish highway_dream_3_7afc8b16:
 
     # "A gas station convenience store doesn't seem like it would carry the sort of fare I'm interested in eating..."
-    "No parece que una tienda de gasolinera vaya a tener el tipo de comida que me apetece..."
+    "No tiene pinta de que en la tienda de una gasolinera vendan nada que me apetezca comer..."
 
 # game/dreams_and_dates.rpy:967
 translate spanish highway_dream_3_068565ba:
 
     # y "I think I'll be alright, thank you."
-    y "Creo que me quedaré aquí, gracias."
+    y "Creo que paso, gracias."
 
 # game/dreams_and_dates.rpy:968
 translate spanish highway_dream_3_af77f9bf:
 
     # mc "You sure? A lot of the convenience stores I've been to also have a little display of knives for sale."
-    mc "¿Segura? En muchas tiendas de gasolinera a las que he ido también tienen un pequeño expositor de cuchillos a la venta."
+    mc "¿Segura? Muchas de estas tiendas en las que he parado tienen una pequeña vitrina con cuchillos y navajas a la venta."
 
 # game/dreams_and_dates.rpy:969
 translate spanish highway_dream_3_40c12345:
 
     # "Now {i}that{/i} piques my interest."
-    "{i}Eso{/i} sí que despierta mi interés."
+    "Anda, {i}eso{/i} sí que despierta mi interés."
 
 # game/dreams_and_dates.rpy:970
 translate spanish highway_dream_3_5b376e3b:
 
     # y "Do they?"
-    y "¿De verdad?"
+    y "¿En serio?"
 
 # game/dreams_and_dates.rpy:971
 translate spanish highway_dream_3_68d6c490:
 
     # mc "Yeah. No idea if they're any good. I was hoping you could be the judge of that."
-    mc "Sí. Ni idea de si serán buenos; esperaba que pudieras juzgarlo tú."
+    mc "Sí. Ni idea de si serán buenos o no, esperaba que tú hicieras de jueza."
 
 # game/dreams_and_dates.rpy:972
 translate spanish highway_dream_3_36e5bdd8:
 
     # "Alright. That changes everything. If nothing else, I get to experience some novelty."
-    "Vale, eso lo cambia todo. Como mínimo, viviré algo novedoso."
+    "Vale, eso lo cambia todo. Como mínimo, será una curiosidad entretenida."
 
 # game/dreams_and_dates.rpy:973
 translate spanish highway_dream_3_8eeaa58c:
 
     # y "Okay, darling. I can do that for you."
-    y "Vale, cariño. Puedo hacer eso por ti."
+    y "Está bien, cariño. Lo haré por ti."
 
 # game/dreams_and_dates.rpy:978
 translate spanish highway_dream_3_666ed3d9:
 
     # "We arrive at the fabled gas station, and its age certainly shows."
-    "Llegamos a la célebre gasolinera y, desde luego, se le notan los años."
+    "Llegamos a la famosa gasolinera, y se nota a la legua que tiene sus años."
 
 # game/dreams_and_dates.rpy:979
 translate spanish highway_dream_3_7298b599:
 
     # "Linoleum flooring that's clearly seen better days; wood paneled walls that have been the battleground between cigarette stainage and detergents for quite some time. Probably decades longer than I've been around."
-    "Un suelo de linóleo que claramente ha visto días mejores; paredes de paneles de madera que han sido el campo de batalla entre las manchas de tabaco y los detergentes desde hace bastante tiempo. Probablemente décadas más de las que yo llevo por aquí."
+    "Un suelo de linóleo que a todas luces conoció tiempos mejores y paredes revestidas de madera que llevan mucho tiempo siendo el campo de batalla entre las manchas de tabaco y los detergentes. Probablemente décadas antes incluso de que yo existiera."
 
 # game/dreams_and_dates.rpy:980
 translate spanish highway_dream_3_6d4de23d:
 
     # "I have to wonder how many generations of young couples have come through here through the years; just to browse the wares. How many product launches and discontinuations have populated these modular, press board shelves."
-    "No puedo evitar preguntarme cuántas generaciones de parejas jóvenes habrán pasado por aquí a lo largo de los años solo para curiosear la mercancía. Cuántos lanzamientos de productos y descatalogaciones habrán poblado estas estanterías modulares de aglomerado."
+    "Me pregunto cuántas generaciones de parejas jóvenes habrán pasado por aquí solo para curiosear, y cuántos productos habrán salido a la venta y desaparecido de estas estanterías modulares de aglomerado."
 
 # game/dreams_and_dates.rpy:981
 translate spanish highway_dream_3_b49c355a:
 
     # "Then, right at the clerk's counter, I see it."
-    "Y entonces, justo en el mostrador del dependiente, lo veo."
+    "Entonces, justo junto al mostrador del cajero, la veo."
 
 # game/dreams_and_dates.rpy:984
 translate spanish highway_dream_3_e983b5a7:
 
     # "A rotating glass display, within which is a broad variety of knives."
-    "Un expositor giratorio de cristal, dentro del cual hay una amplia variedad de cuchillos."
+    "Una vitrina giratoria de cristal repleta de todo tipo de cuchillos y navajas."
 
 # game/dreams_and_dates.rpy:998
 translate spanish highway_dream_3_1a755f04:
 
     # "I turn the display, giving the knives a once over. Just to see the sort of thing we're working with."
-    "Giro el expositor para examinar los cuchillos de pasada, solo por ver qué tienen aquí."
+    "La hago girar para echar un vistazo general y ver con qué material estamos tratando."
 
 # game/dreams_and_dates.rpy:999
 translate spanish highway_dream_3_244aa235:
 
     # "The first three sides of the obelisk reveal nothing of particular interest. Mostly the sort of knife that would be purchased by a fisher or hunter who needed a quick, cheap knife to accomplish a single task."
-    "Las primeras tres caras del obelisco no revelan nada de particular interés. Sobre todo el tipo de cuchillo que compraría un pescador o un cazador que necesitara un cuchillo rápido y barato para llevar a cabo una única tarea."
+    "Las tres primeras caras del expositor no tienen nada especialmente interesante. Sobre todo cuchillos baratos que compraría un pescador o un cazador para salir del paso con una sola tarea."
 
 # game/dreams_and_dates.rpy:1000
 translate spanish highway_dream_3_ef2a9265:
 
     # "But then I see it..."
-    "Pero entonces lo veo..."
+    "Pero entonces la veo..."
 
 # game/dreams_and_dates.rpy:1001
 translate spanish highway_dream_3_3e469df4:
 
     # "No, that can't possibly be it!"
-    "¡No, no puede ser!"
+    "¡No, es imposible que sea esa!"
 
 # game/dreams_and_dates.rpy:1002
 translate spanish highway_dream_3_9381546c:
 
     # "It's the balisong that Benchmade just put out! The one that I've been salivating over ever since they announced it!"
-    "¡Es el balisong que Benchmade acaba de sacar! ¡El que llevo deseando desde que lo anunciaron!"
+    "¡Es la navaja mariposa que acaba de sacar Benchmade! ¡La misma por la que llevo suspirando desde que la anunciaron!"
 
 # game/dreams_and_dates.rpy:1003
 translate spanish highway_dream_3_44db7765:
 
     # "How much do they want for it?"
-    "¿Cuánto piden por él?"
+    "¿Cuánto piden por ella?"
 
 # game/dreams_and_dates.rpy:1004
 translate spanish highway_dream_3_6266921c:
 
     # "Wait. {i}Really?{/i} I'm not sure they realize how much this one retails for. Perhaps it's a forgery?"
-    "Espera. {i}¿De verdad?{/i} No estoy segura de que se den cuenta de lo que cuesta este en tienda. ¿Quizá sea una falsificación?"
+    "Espera, ¿{i}de verdad{/i}? No creo que sepan lo que cuesta este modelo normalmente. ¿Será una imitación?"
 
 # game/dreams_and_dates.rpy:1005
 translate spanish highway_dream_3_30d7f187:
 
     # "...I see no evidence of that from here. It's the real deal, and what a deal it is!"
-    "... No veo ningún indicio de ello desde aquí. Es el auténtico, ¡y menudo chollo!"
+    "... Desde aquí no veo ni un solo indicio de ello. ¡Es la auténtica, y menuda ganga!"
 
 # game/dreams_and_dates.rpy:1006
 translate spanish highway_dream_3_1c47ac4f:
 
     # "Oh, I {i}must{/i} find [player]. [pronounBC]'s got to see this!"
-    "Ah, {i}tengo{/i} que encontrar a [player]. ¡Tiene que ver esto!"
+    "¡Ay, {i}tengo{/i} que buscar a [player]! ¡Tiene que ver esto!"
 
 # game/dreams_and_dates.rpy:1007
 translate spanish highway_dream_3_cd38c9ba:
 
     # "Ah, there [pronounB] is! [pronounB]'s just removed the nozzle from our ride."
-    "¡Ah, ahí está [player]! Acaba de sacar la manguera del depósito."
+    "¡Ah, ahí está! Acaba de colgar la manguera del surtidor."
 
 # game/dreams_and_dates.rpy:1008
 translate spanish highway_dream_3_827f395c:
 
     # "It's all I can do to stop myself from sprinting over to [player] in excitement. I'd rather not make a scene after all."
-    "A duras penas logro contenerme para no salir corriendo hacia [player] de la emoción. Al fin y al cabo, preferiría no montar una escena."
+    "Me cuesta horrores contenerme para no salir corriendo hacia [player] de la emoción. Al fin y al cabo, preferiría no montar un espectáculo."
 
 # game/dreams_and_dates.rpy:1009
 translate spanish highway_dream_3_63e58bd1:
@@ -2008,61 +2008,61 @@ translate spanish highway_dream_3_165cafd4:
 translate spanish highway_dream_3_5670ee17:
 
     # y "It's about that knife case."
-    y "Es por ese expositor de cuchillos."
+    y "Es por la vitrina de cuchillos."
 
 # game/dreams_and_dates.rpy:1012
 translate spanish highway_dream_3_9fb92721:
 
     # mc "Oooooh, see something you like, do you?"
-    mc "Oooh, ¿has visto algo que te gusta, eh?"
+    mc "Vaaaya, ¿has visto algo que te gusta?"
 
 # game/dreams_and_dates.rpy:1013
 translate spanish highway_dream_3_7d608926:
 
     # "I nod. At this point I'm nearly too excited for words."
-    "Asiento. A estas alturas casi estoy demasiado emocionada para encontrar palabras."
+    "Asiento. A estas alturas estoy tan entusiasmada que casi ni me salen las palabras."
 
 # game/dreams_and_dates.rpy:1014
 translate spanish highway_dream_3_a3ab12a8:
 
     # mc "Okay, okay. I'm coming."
-    mc "Vale, vale. Ya voy."
+    mc "Vale, vale, ya voy."
 
 # game/dreams_and_dates.rpy:1015
 translate spanish highway_dream_3_98c35b50:
 
     # "I'm glad I picked up on the amusement in [player]'s tone. Otherwise the worry that I'd made a scene would have compromised my excitement."
-    "Me alegro de haber percibido un tono divertido en la voz de [player]. De lo contrario, la preocupación por haber montado una escena me habría arruinado la emoción."
+    "Menos mal que noto el tono divertido de [player]. Si no, el miedo a estar montando una escena me habría aguado la ilusión."
 
 # game/dreams_and_dates.rpy:1016
 translate spanish highway_dream_3_d2b6df51:
 
     # "I lead [pronounA] to the knife case, and turn it to the knife that's the source of my jubilation. I watch his expression carefully."
-    "Llevo a [player] hasta el expositor y lo giro hacia la pieza causante de mi júbilo. Observo su expresión con atención."
+    "Llevo a [player] hasta la vitrina y la giro hacia la pieza que me tiene tan entusiasmada, observando con atención su cara."
 
 # game/dreams_and_dates.rpy:1017
 translate spanish highway_dream_3_82daa7db:
 
     # "To my joy, a light of recognition crosses [pronounC] eyes."
-    "Para mi alegría, un destello de reconocimiento cruza sus ojos."
+    "Para mi alegría, un brillo de reconocimiento le cruza los ojos."
 
 # game/dreams_and_dates.rpy:1018
 translate spanish highway_dream_3_cdf90334:
 
     # mc "Oh yeah! That's the one."
-    mc "¡Ah, sí! Ese es."
+    mc "¡Ah, sí! Es esa."
 
 # game/dreams_and_dates.rpy:1019
 translate spanish highway_dream_3_1de059f0:
 
     # "My heart sinks as [player] immediately turns his attention to the cashier."
-    "Se me cae el alma a los pies cuando [player] dirige de inmediato su atención al cajero."
+    "Se me encoge el corazón cuando [player] se gira enseguida hacia el cajero."
 
 # game/dreams_and_dates.rpy:1020
 translate spanish highway_dream_3_3626a407:
 
     # "But when the cashier asks if that will be everything for today, [pronounC] answer brings me from disappointment to a whole new level of excitement."
-    "Pero cuando el cajero pregunta si eso será todo por hoy, su respuesta me lleva de la decepción a un nivel completamente nuevo de emoción."
+    "Pero cuando el cajero le pregunta si eso será todo por hoy, su respuesta me hace pasar de la decepción a un nivel de entusiasmo completamente nuevo."
 
 # game/dreams_and_dates.rpy:1021
 translate spanish highway_dream_3_d1961973:
@@ -2074,19 +2074,19 @@ translate spanish highway_dream_3_d1961973:
 translate spanish highway_dream_3_cc9e6069:
 
     # "Is [pronounB] really..."
-    "¿De verdad [player] va a...?"
+    "¿De verdad va a...?"
 
 # game/dreams_and_dates.rpy:1023
 translate spanish highway_dream_3_b274632f:
 
     # "Oh my god [pronounB] {i}is{/i}! I have the best [pronounD] ever!"
-    "¡Dios mío, {i}sí que va a hacerlo{/i}! ¡Tengo la mejor pareja del mundo!"
+    "¡Madre mía, {i}lo va a hacer{/i}! ¡Tengo la mejor pareja del mundo!"
 
 # game/dreams_and_dates.rpy:1024
 translate spanish highway_dream_3_f45a6a0a:
 
     # "The squeal that escapes my lips certainly isn't dignified. I suppose it's fortunate that it was muffled by [pronounC] chest after I pulled [pronounA] into the tightest hug I could manage."
-    "El chillido que escapa de mis labios no tiene nada de digno. Supongo que es una suerte que quedara amortiguado contra el pecho de [player] tras fundirnos en el abrazo más fuerte que fui capaz de dar."
+    "El chillido que se me escapa no tiene nada de digno. Por suerte queda amortiguado contra su pecho en cuanto le doy el abrazo más fuerte que puedo."
 
 # game/dreams_and_dates.rpy:1026
 translate spanish highway_dream_3_17795575:
@@ -2104,49 +2104,49 @@ translate spanish highway_dream_3_8105ca1b:
 translate spanish highway_dream_3_58ba8906:
 
     # mc "I try, [y]. I try..."
-    mc "Lo intento, [y]. Lo intento..."
+    mc "Se hace lo que se puede, [y], se hace lo que se puede..."
 
 # game/dreams_and_dates.rpy:1031
 translate spanish highway_dream_3_a1cd1eb2:
 
     # "I wasn't expecting anything particularly impressive, and my assessment seems to have been correct."
-    "No esperaba nada particularmente impresionante, y mi apreciación parece haber sido correcta."
+    "No esperaba gran cosa, y parece que no me equivocaba."
 
 # game/dreams_and_dates.rpy:1032
 translate spanish highway_dream_3_c0274141:
 
     # "Plastic handles, hyper-aggressive branding and designs that mistake machismo for aesthetic, garish color choices."
-    "Mangos de plástico, logotipos hiperagresivos, diseños que confunden el machismo con la estética y combinaciones de colores chillones."
+    "Mangos de plástico, marcas exageradamente agresivas, diseños que confunden la bravuconería con la estética y unos colores chillones."
 
 # game/dreams_and_dates.rpy:1033
 translate spanish highway_dream_3_f71dc9d3:
 
     # "I get the impression that these knives are here for outdoor sportsmen who forgot their knife and just need to gut this {i}one{/i} fish or cut a single rope."
-    "Tengo la impresión de que estos cuchillos están aquí para aficionados al aire libre que se han dejado el suyo en casa y solo necesitan limpiar {i}un{/i} pez o cortar una cuerda."
+    "Da la sensación de que estas navajas están pensadas para aficionados a la pesca que se olvidaron la suya y solo necesitan destripar {i}un{/i} pez o cortar una cuerda."
 
 # game/dreams_and_dates.rpy:1034
 translate spanish highway_dream_3_3d42a7d5:
 
     # "That, and adolescents who hope that their new purchase will make them seem tough and masculine."
-    "Y para los adolescentes que esperan que su nueva compra les haga parecer duros y masculinos."
+    "Eso, y para adolescentes que esperan que su nueva compra les haga parecer duros y viriles."
 
 # game/dreams_and_dates.rpy:1035
 translate spanish highway_dream_3_b36b5599:
 
     # "Ah well. None expect artisan goods at a gas station convenience store."
-    "En fin, qué se le va a hacer. Nadie espera artículos artesanales en una tienda de gasolinera."
+    "En fin, tampoco iba nadie a esperar piezas artesanales en la tienda de una gasolinera."
 
 # game/dreams_and_dates.rpy:1036
 translate spanish highway_dream_3_b4aeb300:
 
     # "Though, one knife in particular gets my attention. More for its peculiarity than anything."
-    "Aunque hay un cuchillo en particular que me llama la atención. Más por su peculiaridad que por otra cosa."
+    "Aunque hay un cuchillo en concreto que me llama la atención, más por lo raro que resulta que por otra cosa."
 
 # game/dreams_and_dates.rpy:1037
 translate spanish highway_dream_3_185afa79:
 
     # y "Now, what's a historical bayonet doing here?"
-    y "Vaya, ¿qué hace aquí una bayoneta histórica?"
+    y "A ver, ¿qué hace aquí una bayoneta histórica?"
 
 # game/dreams_and_dates.rpy:1038
 translate spanish highway_dream_3_eab9cad8:
@@ -2158,73 +2158,73 @@ translate spanish highway_dream_3_eab9cad8:
 translate spanish highway_dream_3_9870a1c1:
 
     # "But, there it is. Long enough to take up an entire wall of the rotating display. A Belgian M1916 bayonet. The sort that hasn't been in use since the first world war."
-    "Pero ahí está. Larga como para ocupar toda una pared del expositor giratorio. Una bayoneta belga M1916. Del tipo que no está en uso desde la Primera Guerra Mundial."
+    "Pero ahí está, tan larga que ocupa todo un costado del expositor giratorio: una bayoneta belga M1916, de las que no se usan desde la Primera Guerra Mundial."
 
 # game/dreams_and_dates.rpy:1040
 translate spanish highway_dream_3_4ac4ba3a:
 
     # "Stranger still, it looks absolutely pristine. As if it were a modern reproduction."
-    "Más extraño aún, parece absolutamente impecable. Como si fuera una reproducción moderna."
+    "Y lo más extraño aún es que está impecable, como si fuera una reproducción moderna."
 
 # game/dreams_and_dates.rpy:1041
 translate spanish highway_dream_3_7ba8d923:
 
     # "Might as well take a closer look."
-    "Ya que estoy, le echaré un vistazo más de cerca."
+    "Ya puestos, voy a mirarla más de cerca."
 
 # game/dreams_and_dates.rpy:1042
 translate spanish highway_dream_3_0bb0f28d:
 
     # y "Well, that's quite unusual."
-    y "Bueno, eso es bastante inusual."
+    y "Bueno, esto sí que es insólito."
 
 # game/dreams_and_dates.rpy:1043
 translate spanish highway_dream_3_89428a3d:
 
     # "I muse to myself. This time, quiet enough that only I should be able to hear."
-    "Murmuro para mí misma. Esta vez, lo bastante bajo como para que solo yo pueda oírme."
+    "Murmuro para mis adentros, esta vez lo bastante bajo como para que solo pueda oírme yo."
 
 # game/dreams_and_dates.rpy:1044
 translate spanish highway_dream_3_8b79e8b6:
 
     # "When I go to inspect the markings, I see stamping for {i}Gerber{/i}, of all companies."
-    "Al inspeccionar las marcas, veo el sello de {i}Gerber{/i}, de entre todas las empresas posibles."
+    "Cuando examino los grabados, veo el sello de {i}Gerber{/i}, nada menos."
 
 # game/dreams_and_dates.rpy:1045
 translate spanish highway_dream_3_1da459a2:
 
     # "Gerber is in the business of many things. Replicas of obscure historical bayonets is not one of them."
-    "Gerber se dedica a muchas cosas. Las réplicas de bayonetas históricas poco conocidas no son una de ellas."
+    "Gerber fabrica muchas cosas, pero desde luego no réplicas de oscuras bayonetas históricas."
 
 # game/dreams_and_dates.rpy:1046
 translate spanish highway_dream_3_fbcc5125:
 
     # "And if Gerber had entered the business of bayonets of any kind, I'd have known weeks in advance."
-    "Y si Gerber se hubiera metido en el negocio de las bayonetas de cualquier clase, lo habría sabido semanas antes."
+    "Y si Gerber hubiera empezado a fabricar bayonetas de cualquier tipo, yo me habría enterado con semanas de antelación."
 
 # game/dreams_and_dates.rpy:1048
 translate spanish highway_dream_3_b8012fa1:
 
     # "I must be dreaming, then."
-    "Entonces debo de estar soñando."
+    "Entonces tengo que estar soñando."
 
 # game/dreams_and_dates.rpy:1049
 translate spanish highway_dream_3_53b4f122:
 
     # "Ah well. It was pleasant enough while it lasted."
-    "Ah, qué le vamos a hacer. Fue agradable mientras duró."
+    "En fin, ha estado muy bien mientras ha durado."
 
 # game/dreams_and_dates.rpy:1076
 translate spanish highway_dream_4_52d136a4:
 
     # "Oh, dear. It looks like the sky is beginning to cloud over. Perhaps we should get the roof back in place."
-    "Vaya... Parece que el cielo empieza a nublarse. Quizá deberíamos volver a poner la capota."
+    "Ay, vaya. Parece que el cielo se está empezando a nublar. Igual deberíamos volver a poner la capota."
 
 # game/dreams_and_dates.rpy:1077
 translate spanish highway_dream_4_80b23684:
 
     # "But not {i}just{/i} yet. I'd like to enjoy the wind in my hair for just one more minute."
-    "Pero {i}todavía{/i} no. Me gustaría disfrutar del viento en el pelo un minuto más."
+    "Pero {i}todavía{/i} no. Quiero disfrutar del viento en el pelo un minutito más."
 
 # game/dreams_and_dates.rpy:1078
 translate spanish highway_dream_4_a20cefa7:
@@ -2236,109 +2236,109 @@ translate spanish highway_dream_4_a20cefa7:
 translate spanish highway_dream_4_00485463:
 
     # "That was almost definitely a raindrop that hit my face. But it was only one. I suppose it's time to-"
-    "Casi con seguridad ha sido una gota de lluvia lo que me ha caído en la cara. Pero solo ha sido una. Supongo que es hora de-"
+    "Eso que me acaba de caer en la cara era sin duda una gota de lluvia. Pero ha sido solo una. Supongo que va siendo hora de..."
 
 # game/dreams_and_dates.rpy:1081
 translate spanish highway_dream_4_c0d2a8c0:
 
     # "Another hits me. Then another. And two more."
-    "Me cae otra. Y otra más. Y dos más."
+    "Me cae otra. Y otra. Y dos más."
 
 # game/dreams_and_dates.rpy:1082
 translate spanish highway_dream_4_c2a54992:
 
     # "[player] wastes no time pulling over."
-    "[player] no pierde el tiempo y se aparta al arcén."
+    "[player] no pierde un segundo y se echa al arcén."
 
 # game/dreams_and_dates.rpy:1083
 translate spanish highway_dream_4_3cfa6eee:
 
     # mc "Ah, crap! [y]! Get the roof up!"
-    mc "¡Ah, mierda! ¡[y]! ¡Sube la capota!"
+    mc "¡Ah, mierda! ¡[y], sube la capota!"
 
 # game/dreams_and_dates.rpy:1084
 translate spanish highway_dream_4_db99d5de:
 
     # y "I'm trying!"
-    y "¡Lo estoy intentando!"
+    y "¡Eso intento!"
 
 # game/dreams_and_dates.rpy:1085
 translate spanish highway_dream_4_74f0a0fd:
 
     # "I find myself fumbling with the mechanisms, cursing our inability to afford a convertible with an automatic roof."
-    "Me veo lidiando torpemente con los mecanismos, maldiciendo que no podamos permitirnos un descapotable con capota automática."
+    "Me peleo torpemente con los enganches, maldiciendo que no podamos permitirnos un descapotable con capota automática."
 
 # game/dreams_and_dates.rpy:1086
 translate spanish highway_dream_4_4c2dad6d:
 
     # "[player] does [pronounC] best to help, but by the time the roof is back over our heads, us, our belongings, and the entire passenger compartment of our vehicle are all drenched."
-    "[player] hace lo que puede para ayudar, pero para cuando la capota vuelve a cubrirnos, tanto nosotros como nuestras pertenencias y todo el habitáculo del coche estamos empapados."
+    "[player] hace todo lo posible por ayudar, pero para cuando conseguimos cerrar el techo, estamos empapad[end_letter_gender]s, igual que nuestras cosas y todo el interior del coche."
 
 # game/dreams_and_dates.rpy:1087
 translate spanish highway_dream_4_35c3f974:
 
     # "With the roof over us, [player] and I look to each other, but neither of us can find the right words."
-    "Con la capota ya puesta, [player] y yo nos miramos, pero ninguno de los dos encuentra las palabras adecuadas."
+    "Ya bajo techo, [player] y yo nos miramos sin saber muy bien qué decir."
 
 # game/dreams_and_dates.rpy:1088
 translate spanish highway_dream_4_c84e7b97:
 
     # "Part of me wants to apologize, but [pronounB] looks like [pronounB] wants to apologize too."
-    "Parte de mí quiere disculparse, pero [player] parece querer disculparse también."
+    "Una parte de mí quiere pedir perdón, pero tiene toda la pinta de que está pensando en hacer lo mismo."
 
 # game/dreams_and_dates.rpy:1089
 translate spanish highway_dream_4_898f5976:
 
     # "Yet... for what? Apologize on behalf of nature and meteorology?"
-    "Pero... ¿por qué? ¿Disculparse en nombre de la naturaleza y la meteorología?"
+    "Aunque... ¿por qué? ¿Por culpa de la naturaleza y la meteorología?"
 
 # game/dreams_and_dates.rpy:1090
 translate spanish highway_dream_4_6ebedaaa:
 
     # "Besides. An apology won't dry us or our things off. Won't make the rain stop."
-    "Además. Una disculpa no nos secará a nosotros ni nuestras cosas. No hará que pare la lluvia."
+    "Además, pedir perdón no nos va a secar ni a nosotros ni a nuestras cosas, ni va a hacer que pare de llover."
 
 # game/dreams_and_dates.rpy:1091
 translate spanish highway_dream_4_8ba9ef47:
 
     # y "We'd best find somewhere to dry off."
-    y "Mejor busquemos un sitio donde secarnos."
+    y "Será mejor que busquemos un sitio donde secarnos."
 
 # game/dreams_and_dates.rpy:1092
 translate spanish highway_dream_4_5ff03ce3:
 
     # mc "Yeah, you're right. I saw a sign for a diner earlier. How about that?"
-    mc "Sí, tienes razón. Antes he visto el cartel de una cafetería. ¿Qué te parece?"
+    mc "Sí, tienes razón. Antes he visto un cartel de una cafetería de carretera. ¿Qué te parece?"
 
 # game/dreams_and_dates.rpy:1093
 translate spanish highway_dream_4_98445482:
 
     # y "A hot meal would be rather nice right now. Yes."
-    y "Una comida caliente ahora mismo sentaría de maravilla. Sí."
+    y "Una comida caliente vendría de maravilla ahora mismo. Sí."
 
 # game/dreams_and_dates.rpy:1094
 translate spanish highway_dream_4_f11cda93:
 
     # "[player] nods. Then it's settled, we'll drive on for whichever diner presents itself first."
-    "[player] asiente. Está decidido entonces: seguiremos hasta la primera cafetería que encontremos."
+    "[player] asiente. Trato hecho, seguiremos conduciendo hasta la primera cafetería que encontremos."
 
 # game/dreams_and_dates.rpy:1103
 translate spanish highway_dream_4_03ef57f1:
 
     # "We arrive at the diner. The interior presents us with a cozy, nostalgic time capsule to a day long gone."
-    "Llegamos a la cafetería. El interior nos ofrece una acogedora y nostálgica cápsula del tiempo de una época ya lejana."
+    "Llegamos al local. Por dentro es una cápsula del tiempo acogedora y nostálgica de una época pasada."
 
 # game/dreams_and_dates.rpy:1104
 translate spanish highway_dream_4_90e693b3:
 
     # "From the art deco neon lighting to the linoleum floor, everything about it is a love letter to classic Americana."
-    "Desde los neones art déco hasta el suelo de linóleo, todo en el local es una carta de amor a la estética clásica americana."
+    "Desde los neones art déco hasta el suelo de linóleo, todo el sitio es una carta de amor a los clásicos restaurantes americanos de carretera."
 
 # game/dreams_and_dates.rpy:1105
 translate spanish highway_dream_4_2549b889:
 
     # "Yet, nobody is to be seen manning the entryway."
-    "Y, sin embargo, no se ve a nadie atendiendo la entrada."
+    "Sin embargo, no se ve a nadie atendiendo en la entrada."
 
 # game/dreams_and_dates.rpy:1106
 translate spanish highway_dream_4_4e85cb4d:
@@ -2350,31 +2350,31 @@ translate spanish highway_dream_4_4e85cb4d:
 translate spanish highway_dream_4_7d323cf9:
 
     # "An older, kind faced woman emerges from behind the kitchen curtain."
-    "Una mujer mayor, de semblante amable, emerge de detrás de la cortina de la cocina."
+    "Una mujer mayor de rostro afable sale de detrás de la cortina de la cocina."
 
 # game/dreams_and_dates.rpy:1108
 translate spanish highway_dream_4_d6dfd978:
 
     # "She greets us, then tells someone named 'John' in the back that customers have arrived."
-    "Nos saluda y luego le avisa a alguien llamado 'John' en la parte de atrás de que han llegado clientes."
+    "Nos saluda y avisa hacia dentro a un tal 'John' de que han llegado clientes."
 
 # game/dreams_and_dates.rpy:1109
 translate spanish highway_dream_4_dd81a3e1:
 
     # y "Could you spare a towel or two?"
-    y "¿Podría prestarnos una o dos toallas?"
+    y "¿Tendría un par de toallas que nos pudiera prestar?"
 
 # game/dreams_and_dates.rpy:1110
 translate spanish highway_dream_4_bf6cbddc:
 
     # "She looks us over, an expression of grandmotherly concern overtaking her."
-    "Nos examina de arriba abajo mientras una expresión de preocupación entrañable, casi de abuela, le inunda el rostro."
+    "Nos mira de arriba abajo con una expresión de preocupación casi maternal."
 
 # game/dreams_and_dates.rpy:1111
 translate spanish highway_dream_4_c1d25914:
 
     # martha "I can do a lot more than that for you, dear. Have a seat wherever you like."
-    martha "Puedo hacer mucho más que eso por vosotros, queridos. Sentaos donde queráis."
+    martha "Puedo hacer bastante más que eso, querida. Sentaos donde os apetezca."
 
 # game/dreams_and_dates.rpy:1112
 translate spanish highway_dream_4_256cf85a:
@@ -2386,61 +2386,61 @@ translate spanish highway_dream_4_256cf85a:
 translate spanish highway_dream_4_601d4400:
 
     # "She waves off my concern."
-    "Resta importancia a mi preocupación con un gesto de la mano."
+    "Ella le quita importancia con un gesto de la mano."
 
 # game/dreams_and_dates.rpy:1114
 translate spanish highway_dream_4_b74a568d:
 
     # martha "Oh, it's quiet enough that I wipe down the booths anyway. So just have a seat!"
-    martha "Ah, está tan tranquilo que igualmente voy a pasar un trapo a los asientos. ¡Así que sentaos!"
+    martha "Ah, hoy está esto tan tranquilo que igualmente paso el trapo a las mesas. ¡Venga, sentaos!"
 
 # game/dreams_and_dates.rpy:1115
 translate spanish highway_dream_4_4b8730f5:
 
     # martha "I'll bring some menus with the towels."
-    martha "Os traigo las cartas junto con las toallas."
+    martha "Ahora os traigo unas cartas con las toallas."
 
 # game/dreams_and_dates.rpy:1116
 translate spanish highway_dream_4_d68f5ce1:
 
     # "[player] and I pick out a booth near the entrance. The least we can do for all of Martha's trouble is give her less distance to walk."
-    "[player] y yo elegimos una mesa cerca de la entrada. Lo mínimo que podemos hacer ante las molestias que se toma Martha es hacerla caminar menos."
+    "[player] y yo elegimos una mesa cerca de la entrada. Lo mínimo que podemos hacer después de todas las molestias que se está tomando Martha es ahorrarle el paseo."
 
 # game/dreams_and_dates.rpy:1117
 translate spanish highway_dream_4_85638b11:
 
     # "...I'm not sure {i}how{/i} I know her name is Martha, but I simply do."
-    "... No estoy segura de {i}cómo{/i} sé que se llama Martha, pero simplemente lo sé."
+    "... No sé muy bien {i}cómo{/i} sé que se llama Martha, pero simplemente lo sé."
 
 # game/dreams_and_dates.rpy:1118
 translate spanish highway_dream_4_4cb6aa49:
 
     # "However I know her name, Martha arrives with towels and a pair of menus in short order."
-    "Sea como fuere que sepa su nombre, Martha regresa enseguida con las toallas y un par de cartas."
+    "Sea como sea, Martha vuelve enseguida con unas toallas y un par de cartas."
 
 # game/dreams_and_dates.rpy:1119
 translate spanish highway_dream_4_cae5e6ee:
 
     # martha "Just holler when you two are ready, okay?"
-    martha "Avisadme cuando estéis listos, ¿vale?"
+    martha "Avisadme en cuanto sepáis qué pedir, ¿vale?"
 
 # game/dreams_and_dates.rpy:1120
 translate spanish highway_dream_4_ef02f11f:
 
     # y "Thank you, ma'am."
-    y "Gracias, señora."
+    y "Muchas gracias, señora."
 
 # game/dreams_and_dates.rpy:1121
 translate spanish highway_dream_4_dcff6f3d:
 
     # "When [player] goes to produce [pronounC] wallet, Martha is quick to stop [pronounA]."
-    "Cuando [player] va a sacar la cartera, Martha se apresura a impedirlo."
+    "Cuando [player] va a sacar la cartera, Martha se apresura a detenerl[end_letter_gender]."
 
 # game/dreams_and_dates.rpy:1122
 translate spanish highway_dream_4_960e39d8:
 
     # martha "Oh, don't you worry about that. Just pick what you'd like."
-    martha "Ah, no os preocupéis por eso. Solo elegid lo que os apetezca."
+    martha "Ah, ni te preocupes por eso. Pedid lo que os apetezca."
 
 # game/dreams_and_dates.rpy:1123
 translate spanish highway_dream_4_e45b137d:
@@ -2452,121 +2452,121 @@ translate spanish highway_dream_4_e45b137d:
 translate spanish highway_dream_4_916dd345:
 
     # "Martha lays a hand on my shoulder."
-    "Martha posa una mano en mi hombro."
+    "Martha me apoya una mano en el hombro."
 
 # game/dreams_and_dates.rpy:1125
 translate spanish highway_dream_4_1bd65628:
 
     # martha "Sweetie, you two have had a rough enough day. You're drenched, and it looks like your convertible is too. So don't worry about it."
-    martha "Tesoro, habéis tenido un día bastante duro. Estáis empapados, y parece que el descapotable también. Así que no os preocupéis."
+    martha "Cariño, ya habéis tenido un día bastante movido. Venís calad[end_letter_gender]s hasta los huesos y tiene pinta de que vuestro descapotable también, así que no le des más vueltas."
 
 # game/dreams_and_dates.rpy:1126
 translate spanish highway_dream_4_fa32149e:
 
     # martha "Just leave us a nice tip, okay?"
-    martha "Solo dejadnos una buena propina, ¿vale?"
+    martha "Eso sí, dejadnos una buena propina, ¿vale?"
 
 # game/dreams_and_dates.rpy:1127
 translate spanish highway_dream_4_ad1b1297:
 
     # "Martha flashes us a mischievous wink with that last remark."
-    "Martha nos dedica un guiño pícaro al decir eso último."
+    "Martha nos dedica un guiño pícaro con ese último comentario."
 
 # game/dreams_and_dates.rpy:1128
 translate spanish highway_dream_4_6e6468d4:
 
     # "She may have been joking, but maybe we should."
-    "Puede que estuviera bromeando, pero quizá deberíamos hacerlo."
+    "Puede que lo haya dicho en broma, pero igual deberíamos hacerlo."
 
 # game/dreams_and_dates.rpy:1129
 translate spanish highway_dream_4_4cea79fd:
 
     # "Such a beautiful thing, the kindness of strangers..."
-    "Qué hermosa es la bondad de los desconocidos..."
+    "Qué cosa tan hermosa es la amabilidad de los desconocidos..."
 
 # game/dreams_and_dates.rpy:1152
 translate spanish stroll_dream_a5fca608:
 
     # "The cold wind nipped at my cheeks as I walked alone on the unfamiliar path home from school. The usual route felt mundane, so I decided to take a detour, enticed by the allure of the unknown."
-    "El viento frío me azotaba las mejillas mientras caminaba sola de vuelta del instituto por un sendero desconocido. La ruta de siempre me resultaba rutinaria, así que decidí tomar un desvío, seducida por el atractivo de lo ignoto."
+    "El viento frío me pellizca las mejillas mientras vuelvo sola a casa desde el instituto por un camino que no conozco. La ruta de siempre me parecía demasiado monótona, así que he decidido dar un rodeo, atraída por el encanto de lo desconocido."
 
 # game/dreams_and_dates.rpy:1153
 translate spanish stroll_dream_4246109a:
 
     # "As I strolled along, the rustling leaves whispered secrets, and the bare trees reached toward the sky like intricate patterns drawn by nature."
-    "Mientras paseaba, el murmullo de las hojas susurraba secretos y los árboles desnudos se alzaban hacia el cielo como intrincados dibujos trazados por la naturaleza."
+    "Al pasear, las hojas susurran secretos al moverse y las ramas desnudas de los árboles se alzan hacia el cielo dibujando siluetas intrincadas."
 
 # game/dreams_and_dates.rpy:1156
 translate spanish stroll_dream_445876e5:
 
     # "The soft crunch of fallen leaves beneath my boots provided a rhythmic soundtrack to the solitude of the evening."
-    "El suave crujido de las hojas caídas bajo mis botas proporcionaba una banda sonora rítmica a la soledad de la tarde."
+    "El suave crujido de las hojas secas bajo mis botas marca el compás de esta tarde solitaria."
 
 # game/dreams_and_dates.rpy:1157
 translate spanish stroll_dream_e92b254f:
 
     # "The world seemed to transform with each step. A sense of adventure enveloped me, and I marveled at the subtle beauty that often goes unnoticed in the rush of everyday life."
-    "El mundo parecía transformarse con cada paso. Una sensación de aventura me envolvía, y me maravillaba la sutil belleza que a menudo pasa desapercibida en la prisa de la vida cotidiana."
+    "Con cada paso, el mundo parece transformarse. Me envuelve una ligera sensación de aventura mientras reparo en esos pequeños detalles que suelen pasar desapercibidos entre las prisas del día a día."
 
 # game/dreams_and_dates.rpy:1158
 translate spanish stroll_dream_df43d43f:
 
     # "The wind carried with it the scent of damp earth and the promise of something new."
-    "El viento traía consigo el aroma de tierra húmeda y la promesa de algo nuevo."
+    "La brisa trae consigo el olor a tierra húmeda y la promesa de algo nuevo."
 
 # game/dreams_and_dates.rpy:1161
 translate spanish stroll_dream_156e3f9d:
 
     # "Amidst the quietude, I discovered a small clearing bathed in the fading sunlight."
-    "En medio de la quietud, descubrí un pequeño claro bañado por la luz del sol que se desvanecía."
+    "En medio de toda esa calma, descubro un pequeño claro bañado por la última luz del sol."
 
 # game/dreams_and_dates.rpy:1162
 translate spanish stroll_dream_62feefb0:
 
     # "A lone bench beckoned me to pause and soak in the serenity. The branches above swayed gracefully, creating a dance with the wind."
-    "Un banco solitario me invitaba a hacer una pausa y empaparme de aquella serenidad. Sobre mi cabeza, las ramas se mecían con gracia, danzando con el viento."
+    "Un banco solitario me invita a detenerme y empaparme de aquella serenidad. Encima de mí, las ramas se mecen despacio al son del viento."
 
 # game/dreams_and_dates.rpy:1163
 translate spanish stroll_dream_54029671:
 
     # "The symphony of nature played on, a harmonious blend of rustling leaves and distant chirps."
-    "La sinfonía de la naturaleza seguía sonando, una mezcla armoniosa de hojas que susurraban y trinos lejanos."
+    "La naturaleza sigue sonando a mi alrededor, entre el murmullo de las hojas y el piar lejano de los pájaros."
 
 # game/dreams_and_dates.rpy:1164
 translate spanish stroll_dream_a1f49b86:
 
     # "Reluctantly, I left the tranquil spot and resumed my journey. The familiar path awaited, yet now I treaded with newfound appreciation."
-    "A regañadientes, dejé ese tranquilo lugar y reanudé mi camino. El sendero familiar me esperaba, pero ahora lo recorría con una gratitud renovada."
+    "A regañadientes, dejo atrás aquel rincón tranquilo y retomo la marcha. El camino de siempre me espera, aunque ahora lo recorro con otros ojos."
 
 # game/dreams_and_dates.rpy:1167
 translate spanish stroll_dream_a175f4cc:
 
     # "My heart felt lighter, and the mundane surroundings seemed touched by the magic of that solitary detour."
-    "Mi corazón se sentía más ligero, y el entorno mundano parecía tocado por la magia de aquel desvío solitario."
+    "Siento el corazón más ligero, como si incluso el paisaje cotidiano hubiera quedado tocado por la magia de ese pequeño desvío."
 
 # game/dreams_and_dates.rpy:1168
 translate spanish stroll_dream_09d3eec4:
 
     # "Finally reaching home, I entered with a serene smile, ready to share the warmth of my day with [player]."
-    "Al fin llegué a casa y entré con una sonrisa serena, lista para compartir la calidez de mi día con [player]."
+    "Al llegar por fin a casa, entro con una sonrisa serena, deseando compartir la calidez de mi tarde con [player]."
 
 # game/dreams_and_dates.rpy:1169
 translate spanish stroll_dream_357b30e5:
 
     # "As I stepped inside, the cold evening outside seemed to fade, replaced by the warmth of love and the memories of a simple yet extraordinary walk."
-    "Al cruzar la puerta, la fría tarde de fuera parecía desvanecerse, sustituida por el calor del amor y los recuerdos de un paseo simple pero extraordinario."
+    "Nada más cruzar la puerta, el frío de la calle parece desvanecerse, sustituido por el calor de nuestro cariño y el recuerdo de un paseo sencillo, pero inolvidable."
 
 # game/dreams_and_dates.rpy:1193
 translate spanish nightmare_1_7817f712:
 
     # y "It's first nightmare, placeholder as of now."
-    y "Es la primera pesadilla, un marcador de posición por ahora."
+    y "Esta es la primera pesadilla, provisional por ahora."
 
 # game/dreams_and_dates.rpy:1196
 translate spanish nightmare_2_5e6bebc3:
 
     # y "It's second nightmare, placeholder as of now."
-    y "Es la segunda pesadilla, un marcador de posición por ahora."
+    y "Esta es la segunda pesadilla, provisional por ahora."
 
 # game/dreams_and_dates.rpy:1200
 translate spanish dream_kill_950793d6:
@@ -2578,13 +2578,13 @@ translate spanish dream_kill_950793d6:
 translate spanish dream_kill_17aa1e40:
 
     # y "Alright then... I hope this dream will be a good one."
-    y "De acuerdo... Espero que sea un buen sueño."
+    y "Está bien... Espero que sea un buen sueño."
 
 # game/dreams_and_dates.rpy:1202
 translate spanish dream_kill_8fe04d85:
 
     # y "See you on the other side my love~"
-    y "Nos vemos al otro lado, mi amor..."
+    y "Nos vemos al otro lado, mi amor."
 
 # game/dreams_and_dates.rpy:1231
 translate spanish dream_kill_48472cac:
@@ -2602,7 +2602,7 @@ translate spanish dream_kill_3f86ac52:
 translate spanish dream_kill_36b33eb3:
 
     # y "This is really all I wanted."
-    y "Esto es realmente todo lo que quería."
+    y "Esto era lo único que quería de verdad."
 
 # game/dreams_and_dates.rpy:1234
 translate spanish dream_kill_399d64b4:
@@ -2626,7 +2626,7 @@ translate spanish dream_kill_929d3537:
 translate spanish dream_kill_7ed363d2:
 
     # y "The whole day, with just the two of us..."
-    y "Todo el día, solo los dos..."
+    y "Todo el día, solo tú y yo..."
 
 # game/dreams_and_dates.rpy:1238
 translate spanish dream_kill_def926ca:
@@ -2644,31 +2644,31 @@ translate spanish dream_kill_0270fb18:
 translate spanish dream_kill_07f6bfd3:
 
     # y "Wow... There's really something wrong with me, isn't there?"
-    y "Vaya... De verdad que algo no va bien conmigo, ¿verdad?"
+    y "Vaya... De verdad tengo un problema, ¿verdad?"
 
 # game/dreams_and_dates.rpy:1241
 translate spanish dream_kill_84558ab0:
 
     # y "But you know what?"
-    y "Pero ¿sabes qué?"
+    y "¿Pero sabes qué?"
 
 # game/dreams_and_dates.rpy:1242
 translate spanish dream_kill_a6ecc225:
 
     # y "I don't care anymore."
-    y "Ya no me importa."
+    y "Ya me da exactamente igual."
 
 # game/dreams_and_dates.rpy:1243
 translate spanish dream_kill_7c8fd563:
 
     # y "I've never felt this good my whole life."
-    y "Nunca en mi vida me he sentido tan bien."
+    y "En toda mi vida me había sentido tan bien."
 
 # game/dreams_and_dates.rpy:1244
 translate spanish dream_kill_1af6f255:
 
     # y "Just being with you is a far greater pleasure than anything I could imagine."
-    y "Solo estar contigo es un placer mucho mayor que nada que pueda imaginar."
+    y "Solo estar contigo me produce un placer mayor que nada que pueda imaginar."
 
 # game/dreams_and_dates.rpy:1245
 translate spanish dream_kill_1362d6af:
@@ -2680,49 +2680,49 @@ translate spanish dream_kill_1362d6af:
 translate spanish dream_kill_22c3db86:
 
     # y "It feels like I'm going to die if I'm not breathing the same air as you."
-    y "Siento que me voy a morir si no estoy respirando el mismo aire que tú."
+    y "Siento que voy a morirme si no respiro el mismo aire que tú."
 
 # game/dreams_and_dates.rpy:1247
 translate spanish dream_kill_0b7deb75:
 
     # y "Doesn't it feel nice to have someone care about you so much?"
-    y "¿No es agradable tener a alguien que se preocupe tanto por ti?"
+    y "¿No se siente bien que alguien se preocupe tanto por ti?"
 
 # game/dreams_and_dates.rpy:1248
 translate spanish dream_kill_9de8a560:
 
     # y "To have someone who wants to revolve their entire life around you?"
-    y "¿Tener a alguien que quiera centrar su vida entera en ti?"
+    y "¿Que alguien quiera que toda su vida gire en torno a ti?"
 
 # game/dreams_and_dates.rpy:1249
 translate spanish dream_kill_b9e217c3:
 
     # y "But if it feels so good..."
-    y "Pero si sienta tan bien..."
+    y "Pero si se siente tan bien..."
 
 # game/dreams_and_dates.rpy:1250
 translate spanish dream_kill_ad721df7:
 
     # y "Then why does it feel more and more like something horrible is going to happen?"
-    y "Entonces, ¿por qué siento cada vez más que va a pasar algo horrible?"
+    y "¿por qué tengo cada vez más la sensación de que va a pasar algo horrible?"
 
 # game/dreams_and_dates.rpy:1251
 translate spanish dream_kill_3a3f8c6a:
 
     # y "Maybe that's why I tried stopping myself at first..."
-    y "Quizá por eso intenté frenarme al principio..."
+    y "Tal vez por eso intenté contenerme al principio..."
 
 # game/dreams_and_dates.rpy:1252
 translate spanish dream_kill_3bbfc16f:
 
     # y "But the feeling is too strong now."
-    y "Pero el sentimiento ahora es demasiado fuerte."
+    y "Pero ya es demasiado fuerte."
 
 # game/dreams_and_dates.rpy:1253
 translate spanish dream_kill_959458ed:
 
     # y "I don't care anymore, [player]!"
-    y "¡Ya no me importa, [player]!"
+    y "¡Ya no me importa nada, [player]!"
 
 # game/dreams_and_dates.rpy:1254
 translate spanish dream_kill_b7ae0f1d:
@@ -2734,13 +2734,13 @@ translate spanish dream_kill_b7ae0f1d:
 translate spanish dream_kill_c3d42fce:
 
     # y "I'm...I'm madly in love with you!"
-    y "Estoy... ¡estoy locamente enamorada de ti!"
+    y "¡Estoy... estoy locamente enamorada de ti!"
 
 # game/dreams_and_dates.rpy:1256
 translate spanish dream_kill_343025a1:
 
     # y "It feels like every inch of my body...every drop of blood in me...is screaming your name."
-    y "Siento que cada centímetro de mi cuerpo... cada gota de sangre que llevo... grita tu nombre."
+    y "Siento que cada centímetro de mi cuerpo, cada gota de sangre que tengo dentro, grita tu nombre."
 
 # game/dreams_and_dates.rpy:1257
 translate spanish dream_kill_5f989afe:
@@ -2752,25 +2752,25 @@ translate spanish dream_kill_5f989afe:
 translate spanish dream_kill_3927c53b:
 
     # y "I don't care if Monika is listening!"
-    y "¡Da igual que Monika esté escuchando!"
+    y "¡Me da igual si Monika nos está escuchando!"
 
 # game/dreams_and_dates.rpy:1259
 translate spanish dream_kill_e341082d:
 
     # y "Please, [player], just know how much I love you."
-    y "Por favor, [player], quiero que sepas cuánto te amo."
+    y "Por favor, [player], solo quiero que sepas cuánto te amo."
 
 # game/dreams_and_dates.rpy:1260
 translate spanish dream_kill_aa9a70f0:
 
     # y "I love you so much that I even touch myself with the pen I stole from you."
-    y "Te amo tanto que hasta me toco con el bolígrafo que te robé."
+    y "Te amo tanto que incluso me toco con el bolígrafo que te robé."
 
 # game/dreams_and_dates.rpy:1261
 translate spanish dream_kill_a57b3eb2:
 
     # y "I just want to pull your skin open and crawl inside of you."
-    y "Solo quiero rasgarte la piel y colarme dentro de ti."
+    y "Solo quiero abrirte la piel y meterme dentro de ti."
 
 # game/dreams_and_dates.rpy:1262
 translate spanish dream_kill_279a6014:
@@ -2782,25 +2782,25 @@ translate spanish dream_kill_279a6014:
 translate spanish dream_kill_149971d3:
 
     # y "And I will be only yours."
-    y "Y yo solo seré tuya."
+    y "Y yo seré solo tuya."
 
 # game/dreams_and_dates.rpy:1264
 translate spanish dream_kill_b99df2bd:
 
     # y "Doesn't that sound perfect?"
-    y "¿No suena perfecto?"
+    y "¿No te parece perfecto?"
 
 # game/dreams_and_dates.rpy:1265
 translate spanish dream_kill_78ca8a47:
 
     # y "Tell me, [player]."
-    y "Dime, [player]."
+    y "Dímelo, [player]."
 
 # game/dreams_and_dates.rpy:1266
 translate spanish dream_kill_c162d243:
 
     # y "Tell me you want to be my lover."
-    y "Dime que quieres ser mi amante."
+    y "Dime que quieres estar conmigo."
 
 # game/dreams_and_dates.rpy:1267
 translate spanish dream_kill_ce414874:
@@ -2824,31 +2824,31 @@ translate spanish dream_kill_4d4c9c12:
 translate spanish dream_kill_3d40b880:
 
     # y "Ahahahahahaha!"
-    y "¡Ja, ja, ja!"
+    y "¡Ja, ja, ja, ja, ja!"
 
 # game/dreams_and_dates.rpy:1275
 translate spanish dream_kill_f0dab2cf:
 
     # y "Ahahahahahahahaha!"
-    y "¡Ja, ja, ja!"
+    y "¡Ja, ja, ja, ja, ja, ja, ja!"
 
 # game/dreams_and_dates.rpy:1277
 translate spanish dream_kill_8f95b674:
 
     # y "AHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHA{nw}"
-    y "¡JAJAJAJAJAJAJA!{nw}"
+    y "¡JA, JA, JA, JA, JA, JA, JA, JA, JA, JA, JA, JA, JA, JA, JA!{nw}"
 
 # game/dreams_and_dates.rpy:1278
 translate spanish dream_kill_d049222f:
 
     # y "Plea-{nw}"
-    y "Por-{nw}"
+    y "Por fa...{nw}"
 
 # game/dreams_and_dates.rpy:1309
 translate spanish dream_kill_0d44823c:
 
     # y "Oh god-{nw}"
-    y "Ah, Dios-{nw}"
+    y "Dios mío...{nw}"
 
 # game/dreams_and_dates.rpy:1333
 translate spanish dream_kill_c60c5441:
@@ -2866,13 +2866,13 @@ translate spanish dream_kill_cb16339d:
 translate spanish dream_kill_42bdc0ef:
 
     # y "I don't want......"
-    y "No quiero......"
+    y "No quiero..."
 
 # game/dreams_and_dates.rpy:1339
 translate spanish dream_kill_abea57d1:
 
     # y "I do-{nw}"
-    y "No q-{nw}"
+    y "No qu...{nw}"
 
 # game/dreams_and_dates.rpy:1342
 translate spanish dream_kill_fb08cfc8:
@@ -2926,19 +2926,19 @@ translate spanish dream_cut_e63c264e:
 translate spanish dream_cut_73ee1346:
 
     # y "I won't take long."
-    y "No tardo."
+    y "No tardo nada."
 
 # game/dreams_and_dates.rpy:1387
 translate spanish dream_cut_73f5258c:
 
     # y "I... I can't focus."
-    y "Yo... no puedo concentrarme."
+    y "No... no consigo concentrarme."
 
 # game/dreams_and_dates.rpy:1388
 translate spanish dream_cut_5d5b1ce4:
 
     # y "This is all too much."
-    y "Todo esto es demasiado."
+    y "Esto es demasiado."
 
 # game/dreams_and_dates.rpy:1389
 translate spanish dream_cut_b1772087:
@@ -2950,13 +2950,13 @@ translate spanish dream_cut_b1772087:
 translate spanish dream_cut_a1b99a65:
 
     # y "I need release."
-    y "Necesito alivio."
+    y "Necesito desahogarme."
 
 # game/dreams_and_dates.rpy:1395
 translate spanish dream_cut_3485d18d:
 
     # y "Haaaahhh...."
-    y "Haaaahhh...."
+    y "Aaaah..."
 
 # game/dreams_and_dates.rpy:1397
 translate spanish dream_cut_a20cefa7:
@@ -2968,7 +2968,7 @@ translate spanish dream_cut_a20cefa7:
 translate spanish dream_cut_bb76be8d:
 
     # y "Haahhhh..."
-    y "Haahhhh..."
+    y "Aaah..."
 
 # game/dreams_and_dates.rpy:1399
 translate spanish dream_cut_9a704c28:
@@ -2980,25 +2980,25 @@ translate spanish dream_cut_9a704c28:
 translate spanish dream_cut_1f48c0a9:
 
     # y "HAHA! HAHAHAHA!"
-    y "¡JA, JA! ¡JA, JA, JA!"
+    y "¡JA, JA! ¡JA, JA, JA, JA!"
 
 # game/dreams_and_dates.rpy:1403
 translate spanish dream_cut_565255fe:
 
     # y "AHAHAHAHAHAHAHAHAHAHAHAHA{nw}"
-    y "¡JAJAJAJAJAJA!{nw}"
+    y "¡JA, JA, JA, JA, JA, JA, JA, JA, JA, JA, JA!{nw}"
 
 # game/dreams_and_dates.rpy:1406
 translate spanish dream_cut_0964c74c:
 
     # y "Haaah..."
-    y "Haaah..."
+    y "Aaaah..."
 
 # game/dreams_and_dates.rpy:1407
 translate spanish dream_cut_3d8f09ad:
 
     # y "Oh god..."
-    y "Ay, Dios mío..."
+    y "Dios mío..."
 
 # game/dreams_and_dates.rpy:1408
 translate spanish dream_cut_b32e1519:
@@ -3010,7 +3010,7 @@ translate spanish dream_cut_b32e1519:
 translate spanish dream_cut_c08914ad:
 
     # y "W-Who's there?"
-    y "¿Q-Quién está ahí?"
+    y "¿Q-Quién anda ahí?"
 
 # game/dreams_and_dates.rpy:1411
 translate spanish dream_cut_bfadd2bc:
@@ -3022,25 +3022,25 @@ translate spanish dream_cut_bfadd2bc:
 translate spanish dream_cut_98e23eaf:
 
     # y "No No No No NO NO NO NO-{nw}"
-    y "No no no no NO NO NO NO-{nw}"
+    y "No, no, no, no, NO, NO, NO, NO...{nw}"
 
 # game/dreams_and_dates.rpy:1413
 translate spanish dream_cut_2a29e7cf:
 
     # y "HE CAN'T SEE ME LIKE THIS{nw}"
-    y "¡NO PUEDE VERME ASÍ!{nw}"
+    y "NO PUEDE VERME ASÍ{nw}"
 
 # game/dreams_and_dates.rpy:1414
 translate spanish dream_cut_6202e5b4:
 
     # y "GO AWAY!{nw}"
-    y "¡MÁRCHATE!{nw}"
+    y "¡VETE!{nw}"
 
 # game/dreams_and_dates.rpy:1415
 translate spanish dream_cut_f4f5503b:
 
     # y "LEAVE!{nw}"
-    y "¡VETE!{nw}"
+    y "¡MÁRCHATE!{nw}"
 
 # game/dreams_and_dates.rpy:1416
 translate spanish dream_cut_4dea9b56:
@@ -3052,7 +3052,7 @@ translate spanish dream_cut_4dea9b56:
 translate spanish dream_cut_d811c37b:
 
     # y "FUCK!{nw}"
-    y "¡MIERDA!{nw}"
+    y "¡JODER!{nw}"
 
 # game/dreams_and_dates.rpy:1418
 translate spanish dream_cut_46cedfc1:
@@ -3070,7 +3070,7 @@ translate spanish dream_cut_86b22985:
 translate spanish dream_cut_ebac3607:
 
     # y "Kya--{nw}"
-    y "Kya--{nw}"
+    y "¡Aaah...!{nw}"
 
 # game/dreams_and_dates.rpy:1434
 translate spanish dream_cut_d1bae097:
@@ -3094,19 +3094,19 @@ translate spanish dream_cut_b48a32b2:
 translate spanish dream_cut_4bb5f0fa:
 
     # "{cps=150}A sharp inhale, like someone is sucking the air through their teeth.{/cps}{nw}"
-    "{cps=150}Una inhalación brusca, como si alguien aspirara aire entre dientes.{/cps}{nw}"
+    "{cps=150}Un jadeo seco, como si alguien aspirara aire entre dientes.{/cps}{nw}"
 
 # game/dreams_and_dates.rpy:1438
 translate spanish dream_cut_58bb6295:
 
     # y "{cps=150}Khhhhh--{/cps}{nw}"
-    y "{cps=150}Khhhhh--{/cps}{nw}"
+    y "{cps=150}Khhh...{/cps}{nw}"
 
 # game/dreams_and_dates.rpy:1439
 translate spanish dream_cut_08f21ca7:
 
     # "{cps=150}It sounds like breathing.{/cps}{nw}"
-    "{cps=150}Suena como una respiración.{/cps}{nw}"
+    "{cps=150}Suena como alguien respirando.{/cps}{nw}"
 
 # game/dreams_and_dates.rpy:1440
 translate spanish dream_cut_8cbb7ddd:
@@ -3124,25 +3124,25 @@ translate spanish dream_cut_9efe41bb:
 translate spanish dream_cut_2170fe8c:
 
     # y "{cps=150}....Haah.....haah....{/cps}{nw}"
-    y "{cps=150}.... Haah..... haah....{/cps}{nw}"
+    y "{cps=150}... Aaah... aaah...{/cps}{nw}"
 
 # game/dreams_and_dates.rpy:1443
 translate spanish dream_cut_931edd08:
 
     # y "{cps=150}Haah.....haah....{/cps}{nw}"
-    y "{cps=150}Haah..... haah....{/cps}{nw}"
+    y "{cps=150}Aaah... aaah...{/cps}{nw}"
 
 # game/dreams_and_dates.rpy:1445
 translate spanish dream_cut_88faba50:
 
     # "{cps=150}I start heading down the hallway.{/cps}{nw}"
-    "{cps=150}Empiezo a caminar por el pasillo.{/cps}{nw}"
+    "{cps=150}Empiezo a bajar por el pasillo.{/cps}{nw}"
 
 # game/dreams_and_dates.rpy:1446
 translate spanish dream_cut_e4fb0c07:
 
     # "{cps=150}The most logical place for Yuri to be would be the nearest water fountain...{/cps}{nw}"
-    "{cps=150}El lugar más lógico donde podría estar Yuri sería la fuente de agua más cercana...{/cps}{nw}"
+    "{cps=150}Lo más lógico es que Yuri esté en la fuente de agua más cercana...{/cps}{nw}"
 
 # game/dreams_and_dates.rpy:1447
 translate spanish dream_cut_bd04a622:
@@ -3154,13 +3154,13 @@ translate spanish dream_cut_bd04a622:
 translate spanish dream_cut_6e4de4a6:
 
     # "{cps=150}I'm bored just waiting here, so I decide to go look for her.{/cps}{nw}"
-    "{cps=150}Me aburro solo de esperar aquí, así que decido ir a buscarla.{/cps}{nw}"
+    "{cps=150}Me aburro esperando aquí, así que decido ir a buscarla.{/cps}{nw}"
 
 # game/dreams_and_dates.rpy:1455
 translate spanish dream_cut_023a44ec:
 
     # "{cps=150}Is something holding her up?{/cps}{nw}"
-    "{cps=150}¿La habrá entretenido algo?{/cps}{nw}"
+    "{cps=150}¿Se habrá entretenido con algo?{/cps}{nw}"
 
 # game/dreams_and_dates.rpy:1456
 translate spanish dream_cut_e4a41be3:
@@ -3184,55 +3184,55 @@ translate spanish dream_cut_231f46ba:
 translate spanish garden_date_7a89e28c:
 
     # y "A delightful choice. A traditional Japanese tea ceremony sounds very nice to me."
-    y "Una elección encantadora. Una ceremonia del té japonesa tradicional me suena muy bien."
+    y "Una elección encantadora. Una ceremonia tradicional japonesa del té me parece un plan precioso."
 
 # game/dreams_and_dates.rpy:1487
 translate spanish garden_date_75f0eb33:
 
     # y "But please don't go too rough on me. I only know about the procedure on a very superficial level."
-    y "Pero, por favor, no seas demasiado exigente conmigo. Solo conozco el procedimiento a un nivel muy superficial."
+    y "Eso sí, no seas muy exigente conmigo, que solo conozco el protocolo muy por encima."
 
 # game/dreams_and_dates.rpy:1488
 translate spanish garden_date_bc883560:
 
     # y "With that said, let's try to have a good time!"
-    y "Dicho esto, ¡intentemos pasarlo bien!"
+    y "Dicho esto, ¡vamos a intentar pasarlo en grande!"
 
 # game/dreams_and_dates.rpy:1521
 translate spanish garden_date_d9d1ca33:
 
     # y "Here we are, [player]..."
-    y "Aquí estamos, [player]..."
+    y "Ya estamos aquí, [player]..."
 
 # game/dreams_and_dates.rpy:1522
 translate spanish garden_date_3ae2a900:
 
     # y "The view is rather marvelous, isn't it?"
-    y "Las vistas son realmente maravillosas, ¿verdad?"
+    y "Las vistas son una maravilla, ¿verdad?"
 
 # game/dreams_and_dates.rpy:1523
 translate spanish garden_date_58574a3a:
 
     # y "As you may have noticed, everything here is distinctly Japanese in style."
-    y "Como habrás notado, todo aquí tiene un estilo marcadamente japonés."
+    y "Como habrás notado, todo por aquí tiene un estilo inconfundiblemente japonés."
 
 # game/dreams_and_dates.rpy:1524
 translate spanish garden_date_4be8ef68:
 
     # y "From the sakura blooming ever so magnificently to the quaint architecture that stands right before us..."
-    y "Desde los cerezos en flor, en todo su esplendor, hasta la pintoresca arquitectura que se alza ante nosotros..."
+    y "Desde los cerezos en flor hasta la arquitectura tan pintoresca que tenemos justo delante..."
 
 # game/dreams_and_dates.rpy:1525
 translate spanish garden_date_d5a26fd8:
 
     # y "I always thought we could have ourselves a little Japanese tea ceremony together..."
-    y "Siempre me imaginé que podríamos celebrar juntos una pequeña ceremonia del té japonesa..."
+    y "Siempre me había hecho ilusión que celebráramos una pequeña ceremonia japonesa del té junt[end_letter_gender]s..."
 
 # game/dreams_and_dates.rpy:1526
 translate spanish garden_date_5e9f77c9:
 
     # y "To visit one of those has been a great desire of mine for a long time, but to think I would actually be {i}hosting{/i} one..."
-    y "Asistir a una siempre ha sido un gran deseo mío, pero pensar que acabaría siendo yo la {i}anfitriona{/i}..."
+    y "Llevaba mucho tiempo deseando acudir a una, pero jamás pensé que acabaría siendo yo la {i}anfitriona{/i}..."
 
 # game/dreams_and_dates.rpy:1539
 translate spanish garden_date_aa5155b0:
@@ -3244,31 +3244,31 @@ translate spanish garden_date_aa5155b0:
 translate spanish garden_date_0eeeb466:
 
     # y "I hope you don't mind if I be the host today? I just thought that since you can't really touch anything here, it would be best if I take upon this role."
-    y "Espero que no te importe que hoy haga yo de anfitriona. Pensé que, como aquí en realidad no puedes tocar nada, sería mejor que asumiera yo ese papel."
+    y "No te importa que haga hoy de anfitriona, ¿verdad? Pensé que, como aquí no puedes tocar nada, lo más práctico era que me encargara yo."
 
 # game/dreams_and_dates.rpy:1553
 translate spanish garden_date_0d4384e6:
 
     # y "Usually, ceremonies like this would follow a very strict code but since I am still quite new to this I hope you can forgive me for any mistakes..."
-    y "Normalmente, ceremonias como esta seguirían un código muy estricto, pero como todavía soy bastante novata en esto, espero que puedas perdonarme cualquier error..."
+    y "Normalmente estas ceremonias siguen un protocolo muy estricto, pero como todavía soy novata, espero que me perdones si meto la pata..."
 
 # game/dreams_and_dates.rpy:1554
 translate spanish garden_date_408ab44a:
 
     # y "First, we will walk this {b}Roji{/b}, the stone path towards the tea house. We will do so calmly and in a tranquil state, forgetting all daily struggles..."
-    y "Primero recorreremos este {b}Roji{/b}, el sendero de piedra hacia la casa de té. Lo haremos con calma y serenidad, olvidando todas las preocupaciones del día a día..."
+    y "Primero recorreremos este {b}roji{/b}, el sendero de piedra que lleva a la casa de té. Iremos con calma y la mente serena, dejando atrás las preocupaciones del día a día..."
 
 # game/dreams_and_dates.rpy:1555
 translate spanish garden_date_4a700954:
 
     # y "This ceremony is very symbolically important, like most things we will do today."
-    y "Esta ceremonia tiene un gran valor simbólico, como la mayoría de las cosas que haremos hoy."
+    y "Este ritual tiene un gran valor simbólico, como casi todo lo que haremos hoy."
 
 # game/dreams_and_dates.rpy:1556
 translate spanish garden_date_1e1edf08:
 
     # y "That's why they are usually very strict."
-    y "Por eso suelen ser muy estrictas."
+    y "Por eso suelen ser tan estrictos."
 
 # game/dreams_and_dates.rpy:1575
 translate spanish garden_date_6ae5157e:
@@ -3286,181 +3286,181 @@ translate spanish garden_date_de00e363:
 translate spanish garden_date_83487d21:
 
     # y "We're supposed to go inside on our knees, it's part of the tradition. "
-    y "Debemos entrar de rodillas, es parte de la tradición. "
+    y "Se supone que hay que entrar de rodillas, forma parte de la tradición."
 
 # game/dreams_and_dates.rpy:1604
 translate spanish garden_date_621d9ab2:
 
     # y "Under different circumstances, I would offer you some light food like rice or miso soup."
-    y "En otras circunstancias, te ofrecería algo de comida ligera, como arroz o sopa de miso."
+    y "En otras circunstancias te ofrecería algo ligero de comer, como arroz o sopa de miso."
 
 # game/dreams_and_dates.rpy:1606
 translate spanish garden_date_21c64365:
 
     # y "But unfortunately, that is not entirely possible right now, is it?"
-    y "Pero, por desgracia, eso no es del todo posible ahora mismo, ¿verdad?"
+    y "Pero, por desgracia, ahora mismo eso no es del todo posible, ¿verdad?"
 
 # game/dreams_and_dates.rpy:1610
 translate spanish garden_date_5d0a6743:
 
     # y "That'd be wonderful, [player]!"
-    y "¡Eso sería maravilloso, [player]!"
+    y "¡Eso sería estupendo, [player]!"
 
 # game/dreams_and_dates.rpy:1612
 translate spanish garden_date_a82ec224:
 
     # y "I'll just wait here for you."
-    y "Te esperaré aquí."
+    y "Yo te espero aquí."
 
 # game/dreams_and_dates.rpy:1616
 translate spanish garden_date_2ebcc51d:
 
     # y "Welcome back! One day I want to do this in your world for you..."
-    y "¡Bienvenid[end_letter_gender] de nuevo! Algún día quiero hacer esto por ti en tu mundo..."
+    y "¡Qué bien que hayas vuelto! Algún día quiero hacer esto por ti en tu mundo..."
 
 # game/dreams_and_dates.rpy:1618
 translate spanish garden_date_54290d87:
 
     # y "I feel rather rude for having to ask you to do it yourself when I'm supposed to be the host."
-    y "Me siento bastante descortés por tener que pedirte que lo hagas tú cuando debería ser yo la anfitriona."
+    y "Me siento un poco maleducada pidiéndote que lo hagas tú cuando se supone que la anfitriona soy yo."
 
 # game/dreams_and_dates.rpy:1621
 translate spanish garden_date_d34de837:
 
     # y "It's perfectly fine."
-    y "No pasa nada."
+    y "No pasa absolutamente nada."
 
 # game/dreams_and_dates.rpy:1623
 translate spanish garden_date_d6ad945b:
 
     # y "It is kind of my fault since I failed to ask you beforehand."
-    y "En parte es culpa mía, por no habértelo pedido antes."
+    y "En parte es culpa mía por no haberte avisado antes."
 
 # game/dreams_and_dates.rpy:1624
 translate spanish garden_date_4d1b61e3:
 
     # y "Next time I'll try to be better prepared..."
-    y "La próxima vez intentaré estar mejor preparada..."
+    y "La próxima vez intentaré venir mejor preparada..."
 
 # game/dreams_and_dates.rpy:1627
 translate spanish garden_date_c47f6930:
 
     # y "Certainly unorthodox but... sure, I guess that would work..."
-    y "Es poco ortodoxo, desde luego, pero... bueno, supongo que servirá..."
+    y "Muy ortodoxo no es, pero... bueno, supongo que servirá..."
 
 # game/dreams_and_dates.rpy:1629
 translate spanish garden_date_965d54f1:
 
     # y "Would you be a dear and bring some over? I will wait here until you return."
-    y "¿Serías tan amable de traer un poco? Esperaré aquí hasta que vuelvas."
+    y "¿Serías un cielo y traerías algo? Te espero aquí hasta que vuelvas."
 
 # game/dreams_and_dates.rpy:1633
 translate spanish garden_date_8c371d0e:
 
     # y "Welcome back! One day I want to do this in your world for you."
-    y "¡Bienvenid[end_letter_gender] de nuevo! Algún día quiero hacer esto por ti en tu mundo."
+    y "¡Qué bien que hayas vuelto! Algún día quiero hacer esto por ti en tu mundo."
 
 # game/dreams_and_dates.rpy:1635
 translate spanish garden_date_54290d87_1:
 
     # y "I feel rather rude for having to ask you to do it yourself when I'm supposed to be the host."
-    y "Me siento bastante descortés por tener que pedirte que lo hagas tú cuando debería ser yo la anfitriona."
+    y "Me siento un poco maleducada pidiéndote que lo hagas tú cuando se supone que la anfitriona soy yo."
 
 # game/dreams_and_dates.rpy:1641
 translate spanish garden_date_d5606b1f:
 
     # y "I'm actually not sure if we're supposed to talk over the {i}Kaiseki{/i}, the meal..."
-    y "En realidad no estoy segura de si se supone que hay que hablar durante el {i}Kaiseki{/i}, la comida..."
+    y "En realidad no estoy segura de si se supone que debemos hablar durante el {i}kaiseki{/i}, la comida..."
 
 # game/dreams_and_dates.rpy:1643
 translate spanish garden_date_abae5e77:
 
     # y "But I have to admit it's rather exciting, don't you agree?"
-    y "Pero tengo que admitir que es bastante emocionante, ¿no crees?"
+    y "Pero he de reconocer que resulta bastante emocionante, ¿no te parece?"
 
 # game/dreams_and_dates.rpy:1645
 translate spanish garden_date_8d282ae0:
 
     # y "I've always wanted to go on dates like this with you."
-    y "Siempre quise tener citas así contigo."
+    y "Siempre había querido tener citas así contigo."
 
 # game/dreams_and_dates.rpy:1646
 translate spanish garden_date_b83b618a:
 
     # y "You know, something calm, quiet, and meaningful..."
-    y "Ya sabes, algo tranquilo, sereno y significativo..."
+    y "Ya sabes, algo tranquilo, sereno y especial..."
 
 # game/dreams_and_dates.rpy:1648
 translate spanish garden_date_bd7ca603:
 
     # y "I'd always prefer this over some extravagant party."
-    y "Siempre preferiría esto antes que una fiesta extravagante."
+    y "Siempre preferiré esto a una fiesta aparatosa."
 
 # game/dreams_and_dates.rpy:1650
 translate spanish garden_date_0ee571cf:
 
     # y "But what about you? Are you enjoying this date so far?"
-    y "¿Y tú? ¿Estás disfrutando de esta cita hasta ahora?"
+    y "¿Y tú? ¿Te está gustando la cita hasta ahora?"
 
 # game/dreams_and_dates.rpy:1656
 translate spanish garden_date_b2617b99:
 
     # y "I'm so relieved to hear that [player]... To be honest with you, I have been quite nervous to put it mildly."
-    y "Me alivia mucho oír eso, [player]... Para serte sincera, he estado bastante nerviosa, por decirlo suavemente."
+    y "Qué alivio oír eso, [player]... Para serte sincera, he estado bastante nerviosa, por decirlo suave."
 
 # game/dreams_and_dates.rpy:1658
 translate spanish garden_date_5311d0e1:
 
     # y "While researching the procedures of those tea ceremonies, it became incredibly obvious to me that it is quite easy to make mistakes. I think this is part of the whole point of it. These ceremonies are about perfectionism, at least to a degree."
-    y "Mientras investigaba el protocolo de estas ceremonias del té, me quedó clarísimo que es muy fácil cometer errores. Creo que eso forma parte de su esencia. Estas ceremonias giran en torno al perfeccionismo, al menos hasta cierto punto."
+    y "Mientras investigaba los pasos de estas ceremonias me quedó clarísimo lo fácil que es equivocarse. Supongo que en parte esa es la gracia: buscan cierto perfeccionismo."
 
 # game/dreams_and_dates.rpy:1660
 translate spanish garden_date_73b644cf:
 
     # y "And I wouldn't be surprised if I actually already managed to slip in a few mistakes here and there. But in the end, as long as the two of us enjoy it, it doesn't really matter that much I suppose."
-    y "Y no me sorprendería haber cometido ya algún que otro error por aquí y por allá. Pero al final, mientras los dos disfrutemos, supongo que no importa tanto."
+    y "Y no me extrañaría nada haber cometido ya algún que otro fallo. Pero al final, mientras tú y yo lo pasemos bien, tampoco importa tanto, ¿no?"
 
 # game/dreams_and_dates.rpy:1663
 translate spanish garden_date_c0073036:
 
     # y "Y~Yes, I am alright. But you are right in your assumption of me being nervous."
-    y "S-Sí, estoy bien. Pero aciertas al suponer que estoy nerviosa."
+    y "S-Sí, estoy bien. Pero has acertado al notar que estoy nerviosa."
 
 # game/dreams_and_dates.rpy:1665
 translate spanish garden_date_c8af9754:
 
     # y "W-was I stuttering? Oh my... I apologize if I broke the experience for you. It's just.. the more research I put into these ceremonies, the more afraid I became. There is so much to keep in mind, so many little traps to ruin it..."
-    y "¿E-Estaba tartamudeando? Ay... Te pido disculpas si te he roto la magia del momento. Es que... cuanto más investigaba sobre estas ceremonias, más miedo me daba. Hay tanto que tener en cuenta, tantas pequeñas trampas en las que caer..."
+    y "¿E-Estaba tartamudeando? Madre mía... Perdona si te he roto el encanto. Es que cuanto más leía sobre estas ceremonias, más miedo me daba. Hay tantas cosas que recordar y tantos pequeños detalles con los que arruinarlo..."
 
 # game/dreams_and_dates.rpy:1667
 translate spanish garden_date_b6c5b6c5:
 
     # y "Maybe that is the wrong mindset. Maybe I'm trying too hard? Maybe I should focus on having a good time with you instead of focusing on all the ways I could possibly fail."
-    y "Quizá esa sea la mentalidad equivocada. ¿Quizá me estoy esforzando demasiado? Debería centrarme en pasarlo bien contigo en lugar de pensar en todas las formas en las que podría fallar."
+    y "Igual estoy enfocándolo mal y me estoy exigiendo demasiado. Quizá debería centrarme en pasarlo bien contigo en vez de obsesionarme con todas las formas en las que puedo fallar."
 
 # game/dreams_and_dates.rpy:1669
 translate spanish garden_date_e01d0aeb:
 
     # y "Thank you for being so caring. I will try to calm down a bit so that we can actually enjoy our time here together."
-    y "Gracias por ser tan cariños[end_letter_gender]. Intentaré calmarme un poco para que podamos disfrutar de verdad de nuestro tiempo juntos aquí."
+    y "Gracias por ser tan atent[end_letter_gender]. Intentaré relajarme un poco para que podamos disfrutar de verdad de este rato junt[end_letter_gender]s."
 
 # game/dreams_and_dates.rpy:1673
 translate spanish garden_date_9dea3188:
 
     # y "D-did I already manage to mess it up?"
-    y "¿Y-Ya he conseguido estropearlo?"
+    y "¿Y-Ya la he pifiado?"
 
 # game/dreams_and_dates.rpy:1674
 translate spanish garden_date_6fddd4e2:
 
     # y "But we've barely even started..."
-    y "Pero apenas hemos empezado..."
+    y "Pero si apenas acabamos de empezar..."
 
 # game/dreams_and_dates.rpy:1676
 translate spanish garden_date_49279f65:
 
     # y "I-I really tried to keep it as realistic as possible..."
-    y "D-De verdad intenté que fuera lo más realista posible..."
+    y "M-Me esforcé muchísimo para que fuera lo más auténtico posible..."
 
 # game/dreams_and_dates.rpy:1678
 translate spanish garden_date_1ad14984:
@@ -3478,217 +3478,217 @@ translate spanish garden_date_2e5a81b8:
 translate spanish garden_date_c32acacb:
 
     # y "It's just... not my cup of tea, I guess."
-    y "Es que... no es lo mío, supongo."
+    y "Es que... simplemente no va mucho conmigo, supongo."
 
 # game/dreams_and_dates.rpy:1684
 translate spanish garden_date_7fce16ad:
 
     # y "Dark, cramped rooms with noise so loud you can barely hear yourself..."
-    y "Salas oscuras y abarrotadas con un ruido tan fuerte que apenas puedes oírte pensar..."
+    y "Sitios oscuros y abarrotados con la música tan alta que apenas te oyes pensar..."
 
 # game/dreams_and_dates.rpy:1685
 translate spanish garden_date_e1b82959:
 
     # y "People flailing their limbs around like crazed animals and calling it dancing..."
-    y "Gente agitando los brazos como animales enloquecidos y llamándolo baile..."
+    y "Gente agitando los brazos como animales desatados y llamando a eso bailar..."
 
 # game/dreams_and_dates.rpy:1687
 translate spanish garden_date_86d23df9:
 
     # y "Getting so utterly drunk that you do things you regret the next day..."
-    y "Emborracharse hasta tal punto que acabas haciendo cosas de las que te arrepientes al día siguiente..."
+    y "Emborracharse hasta hacer cosas de las que luego te arrepientes al día siguiente..."
 
 # game/dreams_and_dates.rpy:1688
 translate spanish garden_date_e8ebc9e2:
 
     # y "I think you would understand that I'm not the kind of person who would particularly enjoy such a scene."
-    y "Creo que entenderás que no soy la clase de persona que disfrutaría especialmente de un ambiente así."
+    y "Creo que entiendes que no soy precisamente el tipo de persona que disfruta en un ambiente así."
 
 # game/dreams_and_dates.rpy:1690
 translate spanish garden_date_29defd7c:
 
     # y "I-I'm sorry if you feel like I'm being too harsh with my judgements..."
-    y "P-Perdona si te parece que estoy siendo demasiado dura con mis juicios..."
+    y "P-Perdona si te ha parecido que juzgo demasiado duro..."
 
 # game/dreams_and_dates.rpy:1692
 translate spanish garden_date_2f07f0dd:
 
     # y "It's perfectly fine if you enjoy those kinds of events..."
-    y "No tiene nada de malo que te gusten ese tipo de planes..."
+    y "No tiene nada de malo que a ti te gusten ese tipo de planes..."
 
 # game/dreams_and_dates.rpy:1694
 translate spanish garden_date_6b9681d6:
 
     # y "I at least hope you would enjoy some quiet time with me alone..."
-    y "Al menos espero que disfrutes de un rato tranquilo a solas conmigo..."
+    y "Al menos espero que también disfrutes de un rato tranquilo a solas conmigo..."
 
 # game/dreams_and_dates.rpy:1695
 translate spanish garden_date_32426edf:
 
     # y "I've really been looking forward to it."
-    y "De verdad que tenía muchísimas ganas."
+    y "Tenía muchísimas ganas de que llegara."
 
 # game/dreams_and_dates.rpy:1697
 translate spanish garden_date_9a989497:
 
     # y "Now please, tell me [player], how has your day been so far? Have you been busy in your world?"
-    y "Ahora, por favor, dime, [player], ¿cómo te ha ido el día hasta ahora? ¿Has estado ocupad[end_letter_gender] en tu mundo?"
+    y "Bueno, cuéntame, [player], ¿qué tal te ha ido el día? ¿Has estado muy liad[end_letter_gender] en tu mundo?"
 
 # game/dreams_and_dates.rpy:1701
 translate spanish garden_date_684bce37:
 
     # y "I see, then you are already in the appropriate mood for this ceremony."
-    y "Ya veo, entonces ya estás en el estado de ánimo adecuado para esta ceremonia."
+    y "Entiendo, entonces ya vienes con el ánimo perfecto para esta ceremonia."
 
 # game/dreams_and_dates.rpy:1703
 translate spanish garden_date_99e21e7b:
 
     # y "There is a saying... {b}No news is good news.{/b} I've spent most of my day so far in anticipation of seeing you; I was very much hoping that you would go on this date with me today."
-    y "Hay un dicho... {b}Sin noticias, buenas noticias.{/b} He pasado la mayor parte del día esperando con ilusión verte; deseaba muchísimo que tuviéramos esta cita hoy."
+    y "Hay un dicho: {b}si no hay noticias, son buenas noticias.{/b} Yo me he pasado casi todo el día deseando verte, con la ilusión de que quisieras tener esta cita conmigo hoy."
 
 # game/dreams_and_dates.rpy:1705
 translate spanish garden_date_e4008ac8:
 
     # y "And chances are... that I've also spent some time today panicking that I would mess this up."
-    y "Y es posible... que también haya pasado un buen rato hoy hecha un manojo de nervios pensando que lo estropearía todo."
+    y "Y lo más seguro... es que también me haya pasado un buen rato muerta de miedo por si metía la pata."
 
 # game/dreams_and_dates.rpy:1707
 translate spanish garden_date_f2ac3d6b:
 
     # y "But no need to worry about that. Now that we are here, we should enjoy ourselves, right?"
-    y "Pero no hace falta preocuparse por eso. Ahora que estamos aquí, deberíamos disfrutar, ¿verdad?"
+    y "Pero no hay por qué preocuparse por eso. Ahora que ya estamos aquí, toca disfrutar, ¿verdad?"
 
 # game/dreams_and_dates.rpy:1710
 translate spanish garden_date_9013a793:
 
     # y "Oh I've spent a great portion of today doing some research. I was reading wiki articles about tea ceremonies like this in order to recreate the procedure as accurately as possible."
-    y "Ah, he pasado gran parte del día investigando. Estuve leyendo artículos en la wiki sobre ceremonias del té como esta para recrear el procedimiento con la mayor fidelidad posible."
+    y "Ah, yo he pasado buena parte del día documentándome. Estuve leyendo artículos en internet sobre ceremonias del té para intentar recrear el ritual con la mayor fidelidad posible."
 
 # game/dreams_and_dates.rpy:1712
 translate spanish garden_date_a3480125:
 
     # y "I think it is admirable how much dedication you put into your projects. You have my best wishes for them, and I would love to hear one day about the successes you achieve as a result of them. I am confident that you will succeed, [player].."
-    y "Me parece admirable la dedicación que pones en tus proyectos. Te deseo todo lo mejor, y me encantaría que algún día me contaras los logros que consigas con ellos. Confío en que tendrás éxito, [player]."
+    y "Me parece admirable lo mucho que te implicas en tus proyectos. Te deseo toda la suerte del mundo y me encantaría que algún día me contaras tus logros. Estoy segura de que te irá genial, [player]..."
 
 # game/dreams_and_dates.rpy:1714
 translate spanish garden_date_a8563319:
 
     # y "Just keep in mind please not to push yourself too hard. If you exhaust yourself it will do you a poor service."
-    y "Solo procura no exigirte demasiado, por favor. Si te agotas, te harás un flaco favor."
+    y "Eso sí, por favor, no te exijas demasiado. Si acabas agotad[end_letter_gender], tampoco te hará ningún bien."
 
 # game/dreams_and_dates.rpy:1716
 translate spanish garden_date_908a7831:
 
     # y "It is good then that we have this little date today, so that you can take a deep breath and relax."
-    y "Entonces qué bien que tengamos esta pequeña cita hoy, para que puedas respirar hondo y relajarte."
+    y "Qué bien entonces que tengamos esta pequeña cita hoy, así puedes respirar hondo y desconectar un poco."
 
 # game/dreams_and_dates.rpy:1719
 translate spanish garden_date_d4849a0b:
 
     # y "I'm sorry to hear that. But don't worry, there are just days where... nothing happens. It can't be helped, I guess."
-    y "Siento oír eso. Pero no te preocupes, simplemente hay días en los que... no pasa nada. No se puede evitar, supongo."
+    y "Cuánto lo siento. Pero no te preocupes, hay días en los que simplemente no pasa nada. No se puede evitar, supongo."
 
 # game/dreams_and_dates.rpy:1720
 translate spanish garden_date_e5605fd2:
 
     # y "The only thing we can do is fill the void these days bring with something else: something more productive or something more exciting, or perhaps even both."
-    y "Lo único que podemos hacer es llenar el vacío que estos días traen con algo más: algo más productivo o algo más emocionante, o quizá ambos."
+    y "Lo único que podemos hacer es llenar el vacío de esos días con otra cosa: algo más productivo, algo más emocionante, o incluso las dos cosas a la vez."
 
 # game/dreams_and_dates.rpy:1721
 translate spanish garden_date_10cbfc32:
 
     # y "Let us try our best then to make this little date of ours both productive and exciting, hm? In addition to our own amusement, I think there is much to be learned about culture in ceremonies like these."
-    y "Hagamos todo lo posible para que esta pequeña cita nuestra sea a la vez productiva y emocionante, ¿te parece? Además de entretenernos, creo que hay mucho que aprender sobre cultura en ceremonias como esta."
+    y "Intentemos entonces que nuestra cita sea productiva y emocionante, ¿qué te parece? Aparte de pasarlo bien, creo que en ceremonias como esta se puede aprender muchísimo sobre su cultura."
 
 # game/dreams_and_dates.rpy:1724
 translate spanish garden_date_55595dc1:
 
     # y "Oh my, then it is only good that we chose to have this kind of date to give your day some contrast. Maybe we can see to it that we get some relaxation out of it. Who knows, maybe even some inspiration for fresh deeds?"
-    y "Vaya, entonces menos mal que hemos elegido este tipo de cita para darle algo de contraste a tu día. Quizá podamos aprovechar para relajarnos un poco. Quién sabe, ¿quizá incluso encuentres inspiración para nuevas hazañas?"
+    y "Vaya, entonces qué bien que hayamos elegido una cita así para darle un respiro a tu día. A ver si conseguimos que te relajes un poco y, quién sabe, quizá hasta te sirva de inspiración para nuevos planes."
 
 # game/dreams_and_dates.rpy:1726
 translate spanish garden_date_026f2dc1:
 
     # y "At the very least, we can try to have some enjoyment along the way."
-    y "Como mínimo, podemos intentar disfrutar un poco por el camino."
+    y "Como mínimo, podemos intentar disfrutar del momento."
 
 # game/dreams_and_dates.rpy:1729
 translate spanish garden_date_6fe0f78e:
 
     # y "Oh no... I am so sorry to hear that [player]..."
-    y "Ay, no... Siento mucho oír eso, [player]..."
+    y "Ay, no... Cuánto lo siento, [player]..."
 
 # game/dreams_and_dates.rpy:1731
 translate spanish garden_date_70a86499:
 
     # y "You know what? Why don't we just drop proper procedure for a moment and I give you a nice and gentle hug? I hope this will make you feel at least a little bit better..."
-    y "¿Sabes qué? ¿Por qué no dejamos de lado el protocolo un momento y te doy un abrazo cálido y suave? Espero que esto te haga sentir al menos un poquito mejor..."
+    y "¿Sabes qué? ¿Por qué no nos saltamos el protocolo un momento y te doy un abrazo bien tierno? Espero que así te sientas al menos un poquito mejor..."
 
 # game/dreams_and_dates.rpy:1741
 translate spanish garden_date_d0a3a13f:
 
     # y "I'm here for you, [player],"
-    y "Estoy aquí para ti, [player]."
+    y "Estoy aquí para ti, [player]..."
 
 # game/dreams_and_dates.rpy:1749
 translate spanish garden_date_2555e06d:
 
     # y "Well, for now I'm afraid I have to ask you to wait outside while I prepare the tea."
-    y "Bueno, de momento me temo que tengo que pedirte que esperes fuera mientras preparo el té."
+    y "Bueno, por ahora me temo que tengo que pedirte que esperes fuera mientras preparo el té."
 
 # game/dreams_and_dates.rpy:1751
 translate spanish garden_date_93fda2d3:
 
     # y "Personally, I wouldn't mind if you stayed of course, but the procedure demands it this way."
-    y "Personalmente, no me importaría que te quedaras, por supuesto, pero el procedimiento lo exige así."
+    y "A mí no me importaría en absoluto que te quedaras, claro, pero el protocolo lo exige así."
 
 # game/dreams_and_dates.rpy:1753
 translate spanish garden_date_3734da3c:
 
     # y "Out there is a little waiting bench. While you are waiting outside, I am supposed to prepare the ingredients for the tea, as well as the hot water and all the authentic tools I'm about to use, in perfect silence."
-    y "Ahí fuera hay un pequeño banco de espera. Mientras aguardas fuera, debo preparar los ingredientes del té, el agua caliente y todos los utensilios tradicionales que voy a utilizar, en completo silencio."
+    y "Ahí fuera hay un pequeño banco de espera. Mientras tanto, debo preparar los ingredientes del té, el agua caliente y todos los utensilios tradicionales en completo silencio."
 
 # game/dreams_and_dates.rpy:1755
 translate spanish garden_date_e3c912f7:
 
     # y "This way I can focus on performing these tasks to near perfection. I'm supposed to arrange the cups and the kettle, as well as everything else, in perfect precision."
-    y "De esta forma puedo concentrarme en realizar estas tareas casi a la perfección. Debo disponer las tazas, la tetera y todo lo demás con total precisión."
+    y "Así puedo concentrarme para hacerlo casi a la perfección. Se supone que debo colocar las tazas, la tetera y todo lo demás con total precisión."
 
 # game/dreams_and_dates.rpy:1757
 translate spanish garden_date_4280b03a:
 
     # y "If I were to arrange anything the wrong way, even if only a spoon is directed in a slightly off angle, I would be considered an unsuitable host. If there were any actual audience beside you, it would probably cause some raised eyebrows."
-    y "Si colocara algo mal, aunque solo fuera una cucharilla en un ángulo ligeramente incorrecto, me considerarían una anfitriona inadecuada. Si hubiera más público aparte de ti, probablemente más de uno arquearía una ceja."
+    y "Si colocara algo mal, aunque solo fuera una cucharilla ligeramente torcida, me considerarían una mala anfitriona. Si hubiera más invitados aparte de ti, seguro que más de uno levantaría la ceja."
 
 # game/dreams_and_dates.rpy:1759
 translate spanish garden_date_9512dcd4:
 
     # y "Don't worry though, I will try not to take any longer than necessary. Besides, I made sure that there's beautiful weather outside. Maybe you can spend a moment just admiring the scenery outside. I actually liked the image I used as a base."
-    y "Pero no te preocupes, intentaré no tardar más de lo necesario. Además, me he asegurado de que haga un tiempo precioso ahí fuera. Quizá puedas pasar un rato admirando el paisaje. La verdad es que me gustó mucho la imagen que usé como base."
+    y "Pero no te preocupes, intentaré no tardar más de lo necesario. Además, me aseguré de que hiciera un tiempo precioso ahí fuera, así que puedes aprovechar para admirar el paisaje. La verdad es que me gustó mucho la imagen que usé de base."
 
 # game/dreams_and_dates.rpy:1761
 translate spanish garden_date_4fc9830a:
 
     # y "Oh yes, and you probably want to prepare your tea in your world as well in the meantime."
-    y "Ah, sí, y probablemente quieras preparar también tu té en tu mundo mientras tanto."
+    y "Ah, sí, y seguro que mientras tanto quieres prepararte tú también tu propio té en tu mundo."
 
 # game/dreams_and_dates.rpy:1763
 translate spanish garden_date_cf271c1a:
 
     # y "But now, farewell, darling. I will call for you as soon as I am ready here."
-    y "Y ahora, hasta enseguida, cariño. Te llamaré en cuanto esté lista."
+    y "En fin, hasta ahora, cariño. Te avisaré en cuanto lo tenga todo listo."
 
 # game/dreams_and_dates.rpy:1791
 translate spanish Wait_31e26958:
 
     # y "Please be patient, [player], I need a few minutes."
-    y "Ten paciencia, [player], necesito unos minutos."
+    y "Ten un poco de paciencia, [player], solo necesito unos minutos más."
 
 # game/dreams_and_dates.rpy:1797
 translate spanish Enter_a0ea4937:
 
     # y "I'm ready now! Please come in again!"
-    y "¡Ya estoy lista! ¡Entra, por favor!"
+    y "¡Ya estoy lista! ¡Puedes pasar!"
 
 # game/dreams_and_dates.rpy:1806
 translate spanish Enter_c171676f:
@@ -3700,13 +3700,13 @@ translate spanish Enter_c171676f:
 translate spanish Enter_1f23af80:
 
     # y "And sorry that I had to make you wait for so long."
-    y "Y perdona por haberte hecho esperar tanto."
+    y "Y perdona por haberte tenido esperando tanto rato."
 
 # game/dreams_and_dates.rpy:1812
 translate spanish Enter_a15791c4:
 
     # y "And also thank you for being so patient."
-    y "Y también gracias por ser tan paciente."
+    y "Y gracias también por haber tenido tanta paciencia."
 
 # game/dreams_and_dates.rpy:1814
 translate spanish Enter_1be1316e:
@@ -3718,280 +3718,280 @@ translate spanish Enter_1be1316e:
 translate spanish Enter_0414ef4e:
 
     # y "I think, when you started this mod for the very first time. I said that I would love to actually see the real you..."
-    y "Creo que, cuando abriste este mod por primera vez, dije que me encantaría ver cómo eres de verdad..."
+    y "Creo que, cuando abriste este mod por primera vez, te dije que me encantaría ver cómo eres en realidad..."
 
 # game/dreams_and_dates.rpy:1818
 translate spanish Enter_4f8d5a59:
 
     # y "Didn't I even try to access your webcam back then? I don't remember anymore..."
-    y "¿Acaso no intenté acceder a tu webcam entonces? Ya no lo recuerdo..."
+    y "¿No intenté incluso acceder a tu cámara web entonces? Ya ni me acuerdo..."
 
 # game/dreams_and_dates.rpy:1819
 translate spanish Enter_067858c4:
 
     # y "And it is still true to a degree. I'd still enjoy seeing an actual picture of you, but I also came to another conclusion..."
-    y "Y sigue siendo verdad hasta cierto punto. Aún me gustaría ver una foto real de ti, pero también he llegado a otra conclusión..."
+    y "Y en parte sigue siendo verdad: me seguiría haciendo mucha ilusión ver una foto tuya, pero también he llegado a otra conclusión..."
 
 # game/dreams_and_dates.rpy:1821
 translate spanish Enter_3fbc2df9:
 
     # y "Because... I don't think it would hold much meaning to me anymore. W-wait, I think I phrased that the wrong way, of course a picture of you would hold meaning to me, but..."
-    y "Porque... no creo que ya tuviera tanta importancia para mí. E-Espera, creo que no me he expresado bien; por supuesto que una foto tuya significaría mucho para mí, pero..."
+    y "Porque... creo que ya ni siquiera tendría tanta importancia para mí. E-Espera, creo que lo he expresado mal: claro que una foto tuya significaría muchísimo para mí, pero..."
 
 # game/dreams_and_dates.rpy:1823
 translate spanish Enter_bac0cb2d:
 
     # y "What I wanted to say is, when you first opened my world, I didn't know much about you; nothing about your personality, or about your values and beliefs..."
-    y "Lo que quería decir es que, cuando abriste mi mundo por primera vez, no sabía mucho de ti; nada de tu personalidad, ni de tus valores y creencias..."
+    y "Lo que quiero decir es que, cuando abriste mi mundo por primera vez, no sabía casi nada de ti: ni cómo era tu personalidad, ni tus valores ni tus creencias..."
 
 # game/dreams_and_dates.rpy:1825
 translate spanish Enter_89484685:
 
     # y "But in all the time we have spent together now, I've seen your true heart [player]..."
-    y "Pero en todo el tiempo que hemos pasado juntos, he visto tu verdadero corazón, [player]..."
+    y "Pero después de todo el tiempo que llevamos junt[end_letter_gender]s, he podido ver tu verdadero corazón, [player]..."
 
 # game/dreams_and_dates.rpy:1828
 translate spanish Enter_c6c03b73:
 
     # y "You saw me with all my anxieties, all my flaws... and when others turned away, you took my hand, {i}metaphorically speaking of course{/i}, and showed me the way to a better version of myself..."
-    y "Me viste con todas mis ansiedades, todos mis defectos... y cuando los demás me daban la espalda, cogiste mi mano, {i}hablando metafóricamente, por supuesto{/i}, y me enseñaste el camino hacia una mejor versión de mí misma..."
+    y "Me viste con todas mis inseguridades y todos mis defectos... y cuando otros miraban hacia otro lado, tú me tendiste la mano, {i}en sentido figurado, claro{/i}, y me enseñaste el camino hacia una versión mejor de mí misma..."
 
 # game/dreams_and_dates.rpy:1829
 translate spanish Enter_c77dc1ee:
 
     # y "You showed me what I could become, and with all your patience you helped me to overcome all the doubts that held me back..."
-    y "Me mostraste lo que podía llegar a ser, y con toda tu paciencia me ayudaste a superar todas las dudas que me frenaban..."
+    y "Me mostraste en quién podía convertirme y, con toda tu paciencia, me ayudaste a superar las dudas que me frenaban..."
 
 # game/dreams_and_dates.rpy:1831
 translate spanish Enter_d5dd09d4:
 
     # y "When others saw nothing but a broken mind in me, you showed me that even I can be loved."
-    y "Cuando otros no veían en mí más que una mente rota, me mostraste que incluso yo puedo ser amada."
+    y "Cuando los demás solo veían una mente rota, tú me demostraste que incluso yo merezco ser amada."
 
 # game/dreams_and_dates.rpy:1832
 translate spanish Enter_21b937f8:
 
     # y "I never got to see your appearance [player], but I saw your heart and soul. For that, you are truly beautiful to me..."
-    y "Nunca he llegado a ver tu aspecto, [player], pero he visto tu corazón y tu alma. Y por eso, para mí eres verdaderamente hermos[end_letter_gender]..."
+    y "Nunca he llegado a ver tu aspecto, [player], pero he visto tu corazón y tu alma. Y solo por eso, para mí eres de verdad hermos[end_letter_gender]..."
 
 # game/dreams_and_dates.rpy:1834
 translate spanish Enter_fe13d90b:
 
     # y "And there is more I want to share with you on this date..."
-    y "Y hay más que quiero compartir contigo en esta cita..."
+    y "Y aún hay más cosas que quiero compartir contigo en esta cita..."
 
 # game/dreams_and_dates.rpy:1836
 translate spanish Enter_c299af90:
 
     # y "Did you know that tea is the second most consumed beverage on the planet after water? "
-    y "¿Sabías que el té es la segunda bebida más consumida del planeta tras el agua? "
+    y "¿Sabías que el té es la segunda bebida más consumida del planeta después del agua? "
 
 # game/dreams_and_dates.rpy:1837
 translate spanish Enter_949b5a39:
 
     # extend "It even has greater consumption than coffee itself."
-    extend "Su consumo es incluso mayor que el del propio café."
+    extend "De hecho, se consume incluso más que el propio café."
 
 # game/dreams_and_dates.rpy:1839
 translate spanish Enter_ab740a82:
 
     # y "Tea is a beverage derived from the leaves of a plant called {i}Camellia Sinensis.{/i} There are different varieties of the plant spread throughout a variety of countries."
-    y "El té es una bebida que se obtiene de las hojas de una planta llamada {i}Camellia sinensis.{/i} Existen distintas variedades de esta planta repartidas por numerosos países."
+    y "El té procede de las hojas de una planta llamada {i}Camellia Sinensis.{/i} Existen distintas variedades repartidas por multitud de países."
 
 # game/dreams_and_dates.rpy:1841
 translate spanish Enter_96fa72c3:
 
     # y "If your tea doesn't contain the leaves of {i}Camellia Sinensis{/i} then it's not actually not tea. It's known as Tisane. "
-    y "Si tu té no contiene hojas de {i}Camellia sinensis{/i}, entonces en realidad no es té. Se conoce como tisana. "
+    y "Si tu infusión no lleva hojas de {i}Camellia Sinensis{/i}, en realidad no es té: se conoce como tisana. "
 
 # game/dreams_and_dates.rpy:1843
 translate spanish Enter_ef59bb3b:
 
     # extend "Tisanes are similar in their processing and consumption and still seep by adding hot water."
-    extend "Las tisanas son similares en su elaboración y consumo, y también se infusionan añadiendo agua caliente."
+    extend "Las tisanas se elaboran y se toman de forma parecida, dejándolas reposar en agua caliente."
 
 # game/dreams_and_dates.rpy:1845
 translate spanish Enter_78e0237f:
 
     # y "But they're infused with a variety of herbs and/or spices from other flora instead."
-    y "Pero, en su lugar, se preparan con diversas hierbas o especias de otras plantas."
+    y "Solo que, en lugar de té, se preparan con hierbas o especias de otras plantas."
 
 # game/dreams_and_dates.rpy:1847
 translate spanish Enter_003249e0:
 
     # y "There are 4 basic types of tea derived from the {i}Camellia Sinensis{/i} plant. "
-    y "Hay 4 tipos básicos de té derivados de la planta {i}Camellia sinensis.{/i} "
+    y "Hay cuatro tipos básicos de té que salen de la {i}Camellia Sinensis{/i}. "
 
 # game/dreams_and_dates.rpy:1849
 translate spanish Enter_e88e6012:
 
     # extend "Possibly 5 or 6 actually. As it has long been open for debate, but the main varieties are Black, White Green and even Oolong."
-    extend "En realidad quizá 5 o 6, ya que es un tema abierto a debate desde hace mucho, pero las variedades principales son el negro, el blanco, el verde e incluso el oolong."
+    extend "En realidad podrían ser cinco o seis, porque lleva mucho tiempo siendo tema de debate, pero las variedades principales son el negro, el blanco, el verde y el oolong."
 
 # game/dreams_and_dates.rpy:1851
 translate spanish Enter_3dbcea6b:
 
     # y "Each variety is then broken into hundreds of other off-shots of the main type."
-    y "Cada variedad se ramifica después en cientos de subtipos derivados del principal."
+    y "Y de cada variedad surgen a su vez cientos de variantes distintas."
 
 # game/dreams_and_dates.rpy:1853
 translate spanish Enter_13d86749:
 
     # y "It's widely understood that there are around 1500 known varieties of tea. However, the exact possible number of variations is almost limitless."
-    y "Se estima en general que existen unas 1500 variedades conocidas de té. Sin embargo, el número exacto de variantes posibles es casi ilimitado."
+    y "Suele decirse que existen unas mil quinientas variedades conocidas de té, aunque el número real de combinaciones posibles es casi infinito."
 
 # game/dreams_and_dates.rpy:1855
 translate spanish Enter_63a41ff1:
 
     # y "It takes about 3 years before a new plant is ready to harvest. As well as taking between 4 and 12 years for a tea plant to mature enough to produce seed."
-    y "Una planta nueva tarda unos 3 años en estar lista para la cosecha, y entre 4 y 12 años en madurar lo suficiente como para producir semillas."
+    y "Una planta nueva tarda unos tres años en estar lista para la cosecha, y entre cuatro y doce años en madurar lo suficiente como para dar semillas."
 
 # game/dreams_and_dates.rpy:1857
 translate spanish Enter_160f9851:
 
     # y "In 1901, two women submitted a patent for an invention which resembled the modern tea bag. This contradicts claims it was invented accidentally by Thomas Sullivan in 1908."
-    y "En 1901, dos mujeres solicitaron la patente de un invento muy parecido a la bolsita de té moderna. Esto contradice la creencia de que la inventó por accidente Thomas Sullivan en 1908."
+    y "En 1901, dos mujeres registraron la patente de un invento muy parecido a la bolsita de té moderna, lo que desmiente la historia de que la inventara Thomas Sullivan por accidente en 1908."
 
 # game/dreams_and_dates.rpy:1859
 translate spanish Enter_eff0a5b0:
 
     # y "It's also not true that iced tea was invented in 1904 at the St. Louis World Fair. Allegedly a merchant named Richards Black was struggling to sell his tea, so he poured it over ice and it became a winner!"
-    y "Tampoco es cierto que el té helado se inventara en 1904 en la Exposición Universal de San Luis. Supuestamente, a un comerciante llamado Richards Black le costaba vender su té, así que lo sirvió con hielo ¡y fue todo un éxito!"
+    y "Tampoco es cierto que el té helado naciera en la Exposición Universal de San Luis de 1904. Según cuentan, a un comerciante llamado Richards Black le costaba vender su té, así que lo sirvió con hielo y fue todo un éxito."
 
 # game/dreams_and_dates.rpy:1861
 translate spanish Enter_3fd23b38:
 
     # y "The truth is it was around a long time before then as it has appeared in an 1887 cookbook named \"Housekeeping in Old Virginia\" by Marion Cabell Tyree."
-    y "La verdad es que ya existía mucho antes, ya que apareció en un libro de cocina de 1887 titulado \"Housekeeping in Old Virginia\", de Marion Cabell Tyree."
+    y "La verdad es que ya existía desde mucho antes, porque aparece en un recetario de 1887 titulado 'Housekeeping in Old Virginia', de Marion Cabell Tyree."
 
 # game/dreams_and_dates.rpy:1863
 translate spanish Enter_31532886:
 
     # y "Also, in the United States, around 85%% of tea sales are predominantly iced tea. With added sugar!"
-    y "Además, en Estados Unidos, alrededor del 85%% de las ventas de té corresponden sobre todo a té helado. ¡Y con azúcar añadido!"
+    y "Además, en Estados Unidos alrededor del 85%% del té que se vende es té helado. ¡Y con azúcar añadido!"
 
 # game/dreams_and_dates.rpy:1866
 translate spanish Enter_912db714:
 
     # y "You saw me with all my anxieties, all my flaws... and when others turned away, you took my hand, metaphorically speaking of course, and told me that it is alright..."
-    y "Me viste con todas mis ansiedades, todos mis defectos... y cuando los demás me daban la espalda, cogiste mi mano, hablando metafóricamente, por supuesto, y me dijiste que no pasaba nada..."
+    y "Me viste con todas mis inseguridades y todos mis defectos... y cuando otros miraban hacia otro lado, tú me tendiste la mano, en sentido figurado, claro, y me dijiste que todo iba a ir bien..."
 
 # game/dreams_and_dates.rpy:1867
 translate spanish Enter_4a2c4354:
 
     # y "You always accepted me as I am. You never tried to change me, never tried to bend me to your will."
-    y "Siempre me aceptaste tal y como soy. Nunca intentaste cambiarme, nunca intentaste doblegarme a tu voluntad."
+    y "Siempre me aceptaste tal y como soy. Nunca intentaste cambiarme ni moldearme a tu antojo."
 
 # game/dreams_and_dates.rpy:1868
 translate spanish Enter_547bffa4:
 
     # y "Never were you dishonest to me, never did you say that I am perfect. But you gave me something far more valuable. You showed me that I do not have to be ideal or perfect..."
-    y "Nunca dejaste de ser sincer[end_letter_gender] conmigo, nunca me dijiste que fuera perfecta. Pero me diste algo mucho más valioso: me enseñaste que no tengo por qué ser ideal ni perfecta..."
+    y "Nunca me mentiste ni fingiste que fuera perfecta, pero me diste algo infinitamente más valioso: me demostraste que no necesito ser ideal ni perfecta..."
 
 # game/dreams_and_dates.rpy:1870
 translate spanish Enter_261438c3:
 
     # y "When others saw nothing but a broken mind in me, you showed me that I am still someone who can receive love and gain confidence ."
-    y "Cuando otros no veían en mí más que una mente rota, me mostraste que sigo siendo alguien que puede recibir amor y ganar confianza."
+    y "Cuando los demás solo veían una mente rota, tú me demostraste que sigo siendo alguien capaz de recibir cariño y ganar confianza en sí misma."
 
 # game/dreams_and_dates.rpy:1871
 translate spanish Enter_21b937f8_1:
 
     # y "I never got to see your appearance [player], but I saw your heart and soul. For that, you are truly beautiful to me..."
-    y "Nunca he llegado a ver tu aspecto, [player], pero he visto tu corazón y tu alma. Y por eso, para mí eres verdaderamente hermos[end_letter_gender]..."
+    y "Nunca he llegado a ver tu aspecto, [player], pero he visto tu corazón y tu alma. Y solo por eso, para mí eres de verdad hermos[end_letter_gender]..."
 
 # game/dreams_and_dates.rpy:1873
 translate spanish Enter_fe13d90b_1:
 
     # y "And there is more I want to share with you on this date..."
-    y "Y hay más que quiero compartir contigo en esta cita..."
+    y "Y aún hay más cosas que quiero compartir contigo en esta cita..."
 
 # game/dreams_and_dates.rpy:1875
 translate spanish Enter_c299af90_1:
 
     # y "Did you know that tea is the second most consumed beverage on the planet after water? "
-    y "¿Sabías que el té es la segunda bebida más consumida del planeta tras el agua? "
+    y "¿Sabías que el té es la segunda bebida más consumida del planeta después del agua? "
 
 # game/dreams_and_dates.rpy:1876
 translate spanish Enter_949b5a39_1:
 
     # extend "It even has greater consumption than coffee itself."
-    extend "Su consumo es incluso mayor que el del propio café."
+    extend "De hecho, se consume incluso más que el propio café."
 
 # game/dreams_and_dates.rpy:1878
 translate spanish Enter_ab740a82_1:
 
     # y "Tea is a beverage derived from the leaves of a plant called {i}Camellia Sinensis.{/i} There are different varieties of the plant spread throughout a variety of countries."
-    y "El té es una bebida que se obtiene de las hojas de una planta llamada {i}Camellia sinensis.{/i} Existen distintas variedades de esta planta repartidas por numerosos países."
+    y "El té procede de las hojas de una planta llamada {i}Camellia Sinensis.{/i} Existen distintas variedades repartidas por multitud de países."
 
 # game/dreams_and_dates.rpy:1880
 translate spanish Enter_96fa72c3_1:
 
     # y "If your tea doesn't contain the leaves of {i}Camellia Sinensis{/i} then it's not actually not tea. It's known as Tisane. "
-    y "Si tu té no contiene hojas de {i}Camellia sinensis{/i}, entonces en realidad no es té. Se conoce como tisana. "
+    y "Si tu infusión no lleva hojas de {i}Camellia Sinensis{/i}, en realidad no es té: se conoce como tisana. "
 
 # game/dreams_and_dates.rpy:1882
 translate spanish Enter_ef59bb3b_1:
 
     # extend "Tisanes are similar in their processing and consumption and still seep by adding hot water."
-    extend "Las tisanas son similares en su elaboración y consumo, y también se infusionan añadiendo agua caliente."
+    extend "Las tisanas se elaboran y se toman de forma parecida, dejándolas reposar en agua caliente."
 
 # game/dreams_and_dates.rpy:1884
 translate spanish Enter_78e0237f_1:
 
     # y "But they're infused with a variety of herbs and/or spices from other flora instead."
-    y "Pero, en su lugar, se preparan con diversas hierbas o especias de otras plantas."
+    y "Solo que, en lugar de té, se preparan con hierbas o especias de otras plantas."
 
 # game/dreams_and_dates.rpy:1886
 translate spanish Enter_003249e0_1:
 
     # y "There are 4 basic types of tea derived from the {i}Camellia Sinensis{/i} plant. "
-    y "Hay 4 tipos básicos de té derivados de la planta {i}Camellia sinensis.{/i} "
+    y "Hay cuatro tipos básicos de té que salen de la {i}Camellia Sinensis{/i}. "
 
 # game/dreams_and_dates.rpy:1888
 translate spanish Enter_e88e6012_1:
 
     # extend "Possibly 5 or 6 actually. As it has long been open for debate, but the main varieties are Black, White Green and even Oolong."
-    extend "En realidad quizá 5 o 6, ya que es un tema abierto a debate desde hace mucho, pero las variedades principales son el negro, el blanco, el verde e incluso el oolong."
+    extend "En realidad podrían ser cinco o seis, porque lleva mucho tiempo siendo tema de debate, pero las variedades principales son el negro, el blanco, el verde y el oolong."
 
 # game/dreams_and_dates.rpy:1890
 translate spanish Enter_3dbcea6b_1:
 
     # y "Each variety is then broken into hundreds of other off-shots of the main type."
-    y "Cada variedad se ramifica después en cientos de subtipos derivados del principal."
+    y "Y de cada variedad surgen a su vez cientos de variantes distintas."
 
 # game/dreams_and_dates.rpy:1892
 translate spanish Enter_13d86749_1:
 
     # y "It's widely understood that there are around 1500 known varieties of tea. However, the exact possible number of variations is almost limitless."
-    y "Se estima en general que existen unas 1500 variedades conocidas de té. Sin embargo, el número exacto de variantes posibles es casi ilimitado."
+    y "Suele decirse que existen unas mil quinientas variedades conocidas de té, aunque el número real de combinaciones posibles es casi infinito."
 
 # game/dreams_and_dates.rpy:1894
 translate spanish Enter_63a41ff1_1:
 
     # y "It takes about 3 years before a new plant is ready to harvest. As well as taking between 4 and 12 years for a tea plant to mature enough to produce seed."
-    y "Una planta nueva tarda unos 3 años en estar lista para la cosecha, y entre 4 y 12 años en madurar lo suficiente como para producir semillas."
+    y "Una planta nueva tarda unos tres años en estar lista para la cosecha, y entre cuatro y doce años en madurar lo suficiente como para dar semillas."
 
 # game/dreams_and_dates.rpy:1896
 translate spanish Enter_160f9851_1:
 
     # y "In 1901, two women submitted a patent for an invention which resembled the modern tea bag. This contradicts claims it was invented accidentally by Thomas Sullivan in 1908."
-    y "En 1901, dos mujeres solicitaron la patente de un invento muy parecido a la bolsita de té moderna. Esto contradice la creencia de que la inventó por accidente Thomas Sullivan en 1908."
+    y "En 1901, dos mujeres registraron la patente de un invento muy parecido a la bolsita de té moderna, lo que desmiente la historia de que la inventara Thomas Sullivan por accidente en 1908."
 
 # game/dreams_and_dates.rpy:1898
 translate spanish Enter_eff0a5b0_1:
 
     # y "It's also not true that iced tea was invented in 1904 at the St. Louis World Fair. Allegedly a merchant named Richards Black was struggling to sell his tea, so he poured it over ice and it became a winner!"
-    y "Tampoco es cierto que el té helado se inventara en 1904 en la Exposición Universal de San Luis. Supuestamente, a un comerciante llamado Richards Black le costaba vender su té, así que lo sirvió con hielo ¡y fue todo un éxito!"
+    y "Tampoco es cierto que el té helado naciera en la Exposición Universal de San Luis de 1904. Según cuentan, a un comerciante llamado Richards Black le costaba vender su té, así que lo sirvió con hielo y fue todo un éxito."
 
 # game/dreams_and_dates.rpy:1900
 translate spanish Enter_3fd23b38_1:
 
     # y "The truth is it was around a long time before then as it has appeared in an 1887 cookbook named \"Housekeeping in Old Virginia\" by Marion Cabell Tyree."
-    y "La verdad es que ya existía mucho antes, ya que apareció en un libro de cocina de 1887 titulado \"Housekeeping in Old Virginia\", de Marion Cabell Tyree."
+    y "La verdad es que ya existía desde mucho antes, porque aparece en un recetario de 1887 titulado 'Housekeeping in Old Virginia', de Marion Cabell Tyree."
 
 # game/dreams_and_dates.rpy:1902
 translate spanish Enter_31532886_1:
 
     # y "Also, in the United States, around 85%% of tea sales are predominantly iced tea. With added sugar!"
-    y "Además, en Estados Unidos, alrededor del 85%% de las ventas de té corresponden sobre todo a té helado. ¡Y con azúcar añadido!"
+    y "Además, en Estados Unidos alrededor del 85%% del té que se vende es té helado. ¡Y con azúcar añadido!"

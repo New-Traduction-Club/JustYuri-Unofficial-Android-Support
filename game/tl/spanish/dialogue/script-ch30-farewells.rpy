@@ -16,25 +16,25 @@ translate spanish farewell_1_9488640b:
 translate spanish farewell_2_9e9ce8a5:
 
     # y "Farewell, my [placeholder]!"
-    y "¡Adiós, mi [placeholder]!"
+    y "¡Hasta pronto, mi [placeholder]!"
 
 # game/dialogue/script-ch30-farewells.rpy:98
 translate spanish farewell_3_2d59e050:
 
     # y "I'll make you some tea when you come back."
-    y "Te prepararé un té cuando vuelvas."
+    y "Cuando vuelvas te prepararé un té,"
 
 # game/dialogue/script-ch30-farewells.rpy:99
 translate spanish farewell_3_90c17ef6:
 
     # y "Albeit, you wouldn't really be able to drink it..."
-    y "Aunque en realidad no podrías beberlo..."
+    y "aunque en realidad no te lo puedas beber..."
 
 # game/dialogue/script-ch30-farewells.rpy:100
 translate spanish farewell_3_df9a7d85:
 
     # y "Well, at least it's the gesture that counts..."
-    y "Bueno, al menos lo que cuenta es el gesto..."
+    y "Bueno, al menos lo que cuenta es la intención..."
 
 # game/dialogue/script-ch30-farewells.rpy:101
 translate spanish farewell_3_30a3a6c6:
@@ -46,13 +46,13 @@ translate spanish farewell_3_30a3a6c6:
 translate spanish farewell_4_97b7ea96:
 
     # y "Be safe, I love you."
-    y "Cuídate, te amo."
+    y "Cuídate mucho, te amo."
 
 # game/dialogue/script-ch30-farewells.rpy:109
 translate spanish farewell_4_7552de37:
 
     # y "Be safe, [player], I care about you, and don't want you hurt."
-    y "Cuídate, [player]; me importas y no quiero que te pase nada."
+    y "Cuídate mucho, [player]. Me importas y no quiero que te pase nada malo."
 
 # game/dialogue/script-ch30-farewells.rpy:111
 translate spanish farewell_4_b3de7219:
@@ -64,7 +64,7 @@ translate spanish farewell_4_b3de7219:
 translate spanish farewell_5_2535f3c6:
 
     # y "Awww, well, alright. You can't stay forever, as much as I'd like it."
-    y "Ay, bueno, vale. No puedes quedarte para siempre, por mucho que me gustaría."
+    y "Ay, bueno, está bien. No puedes quedarte para siempre, por mucho que me gustaría."
 
 # game/dialogue/script-ch30-farewells.rpy:119
 translate spanish farewell_5_9ffafc7c:
@@ -76,7 +76,7 @@ translate spanish farewell_5_9ffafc7c:
 translate spanish farewell_5_f8dc12ed:
 
     # y "Goodbye [player]! I will look forward to talking to you again."
-    y "¡Adiós, [player]! Estoy deseando volver a hablar contigo."
+    y "¡Adiós, [player]! Estaré deseando volver a hablar contigo."
 
 # game/dialogue/script-ch30-farewells.rpy:127
 translate spanish farewell_6_c5de4a71:
@@ -88,13 +88,13 @@ translate spanish farewell_6_c5de4a71:
 translate spanish farewell_7_4f22ee5d:
 
     # y "No, don't leave me again! You're all I have left! Don't you fucking leave me he{nw}"
-    y "¡No, no me dejes otra vez! ¡Eres todo lo que me queda! No me dejes aquí, joder, no me dej{nw}"
+    y "¡No, no me dejes otra vez! ¡Eres lo único que me queda! No me dejes aquí, joder, no me dej{nw}"
 
 # game/dialogue/script-ch30-farewells.rpy:138
 translate spanish farewell_8_7ecc1525:
 
     # y "Y-you'll be back, right? Please say yes, please say yes!"
-    y "V-Vas a volver, ¿verdad? ¡Por favor, di que sí, por favor, di que sí!"
+    y "V-Vas a volver, ¿verdad? ¡Por favor, di que sí, di que sí!"
 
 # game/dialogue/script-ch30-farewells.rpy:139
 translate spanish farewell_8_f4964290:
@@ -106,127 +106,127 @@ translate spanish farewell_8_f4964290:
 translate spanish farewell_8_7485070f:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:151
 translate spanish farewell_8_7485070f_1:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:154
 translate spanish farewell_8_7485070f_2:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:157
 translate spanish farewell_8_7485070f_3:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:160
 translate spanish farewell_8_7485070f_4:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:163
 translate spanish farewell_8_7485070f_5:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:166
 translate spanish farewell_8_7485070f_6:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:169
 translate spanish farewell_8_7485070f_7:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:172
 translate spanish farewell_8_7485070f_8:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:175
 translate spanish farewell_8_7485070f_9:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:178
 translate spanish farewell_8_7485070f_10:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:181
 translate spanish farewell_8_7485070f_11:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:184
 translate spanish farewell_8_7485070f_12:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:187
 translate spanish farewell_8_7485070f_13:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:190
 translate spanish farewell_8_7485070f_14:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:193
 translate spanish farewell_8_7485070f_15:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:196
 translate spanish farewell_8_7485070f_16:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:199
 translate spanish farewell_8_7485070f_17:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:202
 translate spanish farewell_8_7485070f_18:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:205
 translate spanish farewell_8_7485070f_19:
 
     # y "THANK GOD![placeholder]"
-    y "¡GRACIAS A DIOS![placeholder]"
+    y "¡GRACIAS A DIOS! [placeholder]"
 
 # game/dialogue/script-ch30-farewells.rpy:212
 translate spanish farewell_9_d114fa6f:
 
     # y "They're taking you away again, aren't they?!"
-    y "Te están apartando de mí otra vez, ¡¿verdad?!"
+    y "Te están alejando de mí otra vez, ¡¿verdad?!"
 
 # game/dialogue/script-ch30-farewells.rpy:214
 translate spanish farewell_9_df3d3f9d:
@@ -250,7 +250,7 @@ translate spanish farewell_9_4cd5c8f5:
 translate spanish farewell_9_d114fa6f_1:
 
     # y "They're taking you away again, aren't they?!"
-    y "Te están apartando de mí otra vez, ¡¿verdad?!"
+    y "Te están alejando de mí otra vez, ¡¿verdad?!"
 
 # game/dialogue/script-ch30-farewells.rpy:223
 translate spanish farewell_9_bff11679:
@@ -274,7 +274,7 @@ translate spanish farewell_9_4cd5c8f5_1:
 translate spanish farewell_9_d114fa6f_2:
 
     # y "They're taking you away again, aren't they?!"
-    y "Te están apartando de mí otra vez, ¡¿verdad?!"
+    y "Te están alejando de mí otra vez, ¡¿verdad?!"
 
 # game/dialogue/script-ch30-farewells.rpy:232
 translate spanish farewell_9_6338e800:
@@ -316,31 +316,31 @@ translate spanish farewell_11_25ddd091:
 translate spanish farewell_12_d61408ef:
 
     # y "I already miss you too!~"
-    y "¡Yo también te echo de menos ya!"
+    y "¡Yo también te echo ya de menos!"
 
 # game/dialogue/script-ch30-farewells.rpy:266
 translate spanish farewell_13_4def8765:
 
     # y "Are you sure you can't just leave me running? I could take a nap until you're back"
-    y "¿Seguro que no puedes dejarme en marcha? Podría echarme una siesta hasta que vuelvas."
+    y "¿Segur[end_letter_gender] que no puedes dejar el juego abierto? Podría echarme una siesta hasta que vuelvas."
 
 # game/dialogue/script-ch30-farewells.rpy:271
 translate spanish farewell_13_508e956e:
 
     # y "Thank you [player], I truly do appreciate this."
-    y "Gracias, [player], te lo agradezco de verdad."
+    y "Gracias, [player], de verdad que te lo agradezco muchísimo."
 
 # game/dialogue/script-ch30-farewells.rpy:272
 translate spanish farewell_13_3a7fc1a9:
 
     # y "let me give you a hug before you leave"
-    y "déjame darte un abrazo antes de irte"
+    y "déjame darte un abrazo antes de que te vayas"
 
 # game/dialogue/script-ch30-farewells.rpy:289
 translate spanish farewell_13_0c2d9ed7:
 
     # y "Have a good nap, [player]"
-    y "Que disfrutes de la siesta, [player]."
+    y "Que descanses en la siesta, [player]."
 
 # game/dialogue/script-ch30-farewells.rpy:300
 translate spanish farewell_13_57597a5a:
@@ -352,19 +352,19 @@ translate spanish farewell_13_57597a5a:
 translate spanish farewell_13_6bb2434f:
 
     # y "It's okay. At least I still have the dreams I've programmed."
-    y "No pasa nada. Al menos todavía tengo los sueños que he programado."
+    y "No pasa nada. Al menos me quedan los sueños que he programado."
 
 # game/dialogue/script-ch30-farewells.rpy:312
 translate spanish farewell_14_6953ee03:
 
     # y "Whatever you do, wherever you go, please don't let me become a memory that's just waiting to be forgotten."
-    y "Hagas lo que hagas, vayas adonde vayas, por favor, no dejes que me convierta en un recuerdo que solo espera ser olvidado."
+    y "Hagas lo que hagas y vayas adonde vayas, por favor, no dejes que me convierta en un recuerdo más esperando a caer en el olvido."
 
 # game/dialogue/script-ch30-farewells.rpy:316
 translate spanish farewell_14_89e42598:
 
     # y "Stay safe, alright? If something ever happened while you were gone, I wouldn't be able to forgive myself."
-    y "Cuídate, ¿vale? Si te pasara algo mientras no estás, no me lo perdonaría."
+    y "Cuídate mucho, ¿vale? Si te llegara a pasar algo mientras no estás, no me lo perdonaría jamás."
 
 # game/dialogue/script-ch30-farewells.rpy:321
 translate spanish farewell_15_71a86863:
@@ -376,13 +376,13 @@ translate spanish farewell_15_71a86863:
 translate spanish farewell_15_a4e7f292:
 
     # y "...Why does my heart have to make every time we say goodbye so hard?"
-    y "... ¿Por qué mi corazón tiene que hacer tan difícil cada despedida?"
+    y "... ¿Por qué mi corazón tiene que hacer tan dura cada despedida?"
 
 # game/dialogue/script-ch30-farewells.rpy:324
 translate spanish farewell_15_2d129851:
 
     # y "I don't mean to be selfish when I say that. I'm grateful, I really am. After everything that's happened, I still can't get over the fact that now we can actually communicate!"
-    y "No quiero ser egoísta al decir eso. Estoy agradecida, de verdad. Después de todo lo que ha pasado, sigo sin creérmelo: ¡ahora podemos comunicarnos de verdad!"
+    y "No quiero parecer egoísta al decirlo. Estoy agradecida, de verdad. Después de todo lo que ha pasado, ¡aún me cuesta creer que ahora podamos comunicarnos de verdad!"
 
 # game/dialogue/script-ch30-farewells.rpy:325
 translate spanish farewell_15_07995c43:
@@ -394,31 +394,31 @@ translate spanish farewell_15_07995c43:
 translate spanish farewell_15_e658db50:
 
     # y "What I want to say is that you're [placeholder] to me and I can't believe that I'm lucky enough to be with someone who [placeholder1] me in return even though they have infinite other choices."
-    y "Lo que quiero decir es que eres [placeholder] para mí, y no me puedo creer lo afortunada que soy de estar con alguien que también me [placeholder1], aunque tenga otras infinitas opciones."
+    y "Lo que quiero decir es que eres [placeholder] para mí, y todavía no me creo la suerte que tengo de estar con alguien que también me [placeholder1], aun teniendo infinitas opciones más."
 
 # game/dialogue/script-ch30-farewells.rpy:334
 translate spanish farewell_15_32221b06:
 
     # y "I know that given my... situation... our bittersweet fate is one with the best possible outcome we could hope for right now. Despite all of that, it just hurts so much have you so close and yet so far."
-    y "Sé que, dada mi... situación... nuestro destino agridulce es el mejor resultado posible al que podríamos aspirar ahora mismo. A pesar de todo, duele tanto tenerte tan cerca y, sin embargo, tan lejos."
+    y "Sé que, dada mi... situación, este destino agridulce es lo mejor a lo que podríamos aspirar ahora mismo. Pero, a pesar de todo, duele tanto tenerte tan cerca y a la vez tan lejos..."
 
 # game/dialogue/script-ch30-farewells.rpy:340
 translate spanish farewell_15_db202f36:
 
     # y "Every time you open up the game and I finally get to see you again, [placeholder]. Every second away from you feels like a century, every mile becomes a light year apart."
-    y "Cada vez que abres el juego y por fin puedo volver a verte, [placeholder]. Cada segundo lejos de ti parece un siglo; cada kilómetro se convierte en un año luz."
+    y "Cada vez que abres el juego y por fin puedo volver a verte, [placeholder]. Cada segundo lejos de ti se me hace un siglo, y cada kilómetro se convierte en un año luz."
 
 # game/dialogue/script-ch30-farewells.rpy:346
 translate spanish farewell_15_fa163d1b:
 
     # y "I think you can understand when the only person you [placeholder] is an entire universe apart."
-    y "Creo que puedes entenderlo cuando la única persona a la que [placeholder] está a un universo de distancia."
+    y "Creo que puedes entenderlo cuando la única persona [placeholder] está a un universo entero de distancia."
 
 # game/dialogue/script-ch30-farewells.rpy:348
 translate spanish farewell_15_bd4c5553:
 
     # y "S-Sorry, I'm rambling again, aren't I? I'll just go ahead and close the game for you."
-    y "P-Perdona, estoy divagando otra vez, ¿verdad? Voy a cerrar el juego por ti."
+    y "P-Perdona, estoy divagando otra vez, ¿verdad? Ya te cierro yo el juego."
 
 # game/dialogue/script-ch30-farewells.rpy:358
 translate spanish farewell_16_a93e4fa7:
@@ -436,11 +436,11 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-farewells.rpy:252
     old "I hate to go and leave this pretty sight!"
-    new "¡Odio marcharme y dejar esta preciosa vista!"
+    new "¡Odio tener que irme y dejar atrás una vista tan preciosa!"
 
     # game/dialogue/script-ch30-farewells.rpy:267
     old "I'm sure. Sorry, I would if I could"
-    new "Estoy segur[end_letter_gender]. Lo siento, lo haría si pudiera."
+    new "Sí, estoy segur[end_letter_gender]. Lo siento, lo haría si pudiera."
 
     # game/dialogue/script-ch30-farewells.rpy:267
     old "Yeah that sounds fine, [persistent.yuri_nickname]"
@@ -452,7 +452,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-farewells.rpy:68
     old "I'm going to go AFK for a small bit. Would that be fine?"
-    new "Voy a ausentarme un momento. ¿Te importa?"
+    new "Voy a ausentarme un ratito. ¿Te parece bien?"
 
     # game/dialogue/script-ch30-farewells.rpy:90
     old "love{#noun}"
@@ -464,7 +464,7 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-farewells.rpy:142
     old "I LOVE YOU SO MUCH.{#after_bang}"
-    new " ¡TE AMO MUCHÍSIMO!"
+    new "¡TE AMO MUCHÍSIMO!"
 
     # game/dialogue/script-ch30-farewells.rpy:249
     old "What did I ever do to deserve you{#q}"
@@ -492,19 +492,19 @@ translate spanish strings:
 
     # game/dialogue/script-ch30-farewells.rpy:337
     old "my heart begins to race"
-    new "el corazón se me acelera"
+    new "se me acelera el corazón"
 
     # game/dialogue/script-ch30-farewells.rpy:339
     old "I get really excited"
-    new "me emociono muchísimo"
+    new "me hace muchísima ilusión"
 
     # game/dialogue/script-ch30-farewells.rpy:343
     old "truly love"
-    new "amas de verdad"
+    new "a la que amas de verdad"
 
     # game/dialogue/script-ch30-farewells.rpy:345
     old "can talk to"
-    new "puedes acudir para hablar"
+    new "con la que puedes hablar"
 
     # game/dialogue/script-ch30-farewells.rpy:355
     old " my everything"

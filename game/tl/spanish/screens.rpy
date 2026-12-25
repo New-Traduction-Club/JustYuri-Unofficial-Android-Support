@@ -328,11 +328,11 @@ translate spanish strings:
 
     # game/screens.rpy:2385
     old "CURRENT HEAD DEVS"
-    new "DEVS PRINCIPALES ACTUALES"
+    new "DESARROLLADORES PRINCIPALES ACTUALES"
 
     # game/screens.rpy:2417
     old "CURRENT DEVS"
-    new "DEVS ACTUALES"
+    new "DESARROLLADORES ACTUALES"
 
     # game/screens.rpy:2498
     old "CURRENT VERIFIED"
@@ -344,7 +344,7 @@ translate spanish strings:
 
     # game/screens.rpy:2557
     old "EX-DEVS"
-    new "ANTIGUOS DEVS"
+    new "ANTIGUOS DESARROLLADORES"
 
     # game/screens.rpy:2904
     old "EX-VERIFIED"
@@ -364,7 +364,7 @@ translate spanish strings:
 
     # game/2-constants.rpy:223
     old "JY Dev."
-    new "Dev de JY"
+    new "Dev. de JY"
 
     # game/discord_rpc.rpy:36
     old "Spending time with %s %s"
